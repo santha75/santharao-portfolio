@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brightcone.ai case study — Santharao Nowpada, Senior UI/UX Designer</title>
+<meta name="description" content="How I designed Brightcone.ai, a multi-tenant enterprise AI-agent platform, so organisations could see what their agents do, keep consequential decisions with people, and launch three verticals on one design system.">
+<meta name="author" content="Santharao Nowpada">
+<link rel="canonical" href="https://santha75.github.io/santharao-portfolio/case-brightcone.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Brightcone.ai case study — making AI agents an enterprise will trust">
+<meta property="og:description" content="Lead UI/UX, end to end: a multi-tenant AI-agent platform across 11 feature areas and 3 user types.">
+<meta property="og:url" content="https://santha75.github.io/santharao-portfolio/case-brightcone.html">
+<meta property="og:image" content="https://santha75.github.io/santharao-portfolio/assets/img/v3/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/main.css">
+<link rel="stylesheet" href="assets/css/case.css">
+<meta name="theme-color" content="#070B12">
+</head>
+<body class="cs-page cs-theme-bc">
+<a class="cs-skip" href="#main">Skip to the case study</a>
+<div class="cs-progress" aria-hidden="true"></div>
+
+<header class="cs-hdr tone-dark">
+  <div class="wrap cs-nav">
+    <a class="cs-brand" href="index-v3.html"><img src="assets/img/v3/profile-avatar.webp" alt="" width="28" height="28">Santharao</a>
+    <div class="cs-nav-r">
+      <a class="cs-back" href="index-v3.html#work"><svg class="cs-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg><span class="cs-back-l">All work</span><span class="cs-sr"> (back to all work)</span></a>
+      <a class="btn btn-primary cs-cta" href="mailto:san.nowpada@gmail.com" aria-label="Get in touch by email"><svg class="cs-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1Zm-.5 1.5L12 13l8.5-5.5"/></svg><span class="cs-cta-l">Get in touch</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- 1 · HERO (dark): the control room -->
+  <section class="cs-hero tone-dark">
+    <div class="wrap cs-hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot">◆</span> Case study · Enterprise AI</span>
+        <h1>Making AI agents an enterprise will <em>trust</em>.</h1>
+        <p class="cs-lede">A multi-tenant platform where companies run AI agents on top of the tools they already use. I led the UI/UX end to end.</p>
+        <ul class="cs-meta">
+          <li><b>Role</b>Lead UI/UX</li><li><b>When</b>2025–26</li><li><b>Scope</b>11 feature areas</li><li><b>Via</b>Yanthraa</li>
+        </ul>
+        <nav class="cs-jump" aria-label="On this page"><a href="#cs-decisions">Six decisions ↓</a><a href="#cs-run">Run an agent</a></nav>
+      </div>
+      <div class="bc-collage" data-tilt>
+        <div class="cx-frame bc-l1" aria-hidden="true"><img src="assets/img/v3/case/brightcone/superadmin.webp" alt="" width="1440" height="1100"></div>
+        <div class="cx-frame bc-l2" aria-hidden="true"><img src="assets/img/v3/case/brightcone/today.webp" alt="" width="1440" height="1024"></div>
+        <div class="cx-frame bc-l3"><img src="assets/img/v3/case/brightcone/chat.webp" width="1440" height="1024" alt="Brightcone screens: the operator console, a user’s dashboard, and the helpdesk assistant"></div>
+        <span class="bc-chip c1" aria-hidden="true"><i></i>Agent run · settled</span>
+        <span class="bc-chip c2" aria-hidden="true"><i></i>Approval waiting · VP</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2 · NUMBERS (light) -->
+  <section class="cs-sec tone-light" aria-label="Results in numbers" style="padding-block:clamp(56px,7vw,96px)">
+    <div class="wrap">
+      <div class="cs-big">
+        <div class="cs-rv"><b data-count="25" data-pre="~" data-suf="%">~25%</b><span>faster design-to-dev handoff, from one shared system</span></div>
+        <div class="cs-rv"><b data-count="3">3</b><span>verticals launched without redesigning: healthcare, transport, comms</span></div>
+        <div class="cs-rv"><b data-count="11">11</b><span>feature areas for three kinds of user, plus an operator console</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 · PROBLEM (dark): black box → glass box -->
+  <section class="cs-sec tone-dark" aria-labelledby="cs-problem">
+    <div class="wrap">
+      <div class="cs-center">
+        <span class="eyebrow"><span class="dot">◆</span> The problem</span>
+        <h2 id="cs-problem" class="cs-h2 cs-rv">Nobody could see what the agents did. So nobody <em>trusted</em> them.</h2>
+      </div>
+      <div class="cx-compare cs-rv" data-compare style="--ar:1.406;--ar-m:1.406">
+        <div class="cx-before bc-blackbox" aria-hidden="true">
+          <img src="assets/img/v3/case/brightcone/workqueue.webp" alt="" width="1440" height="1024">
+          <span class="cx-tag">Before<span class="cx-tag-x"> · a black box</span></span>
+          <div class="bc-log">
+            <div class="row"><span>agent_run #4127</span><em>✓ done</em></div>
+            <div class="row"><span>agent_run #4128</span><em>✓ done</em></div>
+            <div class="row"><span>agent_run #4129</span><em>✓ done</em></div>
+            <p class="q">What did it do? Why? Who said it could?</p>
+          </div>
+        </div>
+        <div class="cx-after"><span class="cx-tag">After<span class="cx-tag-x"> · a glass box</span></span><img src="assets/img/v3/case/brightcone/workqueue.webp" alt="The redesigned work queue: every item shows its source, a status, one action and a line of AI insight explaining why it matters" width="1440" height="1024"></div>
+        <span class="cx-compare-line" aria-hidden="true"></span>
+        <span class="cx-compare-knob" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 6-6 6 6 6M15 6l6 6-6 6"/></svg></span>
+        <input type="range" min="0" max="100" value="50" aria-label="Compare before and after: drag left to see more of the redesign">
+      </div>
+      <p class="cx-compare-hint">Drag the handle to compare.</p>
+      <div class="cs-goals">
+        <div class="cs-goal cs-rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg><div><b>Show the work</b><span>while the agent does it</span></div></div>
+        <div class="cs-goal cs-rv"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><div><b>Keep the call human</b><span>where it costs or grants</span></div></div>
+        <div class="cs-goal cs-rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.2 8 9 4.6-.8 8-4.5 8-9V6Z"/><path d="m9 12 2 2 4-4"/></svg><div><b>Pass IT review</b><span>SSO, roles, audit trail</span></div></div>
+        <div class="cs-goal cs-rv"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><div><b>Feel like one product</b><span>across eleven modules</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 · WHO (light): orbit -->
+  <section class="cs-sec tone-light" aria-labelledby="cs-who">
+    <div class="wrap cs-center">
+      <span class="eyebrow"><span class="dot">◆</span> Who it’s for</span>
+      <h2 id="cs-who" class="cs-h2 cs-rv">Three kinds of people, and the <em>agent</em> as a fourth.</h2>
+      <div class="bc-orbit cs-rv">
+        <span class="bc-orbit-ring" aria-hidden="true"></span><span class="bc-orbit-ring r2" aria-hidden="true"></span>
+        <span class="bc-orbit-core" aria-hidden="true"><span>Agent<small>4th actor</small></span></span>
+        <div class="bc-node n1"><span class="k">End user</span><b>Gets work done</b><span>Starts from chat</span></div>
+        <div class="bc-node n2"><span class="k">Org admin</span><b>Stays in control</b><span>People, tools, spend</span></div>
+        <div class="bc-node n3"><span class="k">Operator</span><b>Runs the platform</b><span>Every customer, one console</span></div>
+        <div class="bc-node n4"><span class="k">The agent</span><b>Acts on its own</b><span>Each state designed</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 · DECISIONS: six scenes, alternating tones -->
+  <h2 id="cs-decisions" class="cs-sr">Six key decisions</h2>
+
+  <section class="dz tone-dark" aria-labelledby="d1">
+    <div class="wrap dz-grid">
+      <div class="dz-text cs-rv">
+        <span class="dz-n" aria-hidden="true">01</span>
+        <h3 id="d1">Chat is the front door</h3>
+        <p>One conversation instead of an eleven-module menu. Suggested actions teach what’s possible.</p>
+        <dl class="dz-why"><div><dt>Why</dt><dd>People can always describe what they need.</dd></div><div><dt>Trade-off</dt><dd>Hand-offs into modules had to be explicit.</dd></div></dl>
+      </div>
+      <div class="dz-vis cs-rv" data-pins>
+        <div class="cx-frame"><div class="cx-bar" aria-hidden="true"><i></i><i></i><i></i><span>helpdesk / chat</span></div>
+          <div class="cx-shot"><img src="assets/img/v3/case/brightcone/chat.webp" width="1440" height="1024" loading="lazy" decoding="async" alt="Helpdesk assistant: chat history on the left, “How can I help you today?” with eight suggested actions">
+            <button class="cx-pin" type="button" style="--x:70%;--y:60%" data-n="1" aria-label="Point 1: suggested actions">1</button>
+            <button class="cx-pin" type="button" style="--x:31%;--y:30%" data-n="2" aria-label="Point 2: chat history">2</button>
+            <button class="cx-pin" type="button" style="--x:62%;--y:4%" data-n="3" aria-label="Point 3: module tabs">3</button>
+          </div></div>
+        <ol class="cx-notes"><li data-n="1"><span><b>Suggested actions</b>, never a blank box</span></li><li data-n="2"><span><b>Every chat kept</b> and searchable</span></li><li data-n="3"><span><b>Tickets one tab away</b></span></li></ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="dz is-flip tone-light" aria-labelledby="d2">
+    <div class="wrap dz-grid">
+      <div class="dz-text cs-rv">
+        <span class="dz-n" aria-hidden="true">02</span>
+        <h3 id="d2">One surface per role</h3>
+        <p>Users, admins and Brightcone’s operators each get their own console. Customers never see the operator view.</p>
+        <dl class="dz-why"><div><dt>Why</dt><dd>Separation is a trust promise.</dd></div><div><dt>Trade-off</dt><dd>Three surfaces to keep consistent.</dd></div></dl>
+      </div>
+      <div class="dz-vis cs-rv" data-tabs>
+        <div class="cx-tabs" role="tablist" aria-label="Brightcone surfaces by role">
+          <button class="cx-tab" role="tab" id="t-s1" aria-controls="p-s1" aria-selected="true">End user</button>
+          <button class="cx-tab" role="tab" id="t-s2" aria-controls="p-s2" aria-selected="false">Org admin</button>
+          <button class="cx-tab" role="tab" id="t-s3" aria-controls="p-s3" aria-selected="false">Operator</button>
+        </div>
+        <div class="cx-panel" role="tabpanel" id="p-s1" aria-labelledby="t-s1"><div class="cx-frame"><img src="assets/img/v3/case/brightcone/queue.webp" width="1440" height="900" loading="lazy" decoding="async" alt="A recruiter’s queue: roles in To do, In progress and Completed, each with one next action"></div><p class="cx-cap">A recruiter’s queue: one next action per card.</p></div>
+        <div class="cx-panel" role="tabpanel" id="p-s2" aria-labelledby="t-s2" hidden><div class="cx-frame"><img src="assets/img/v3/case/brightcone/credentials.webp" width="1440" height="1024" loading="lazy" decoding="async" alt="Admin integrations: connected tools as cards with status and last sync, plus security and system health"></div><p class="cx-cap">Admins connect tools as cards, never raw API keys.</p></div>
+        <div class="cx-panel" role="tabpanel" id="p-s3" aria-labelledby="t-s3" hidden><div class="cx-frame"><img src="assets/img/v3/case/brightcone/superadmin.webp" width="1440" height="1100" loading="lazy" decoding="async" alt="Operator console: platform totals, tenant and usage growth, cost against revenue, and every customer organisation"></div><p class="cx-cap">Operators see every customer, growth and cost.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="dz tone-dark" aria-labelledby="d3">
+    <div class="wrap dz-grid">
+      <div class="dz-text cs-rv">
+        <span class="dz-n" aria-hidden="true">03</span>
+        <h3 id="d3">The more it costs, the more human</h3>
+        <p>Routine work routes itself. Money and access wait for an approver. Hard calls go to a person. Every run is on record.</p>
+        <dl class="dz-why"><div><dt>Why</dt><dd>A check only works if people can see it.</dd></div><div><dt>Trade-off</dt><dd>Queues must stay short or become rubber stamps.</dd></div></dl>
+      </div>
+      <div class="dz-vis cs-rv" data-tabs>
+        <div class="bc-meter" aria-hidden="true"><span class="bc-meter-dot"></span></div>
+        <div class="bc-meter-l" aria-hidden="true"><span>Less human</span><span>More human</span></div>
+        <div class="cx-tabs" role="tablist" aria-label="How much a person is involved">
+          <button class="cx-tab" role="tab" id="t-l1" aria-controls="p-l1" aria-selected="true">Automate</button>
+          <button class="cx-tab" role="tab" id="t-l2" aria-controls="p-l2" aria-selected="false">Ask first</button>
+          <button class="cx-tab" role="tab" id="t-l3" aria-controls="p-l3" aria-selected="false">Hand over</button>
+          <button class="cx-tab" role="tab" id="t-l4" aria-controls="p-l4" aria-selected="false">Look back</button>
+        </div>
+        <div class="cx-panel" role="tabpanel" id="p-l1" aria-labelledby="t-l1"><div class="cx-frame"><img src="assets/img/v3/case/brightcone/tickets.webp" width="1440" height="1024" loading="lazy" decoding="async" alt="Helpdesk board: tickets by state, each with priority, assignee and a first-response timer"></div></div>
+        <div class="cx-panel" role="tabpanel" id="p-l2" aria-labelledby="t-l2" hidden><div class="cx-frame"><img src="assets/img/v3/case/brightcone/approvals.webp" width="1440" height="1024" loading="lazy" decoding="async" alt="Approvals queue: each pending request says who it’s waiting on, from VP to HR"></div><p class="cx-cap">Personal emails are blurred.</p></div>
+        <div class="cx-panel" role="tabpanel" id="p-l3" aria-labelledby="t-l3" hidden>
+          <div class="bc-handoff">
+            <div class="row"><span class="av" aria-hidden="true">AI</span><p class="bub">I can’t confirm an accessible vehicle for 9:40. Let me get a dispatcher.</p></div>
+            <p class="sys">Call transferred · transcript passed along</p>
+            <div class="row"><span class="av h" aria-hidden="true">DP</span><p class="bub">Hi Maria, I can see your trip. Booking the accessible van now.</p></div>
+          </div>
+          <p class="cx-cap">Illustration of the transit voice agent handing over a call.</p>
+        </div>
+        <div class="cx-panel" role="tabpanel" id="p-l4" aria-labelledby="t-l4" hidden><div class="cx-frame"><img src="assets/img/v3/case/brightcone/agents.webp" width="1440" height="1010" loading="lazy" decoding="async" alt="Agent configuration: usage, cost per agent, and each agent’s last run, tokens and cost"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="dz is-flip tone-light" aria-labelledby="d4">
+    <div class="wrap dz-grid">
+      <div class="dz-text cs-rv">
+        <span class="dz-n" aria-hidden="true">04</span>
+        <h3 id="d4">No answer without a receipt</h3>
+        <p>AI judgements arrive with evidence: a score, a separate confidence, and the right to say “needs review”.</p>
+        <dl class="dz-why"><div><dt>Why</dt><dd>“The data says” is defensible. “The AI said” isn’t.</dd></div><div><dt>Trade-off</dt><dd>Evidence must be glanceable or it’s skipped.</dd></div></dl>
+      </div>
+      <div class="dz-vis cs-rv" data-pins>
+        <div class="cx-frame"><div class="cx-bar" aria-hidden="true"><i></i><i></i><i></i><span>recruitment / product designer</span></div>
+          <div class="cx-shot"><img src="assets/img/v3/case/brightcone/candidates.webp" width="1440" height="900" loading="lazy" decoding="async" alt="Candidate list with status, recommendation, score bar, confidence and applied date">
+            <button class="cx-pin" type="button" style="--x:56%;--y:43%" data-n="1" aria-label="Point 1: recommendation">1</button>
+            <button class="cx-pin" type="button" style="--x:72%;--y:43%" data-n="2" aria-label="Point 2: score">2</button>
+            <button class="cx-pin" type="button" style="--x:82%;--y:72%" data-n="3" aria-label="Point 3: confidence">3</button>
+          </div></div>
+        <ol class="cx-notes"><li data-n="1"><span><b>“Needs review”</b> is allowed</span></li><li data-n="2"><span><b>Score as a bar</b>, read at a glance</span></li><li data-n="3"><span><b>Confidence</b> kept separate</span></li></ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="dz tone-dark" aria-labelledby="d5">
+    <div class="wrap dz-grid">
+      <div class="dz-text cs-rv">
+        <span class="dz-n" aria-hidden="true">05</span>
+        <h3 id="d5">Cost and privacy: visible, but quiet</h3>
+        <p>Spend down to each agent and run. Sensitive data stripped before the model, shown only as a small “protected” mark.</p>
+        <dl class="dz-why"><div><dt>Why</dt><dd>Hidden spend slows adoption.</dd></div><div><dt>Trade-off</dt><dd>Reassure without alarming.</dd></div></dl>
+      </div>
+      <div class="dz-vis cs-rv" data-pins>
+        <div class="cx-frame"><div class="cx-bar" aria-hidden="true"><i></i><i></i><i></i><span>sales / agents</span></div>
+          <div class="cx-shot"><img src="assets/img/v3/case/brightcone/agents.webp" width="1440" height="1010" loading="lazy" decoding="async" alt="Agent configuration: total cost, tokens, runs, cost per run, cost by agent, and three agent cards">
+            <button class="cx-pin" type="button" style="--x:23%;--y:23%" data-n="1" aria-label="Point 1: total cost">1</button>
+            <button class="cx-pin" type="button" style="--x:44%;--y:32%" data-n="2" aria-label="Point 2: cost by agent">2</button>
+            <button class="cx-pin" type="button" style="--x:30%;--y:62%" data-n="3" aria-label="Point 3: agent card">3</button>
+          </div></div>
+        <ol class="cx-notes"><li data-n="1"><span><b>Cost first</b>, per run too</span></li><li data-n="2"><span><b>Spend by agent</b>, to know what to tune</span></li><li data-n="3"><span><b>Last run, tokens, cost</b> on each</span></li></ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="dz is-flip tone-light" aria-labelledby="d6">
+    <div class="wrap dz-grid">
+      <div class="dz-text cs-rv">
+        <span class="dz-n" aria-hidden="true">06</span>
+        <h3 id="d6">Meet people where they work</h3>
+        <p>Gmail, Calendar, GitHub, ClickUp and Microsoft 365 in one focus list. Candidates book from a link, no account.</p>
+        <dl class="dz-why"><div><dt>Why</dt><dd>Never make outsiders adopt your tool.</dd></div><div><dt>Trade-off</dt><dd>Expired links and sync conflicts need design too.</dd></div></dl>
+      </div>
+      <div class="dz-vis cs-rv" data-pins>
+        <div class="cx-frame"><div class="cx-bar" aria-hidden="true"><i></i><i></i><i></i><span>dashboard / today’s focus</span></div>
+          <div class="cx-shot"><img src="assets/img/v3/case/brightcone/today.webp" width="1440" height="1024" loading="lazy" decoding="async" alt="Today’s focus: ten tasks from Gmail, Calendar, GitHub and ClickUp, each with one action">
+            <button class="cx-pin" type="button" style="--x:35%;--y:6%" data-n="1" aria-label="Point 1: connected tools">1</button>
+            <button class="cx-pin" type="button" style="--x:71%;--y:12%" data-n="2" aria-label="Point 2: one action">2</button>
+            <button class="cx-pin" type="button" style="--x:85%;--y:52%" data-n="3" aria-label="Point 3: quick actions">3</button>
+          </div></div>
+        <ol class="cx-notes"><li data-n="1"><span><b>Every tool</b> in one strip</span></li><li data-n="2"><span><b>One action</b> per task</span></li><li data-n="3"><span><b>Admin shortcuts</b> in reach</span></li></ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 · RUN AN AGENT (dark) -->
+  <section class="cs-sec tone-dark" id="cs-run" aria-labelledby="cs-run-h">
+    <div class="wrap">
+      <div class="cs-center">
+        <span class="eyebrow"><span class="dot">◆</span> Try it</span>
+        <h2 id="cs-run-h" class="cs-h2 cs-rv">An agent isn’t a screen. It’s a <em>sequence</em>.</h2>
+        <p class="cs-lede cs-rv">I designed every AI surface as states, and the failure gets the same care as the result. Run it, then make it fail.</p>
+      </div>
+      <div class="cx-widget cs-rv" data-runsim style="margin-top:36px">
+        <div class="cx-widget-h">
+          <span class="cx-widget-t">Helpdesk triage agent</span>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center">
+            <label class="cx-check"><input type="checkbox" data-fail> Make it fail</label>
+            <button class="cx-btn is-primary" type="button" data-run>Run the agent</button>
+          </div>
+        </div>
+        <div class="bc-run">
+          <ol class="bc-states" aria-label="Agent states">
+            <li data-s="idle" class="is-now"><i aria-hidden="true"></i>Idle</li>
+            <li data-s="running"><i aria-hidden="true"></i>Running</li>
+            <li data-s="streaming" data-alt="ok"><i aria-hidden="true"></i>Streaming</li>
+            <li data-s="settled" data-alt="ok"><i aria-hidden="true"></i>Settled</li>
+            <li data-s="failed" data-alt="bad" class="is-bad" hidden><i aria-hidden="true"></i>Failed</li>
+            <li data-s="handed" data-alt="bad" class="is-bad" hidden><i aria-hidden="true"></i>Handed to a person</li>
+          </ol>
+          <div class="bc-agent">
+            <div class="bc-agent-h"><b>Triage open helpdesk tickets</b><span class="bc-badge">Idle</span></div>
+            <div class="bc-agent-body"><p>Ready. It will read open tickets, check timers and approvals, and report back with sources.</p></div>
+          </div>
+        </div>
+        <p class="cs-sr" data-live aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7 · SYSTEM (light): patterns + scroll strip -->
+  <section class="cs-sec tone-light" aria-labelledby="cs-system" style="overflow:hidden">
+    <div class="wrap">
+      <div class="cs-center">
+        <span class="eyebrow"><span class="dot">◆</span> One system</span>
+        <h2 id="cs-system" class="cs-h2 cs-rv">Eleven modules. A handful of <em>patterns</em>.</h2>
+        <p class="cs-lede cs-rv">Shared tokens and components across product, marketing and sales. That’s the ~25% faster handoff.</p>
+      </div>
+    </div>
+    <div class="cs-strip" data-strip aria-hidden="true">
+      <div class="cs-strip-row">
+        <img src="assets/img/v3/case/brightcone/superadmin.webp" alt="" loading="lazy"><img src="assets/img/v3/case/brightcone/tickets.webp" alt="" loading="lazy"><img src="assets/img/v3/case/brightcone/candidates.webp" alt="" loading="lazy"><img src="assets/img/v3/case/brightcone/credentials.webp" alt="" loading="lazy"><img src="assets/img/v3/case/brightcone/insights.webp" alt="" loading="lazy"><img src="assets/img/v3/case/brightcone/chat.webp" alt="" loading="lazy">
+      </div>
+      <div class="cs-strip-row">
+        <img src="assets/img/v3/case/brightcone/today.webp" alt="" loading="lazy"><img src="assets/img/v3/case/brightcone/approvals.webp" alt="" loading="lazy"><img src="assets/img/v3/case/brightcone/queue.webp" alt="" loading="lazy"><img src="assets/img/v3/case/brightcone/agents.webp" alt="" loading="lazy"><img src="assets/img/v3/case/brightcone/workqueue.webp" alt="" loading="lazy"><img src="assets/img/v3/case/brightcone/superadmin.webp" alt="" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- 8 · QUOTE (dark) -->
+  <section class="cs-sec tone-dark" aria-label="What the client said">
+    <div class="wrap">
+      <blockquote class="cs-quote cs-rv">
+        <p>Our agent workflows were hard to explain, even to ourselves. Santharao turned them into dashboards our enterprise customers could follow and trust. The design system he built … cut our design-to-dev handoff by about a quarter.</p>
+        <footer><b>Naresh Vemparala</b> · Co-Founder &amp; COO, Brightcone.ai · <a href="https://www.linkedin.com/in/naresh-vemparala/" target="_blank" rel="noopener">LinkedIn<span class="cs-sr"> (opens in a new tab)</span></a></footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- 9 · NEXT + MORE (light) -->
+  <section class="cs-sec tone-light" aria-labelledby="cs-next">
+    <div class="wrap">
+      <span class="eyebrow"><span class="dot">◆</span> What I’d do next · not shipped</span>
+      <h2 id="cs-next" class="cs-h2 cs-rv">Where I’d take it.</h2>
+      <ul class="cs-next">
+        <li class="cs-rv"><b>Explain every automation</b>One line on why it happened.</li>
+        <li class="cs-rv"><b>Preview a guardrail</b>See what a policy would have blocked.</li>
+        <li class="cs-rv"><b>Glanceable sources</b>Inline chips with a preview.</li>
+        <li class="cs-rv"><b>Cost next to value</b>Spend per resolved ticket.</li>
+      </ul>
+      <h2 class="cs-h2" style="margin-top:clamp(64px,8vw,104px)">More case studies</h2>
+      <div class="cs-more">
+        <a href="case-formulary.html"><img src="assets/img/v3/screens/formulary/Dashboard.webp" alt="" loading="lazy" decoding="async"><span><b>Formulary IQ</b><em>Pharmacy spend a committee can defend.</em></span></a>
+        <a href="case-veridx.html"><img src="assets/img/v3/screens/veridx/veridx_screen.webp" alt="" loading="lazy" decoding="async"><span><b>Veridx.ai</b><em>AI findings an attorney can trace.</em></span></a>
+      </div>
+      <div class="cs-end-actions">
+        <a class="btn btn-primary" href="mailto:san.nowpada@gmail.com">Email me about this project</a>
+        <a class="btn btn-ghost" href="index-v3.html#work">Back to all work</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="cs-foot tone-dark"><div class="wrap">© 2026 Santharao Nowpada · Senior UI/UX Designer · Hyderabad, India</div></footer>
+<script src="assets/js/case.js"></script>
+</body>
+</html>

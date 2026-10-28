@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Formulary IQ case study — Santharao Nowpada, Senior UI/UX Designer</title>
+<meta name="description" content="How I designed Formulary IQ, InpharmD’s pharmacy analytics platform, so hospital pharmacy teams could find savings, model a drug switch before committing, and defend the decision in committee.">
+<meta name="author" content="Santharao Nowpada">
+<link rel="canonical" href="https://santha75.github.io/santharao-portfolio/case-formulary.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Formulary IQ case study — pharmacy spend data a committee can act on">
+<meta property="og:description" content="UI/UX and production front end for a clinical-financial analytics platform used by hospital pharmacy teams.">
+<meta property="og:url" content="https://santha75.github.io/santharao-portfolio/case-formulary.html">
+<meta property="og:image" content="https://santha75.github.io/santharao-portfolio/assets/img/v3/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/main.css">
+<link rel="stylesheet" href="assets/css/case.css">
+<meta name="theme-color" content="#070B12">
+</head>
+<body class="cs-page cs-theme-fiq">
+<a class="cs-skip" href="#main">Skip to the case study</a>
+<div class="cs-progress" aria-hidden="true"></div>
+
+<header class="cs-hdr tone-dark">
+  <div class="wrap cs-nav">
+    <a class="cs-brand" href="index-v3.html"><img src="assets/img/v3/profile-avatar.webp" alt="" width="28" height="28">Santharao</a>
+    <div class="cs-nav-r">
+      <a class="cs-back" href="index-v3.html#work"><svg class="cs-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg><span class="cs-back-l">All work</span><span class="cs-sr"> (back to all work)</span></a>
+      <a class="btn btn-primary cs-cta" href="mailto:san.nowpada@gmail.com" aria-label="Get in touch by email"><svg class="cs-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1Zm-.5 1.5L12 13l8.5-5.5"/></svg><span class="cs-cta-l">Get in touch</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- 1 · HERO (light): the ledger on a desk -->
+  <section class="cs-hero tone-light">
+    <div class="wrap cs-hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot">◆</span> Case study · Clinical decision support</span>
+        <h1>Pharmacy spend a committee can <em>defend</em>.</h1>
+        <p class="cs-lede">InpharmD’s analytics platform helps hospital pharmacy teams choose the right drug for patients and for the budget. I designed it and shipped the front end.</p>
+        <ul class="cs-meta">
+          <li><b>Role</b>UI/UX + front end</li><li><b>Client</b>InpharmD</li><li><b>Scope</b>8 feature areas</li><li><b>Built</b>3 breakpoints</li>
+        </ul>
+        <nav class="cs-jump" aria-label="On this page"><a href="#cs-decisions">Six decisions ↓</a><a href="#cs-sim">Model a switch</a></nav>
+      </div>
+      <div class="fiq-ledger" data-grow>
+        <span class="cs-sample fiq-tick">Sample data</span>
+        <span class="cs-mono">Total savings opportunity · Q4 2025</span>
+        <p class="fiq-total"><span data-count="888441" data-pre="$">$888,441</span><small>across 5 hospitals, 18 drugs</small></p>
+        <div class="cx-bars" role="list" aria-label="Top savings opportunities">
+          <div class="cx-barrow" role="listitem"><span>Trastuzumab</span><span class="cx-track"><span class="cx-fill" data-w="100%"></span></span><b>$247,815</b></div>
+          <div class="cx-barrow" role="listitem"><span>Leuprolide</span><span class="cx-track"><span class="cx-fill" data-w="50%"></span></span><b>$123,886</b></div>
+          <div class="cx-barrow" role="listitem"><span>Pegfilgrastim</span><span class="cx-track"><span class="cx-fill" data-w="47%"></span></span><b>$116,987</b></div>
+          <div class="cx-barrow" role="listitem"><span>Bevacizumab</span><span class="cx-track"><span class="cx-fill" data-w="40%"></span></span><b>$100,176</b></div>
+          <div class="cx-barrow" role="listitem"><span>Filgrastim</span><span class="cx-track"><span class="cx-fill" data-w="19%"></span></span><b>$46,317</b></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2 · PROBLEM (dark): scattered evidence → one screen -->
+  <section class="cs-sec tone-dark" aria-labelledby="cs-problem">
+    <div class="wrap">
+      <div class="cs-center">
+        <span class="eyebrow"><span class="dot">◆</span> The problem</span>
+        <h2 id="cs-problem" class="cs-h2 cs-rv">Every drug choice is clinical <em>and</em> financial.</h2>
+        <p class="cs-lede cs-rv">The evidence lived in five different files. Pharmacists won’t act on a tool they don’t trust.</p>
+      </div>
+      <div class="cx-compare cs-rv" data-compare style="--ar:1.6;--ar-m:1">
+        <div class="cx-before fiq-pile" aria-hidden="true">
+          <span class="cx-tag">Before<span class="cx-tag-x"> · five files</span></span>
+          <div class="fiq-doc d1"><b><span>340B_invoice.pdf</span><span>p.4</span></b><i style="--w:90%"></i><i style="--w:70%"></i><i style="--w:80%"></i></div>
+          <div class="fiq-doc d2"><b><span>GPO_prices.xlsx</span><span>Q4</span></b><i style="--w:85%"></i><i style="--w:60%"></i><i style="--w:75%"></i></div>
+          <div class="fiq-doc d3"><b><span>utilisation.csv</span><span>12k rows</span></b><i style="--w:95%"></i><i style="--w:66%"></i><i style="--w:72%"></i></div>
+          <div class="fiq-doc d4"><b><span>payer_mix.pdf</span><span>v2</span></b><i style="--w:80%"></i><i style="--w:88%"></i><i style="--w:54%"></i></div>
+          <div class="fiq-doc d5"><b><span>P&amp;T_notes.docx</span><span>draft</span></b><i style="--w:90%"></i><i style="--w:58%"></i><i style="--w:77%"></i></div>
+          <span class="fiq-q">So… which drug should we prefer?</span>
+        </div>
+        <div class="cx-after"><span class="cx-tag">After<span class="cx-tag-x"> · one screen</span></span><img src="assets/img/v3/screens/formulary/Dashboard.webp" alt="Formulary IQ Financial Analysis: total savings opportunity, ranked savings by drug, and a drug-level breakdown with purchase channels, priority and payer status" width="1600" height="1346"></div>
+        <span class="cx-compare-line" aria-hidden="true"></span>
+        <span class="cx-compare-knob" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 6-6 6 6 6M15 6l6 6-6 6"/></svg></span>
+        <input type="range" min="0" max="100" value="50" aria-label="Compare before and after: drag left to see more of the redesign">
+      </div>
+      <p class="cx-compare-hint">Drag the handle to compare.</p>
+      <div class="cs-goals">
+        <div class="cs-goal cs-rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg><div><b>Opportunity first</b><span>the size of the prize in seconds</span></div></div>
+        <div class="cs-goal cs-rv"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7 7h10M7 12h10M7 17h6"/></svg><div><b>Test first</b><span>model before committing</span></div></div>
+        <div class="cs-goal cs-rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 7l7-4 7 4M3 14l2-7 2 7a2 2 0 0 1-4 0Zm14 0 2-7 2 7a2 2 0 0 1-4 0Z"/></svg><div><b>Show trade-offs</b><span>not a single score</span></div></div>
+        <div class="cs-goal cs-rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg><div><b>Close the loop</b><span>publish, then measure</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 · WHO (light): the committee table -->
+  <section class="cs-sec tone-light" aria-labelledby="cs-who">
+    <div class="wrap cs-center">
+      <span class="eyebrow"><span class="dot">◆</span> Who it’s for</span>
+      <h2 id="cs-who" class="cs-h2 cs-rv">Four seats at one <em>table</em>.</h2>
+      <div class="fiq-table cs-rv">
+        <div class="fiq-table-top" aria-hidden="true"><span>P&amp;T committee<small>where it’s decided</small></span></div>
+        <div class="fiq-seat s1"><span class="k">Pharmacy</span><b>Chooses the drug</b><span>Models and ranks</span></div>
+        <div class="fiq-seat s2"><span class="k">Finance</span><b>Prices it</b><span>By purchase channel</span></div>
+        <div class="fiq-seat s3"><span class="k">Executives</span><b>Sees the result</b><span>In seconds</span></div>
+        <div class="fiq-seat s4"><span class="k">InpharmD data</span><b>Keeps it true</b><span>Checks every file</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 · DECISIONS -->
+  <h2 id="cs-decisions" class="cs-sr">Six key decisions</h2>
+
+  <section class="dz tone-dark" aria-labelledby="d1">
+    <div class="wrap dz-grid">
+      <div class="dz-text cs-rv">
+        <span class="dz-n" aria-hidden="true">01</span>
+        <h3 id="d1">Opportunity first, then dig</h3>
+        <p>The size of the prize up top. Drugs ranked by savings below, each one click from its detail.</p>
+        <dl class="dz-why"><div><dt>Why</dt><dd>Executives need it in seconds.</dd></div><div><dt>Trade-off</dt><dd>Every big number needs its source one click away.</dd></div></dl>
+      </div>
+      <div class="dz-vis cs-rv" data-pins>
+        <div class="cx-frame"><div class="cx-bar" aria-hidden="true"><i></i><i></i><i></i><span>financial analysis</span></div>
+          <div class="cx-shot"><img src="assets/img/v3/screens/formulary/Dashboard.webp" width="1600" height="1346" loading="lazy" decoding="async" alt="Financial Analysis: total savings opportunity, filters, ranked savings bars and a drug-level table">
+            <button class="cx-pin" type="button" style="--x:19%;--y:12%" data-n="1" aria-label="Point 1: headline figure">1</button>
+            <button class="cx-pin" type="button" style="--x:27%;--y:38%" data-n="2" aria-label="Point 2: ranked bars">2</button>
+            <button class="cx-pin" type="button" style="--x:86%;--y:58%" data-n="3" aria-label="Point 3: see detail">3</button>
+          </div></div>
+        <ol class="cx-notes"><li data-n="1"><span><b>The prize</b>, with its trend</span></li><li data-n="2"><span><b>Ranked bars</b> before any table</span></li><li data-n="3"><span><b>See detail</b> on every row</span></li></ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="dz is-flip tone-light" id="cs-sim" aria-labelledby="d2">
+    <div class="wrap dz-grid">
+      <div class="dz-text cs-rv">
+        <span class="dz-n" aria-hidden="true">02</span>
+        <h3 id="d2">Model the switch before committing</h3>
+        <p>Pick a replacement and a percentage for each line of real use. Save it as a version. Export it for the committee.</p>
+        <dl class="dz-why"><div><dt>Why</dt><dd>A switch affects patients and contracts.</dd></div><div><dt>Trade-off</dt><dd>Versions pile up, so they needed a home.</dd></div></dl>
+      </div>
+      <div class="dz-vis cs-rv">
+        <div class="cx-widget" data-convsim data-units="1200" data-from="558.77" data-to="143.76">
+          <div class="cx-widget-h"><span class="cx-widget-t">Try it · Bevacizumab → biosimilar</span><span class="cs-sample">Illustrative</span></div>
+          <div class="fiq-sim">
+            <div>
+              <label for="conv">Orders switched from the brand ($558.77/unit) to the biosimilar ($143.76/unit), 1,200 units a quarter</label>
+              <input class="cx-range" type="range" id="conv" min="0" max="100" step="5" value="50">
+              <span class="fiq-pct" data-pct aria-hidden="true">50%</span>
+            </div>
+            <div aria-live="polite">
+              <span class="cs-mono">Saved per quarter</span>
+              <p class="cx-out-big fiq-save" data-save>$249,006</p>
+              <p style="margin-top:8px;font-size:14px;color:var(--fg-muted)"><span data-now>$670,524</span> → <span data-next>$421,518</span></p>
+            </div>
+          </div>
+          <div class="fiq-split" aria-hidden="true"><span class="a" style="flex-basis:50%">Brand 50%</span><span class="b" style="flex-basis:50%">Biosimilar 50%</span></div>
+        </div>
+        <div class="cx-frame" style="margin-top:16px"><img src="assets/img/v3/case/formulary/conversion.webp" width="1024" height="500" loading="lazy" decoding="async" alt="The real conversion screen: per-order conversion product and percentage, with Save Version and Export XLSX"></div>
+        <p class="cx-cap">The real screen. Client site names blurred.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="dz tone-dark" aria-labelledby="d3">
+    <div class="wrap dz-grid">
+      <div class="dz-text cs-rv">
+        <span class="dz-n" aria-hidden="true">03</span>
+        <h3 id="d3">Three lenses, not one score</h3>
+        <p>Rank by margin, % margin or cost. Then save and lock the choice.</p>
+        <dl class="dz-why"><div><dt>Why</dt><dd>Cheapest isn’t always best.</dd></div><div><dt>Trade-off</dt><dd>More to explain, so the lock says what was agreed.</dd></div></dl>
+      </div>
+      <div class="dz-vis cs-rv">
+        <div class="cx-widget" data-lens>
+          <div class="cx-widget-h"><span class="cx-widget-t">Try it · rank four products</span><span class="cs-sample">Illustrative</span></div>
+          <div class="cx-tabs" role="group" aria-label="Rank by" style="margin-top:14px">
+            <button class="cx-tab" type="button" data-key="margin" aria-pressed="true">Best margin</button>
+            <button class="cx-tab" type="button" data-key="pct" aria-pressed="false">Highest % margin</button>
+            <button class="cx-tab" type="button" data-key="cost" aria-pressed="false">Lowest cost</button>
+          </div>
+          <div class="fiq-rank-h" aria-hidden="true"><span></span><span>Product</span><span>Margin</span><span>% margin</span><span>Cost / unit</span></div>
+          <ol class="fiq-rank">
+            <li data-margin="81.23" data-pct="12.7" data-cost="558.77"><span class="pos">1</span><b>Avastin</b><span data-col="margin">$81.23</span><span data-col="pct">12.7%</span><span data-col="cost">$558.77</span></li>
+            <li data-margin="116" data-pct="23.3" data-cost="382"><span class="pos">2</span><b>Mvasi</b><span data-col="margin">$116.00</span><span data-col="pct">23.3%</span><span data-col="cost">$382.00</span></li>
+            <li data-margin="46.24" data-pct="24.3" data-cost="143.76"><span class="pos">3</span><b>Zirabev</b><span data-col="margin">$46.24</span><span data-col="pct">24.3%</span><span data-col="cost">$143.76</span></li>
+            <li data-margin="90" data-pct="30" data-cost="210"><span class="pos">4</span><b>Vegzelma</b><span data-col="margin">$90.00</span><span data-col="pct">30.0%</span><span data-col="cost">$210.00</span></li>
+          </ol>
+          <p class="fiq-verdict" data-verdict aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="dz is-flip tone-light" aria-labelledby="d4">
+    <div class="wrap dz-grid">
+      <div class="dz-text cs-rv">
+        <span class="dz-n" aria-hidden="true">04</span>
+        <h3 id="d4">Same data, two rooms</h3>
+        <p>A full table for the working session. Charts for the boardroom. One report behind both.</p>
+        <dl class="dz-why"><div><dt>Why</dt><dd>Analysts and CFOs need different resolution.</dd></div><div><dt>Trade-off</dt><dd>Two views, one source of truth.</dd></div></dl>
+      </div>
+      <div class="dz-vis cs-rv" data-tabs>
+        <div class="cx-tabs" role="tablist" aria-label="Margins Report views">
+          <button class="cx-tab" role="tab" id="t-m1" aria-controls="p-m1" aria-selected="true">Working session</button>
+          <button class="cx-tab" role="tab" id="t-m2" aria-controls="p-m2" aria-selected="false">Boardroom</button>
+        </div>
+        <div class="cx-panel" role="tabpanel" id="p-m1" aria-labelledby="t-m1"><div class="cx-frame"><img src="assets/img/v3/case/formulary/margins.webp" width="1024" height="500" loading="lazy" decoding="async" alt="Margins Report table comparing two quarters per medication group"></div></div>
+        <div class="cx-panel" role="tabpanel" id="p-m2" aria-labelledby="t-m2" hidden><div class="cx-frame"><img src="assets/img/v3/case/formulary/scorecards.webp" width="1024" height="500" loading="lazy" decoding="async" alt="Margin scorecards: grouped bars per group with green gains and red losses"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="dz tone-dark" aria-labelledby="d5">
+    <div class="wrap dz-grid">
+      <div class="dz-text cs-rv">
+        <span class="dz-n" aria-hidden="true">05</span>
+        <h3 id="d5">Close the loop</h3>
+        <p>Rank, approve, publish a price list, then measure whether it held. Then again next quarter.</p>
+        <dl class="dz-why"><div><dt>Why</dt><dd>Unmeasured decisions revert to habit.</dd></div><div><dt>Trade-off</dt><dd>Drift is a signal, not policing.</dd></div></dl>
+      </div>
+      <div class="dz-vis cs-rv">
+        <div class="cx-widget fiq-cycle" data-tabs>
+          <div class="fiq-ring">
+            <div class="cx-tabs" role="tablist" aria-label="The decision cycle">
+              <button class="cx-tab" role="tab" id="t-c1" aria-controls="p-c1" aria-selected="true" data-centre="Compare">1 · Rank</button>
+              <button class="cx-tab" role="tab" id="t-c2" aria-controls="p-c2" aria-selected="false" data-centre="Agree, lock">2 · Approve</button>
+              <button class="cx-tab" role="tab" id="t-c3" aria-controls="p-c3" aria-selected="false" data-centre="Price list">3 · Publish</button>
+              <button class="cx-tab" role="tab" id="t-c4" aria-controls="p-c4" aria-selected="false" data-centre="Did it hold?">4 · Measure</button>
+            </div>
+            <span class="fiq-ring-c" data-ring-centre aria-hidden="true">Compare</span>
+          </div>
+          <div>
+            <div class="cx-panel" role="tabpanel" id="p-c1" aria-labelledby="t-c1"><h4>Rank</h4><p>Alternatives in each drug group, three ways.</p></div>
+            <div class="cx-panel" role="tabpanel" id="p-c2" aria-labelledby="t-c2" hidden><h4>Approve</h4><p>Save and lock the preferred product.</p></div>
+            <div class="cx-panel" role="tabpanel" id="p-c3" aria-labelledby="t-c3" hidden><h4>Publish</h4><div class="cx-frame" style="margin-top:10px"><img src="assets/img/v3/case/formulary/pricing.webp" width="1024" height="500" loading="lazy" decoding="async" alt="Pricing Master: a price list per purchasing channel with reimbursement, cost and margin"></div></div>
+            <div class="cx-panel" role="tabpanel" id="p-c4" aria-labelledby="t-c4" hidden><h4>Measure</h4><p>Compliance by payer, and next quarter’s margins.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="dz is-flip tone-light" aria-labelledby="d6">
+    <div class="wrap dz-grid">
+      <div class="dz-text cs-rv">
+        <span class="dz-n" aria-hidden="true">06</span>
+        <h3 id="d6">Designed for the meeting</h3>
+        <p>Every report exports. Every chart downloads. The decision happens in a room without the app.</p>
+        <dl class="dz-why"><div><dt>Why</dt><dd>Sign-off happens outside the product.</dd></div><div><dt>Trade-off</dt><dd>Context must travel with the numbers.</dd></div></dl>
+      </div>
+      <div class="dz-vis cs-rv">
+        <div class="fiq-sheet" role="img" aria-label="Illustration of an exported spreadsheet stamped with its quarters, sites and scenario version">
+          <div class="fiq-sheet-bar"><svg class="cs-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Zm0 0v6h6M9 13l6 6m0-6-6 6"/></svg>margins_Q1-2026.xlsx</div>
+          <div class="fiq-stamp"><span>Q4 2025 → Q1 2026</span><span>5 of 12 sites</span><span>Scenario v3</span></div>
+          <table><thead><tr><th>Drug group</th><th>Units</th><th>Spend</th><th>Margin</th></tr></thead>
+            <tbody><tr><td>Bevacizumab</td><td>19,108</td><td>$364,587</td><td>$553,586</td></tr><tr><td>Pegfilgrastim</td><td>5,740</td><td>$467,945</td><td>$472,319</td></tr><tr><td>Infliximab</td><td>17,234</td><td>$333,638</td><td>$322,609</td></tr></tbody></table>
+        </div>
+        <p class="cx-cap">Illustration: period, sites and version ride along with every export.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 · PIPELINE (dark) -->
+  <section class="cs-sec tone-dark" aria-labelledby="cs-ops">
+    <div class="wrap">
+      <span class="eyebrow"><span class="dot">◆</span> Behind the scenes</span>
+      <h2 id="cs-ops" class="cs-h2 cs-rv">Every number checked before anyone <em>sees</em> it.</h2>
+      <ol class="cs-flow cs-rv">
+        <li><b>Receive</b><span>Upload or automatic intake</span></li>
+        <li><b>Validate</b><span>Bad codes, odd margins</span></li>
+        <li><b>Enrich</b><span>Prices, reimbursement</span></li>
+        <li><b>Calculate</b><span>Conversions, rankings</span></li>
+        <li><b>Report</b><span>Only then, refresh</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 6 · QUOTE (light) -->
+  <section class="cs-sec tone-light" aria-label="What the client said">
+    <div class="wrap">
+      <blockquote class="cs-quote cs-rv">
+        <p>Pharmacists won’t use a tool they don’t trust, so the interface mattered as much as the model. Santharao got Formulary IQ’s savings analysis onto a single screen that a committee could read and act on.</p>
+        <footer><b>Tulasee Rao Chintha</b> · CTO &amp; Co-Founder, InpharmD · <a href="https://www.linkedin.com/in/tulaseeraochintha/" target="_blank" rel="noopener">LinkedIn<span class="cs-sr"> (opens in a new tab)</span></a></footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- 7 · NEXT + MORE (dark) -->
+  <section class="cs-sec tone-dark" aria-labelledby="cs-next">
+    <div class="wrap">
+      <span class="eyebrow"><span class="dot">◆</span> What I’d do next · not shipped</span>
+      <h2 id="cs-next" class="cs-h2 cs-rv">Where I’d take it.</h2>
+      <ul class="cs-next">
+        <li class="cs-rv"><b>Explain the headline</b>How the savings figure is calculated.</li>
+        <li class="cs-rv"><b>Flag drift live</b>Not at the quarterly review.</li>
+        <li class="cs-rv"><b>Reasoning on the model</b>Committee comments on a scenario.</li>
+        <li class="cs-rv"><b>Stamp every export</b>So no file loses its context.</li>
+      </ul>
+      <h2 class="cs-h2" style="margin-top:clamp(64px,8vw,104px)">More case studies</h2>
+      <div class="cs-more">
+        <a href="case-brightcone.html"><img src="assets/img/v3/case/brightcone/today.webp" alt="" loading="lazy" decoding="async"><span><b>Brightcone.ai</b><em>AI agents an enterprise will trust.</em></span></a>
+        <a href="case-veridx.html"><img src="assets/img/v3/screens/veridx/veridx_screen.webp" alt="" loading="lazy" decoding="async"><span><b>Veridx.ai</b><em>AI findings an attorney can trace.</em></span></a>
+      </div>
+      <div class="cs-end-actions">
+        <a class="btn btn-primary" href="mailto:san.nowpada@gmail.com">Email me about this project</a>
+        <a class="btn btn-ghost" href="index-v3.html#work">Back to all work</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="cs-foot tone-dark"><div class="wrap">© 2026 Santharao Nowpada · Senior UI/UX Designer · Hyderabad, India</div></footer>
+<script src="assets/js/case.js"></script>
+</body>
+</html>

@@ -1,0 +1,199 @@
+/* v3.css — additions for index-v3.html only, loaded after the other sheets.
+   Skip link, availability line, copy-email buttons, screen loading states,
+   and the footer contact strip. Uses the tokens declared in main.css. */
+
+.v3-sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* skip link: off-screen until a keyboard user tabs to it */
+.v3-skip{position:fixed;left:16px;top:-80px;z-index:1000;padding:12px 18px;border-radius:var(--button-radius);
+  background:var(--accent);color:var(--accent-ink);font:600 14px/1.2 'Inter',sans-serif;text-decoration:none;transition:top .2s var(--ease)}
+.v3-skip:focus{top:12px;outline:2px solid var(--fg);outline-offset:2px}
+
+/* availability: full wording on wide screens, short form on phones */
+.v3-av-short{display:none}
+@media(max-width:640px){
+  .v3-av-full{display:none}
+  .v3-av-short{display:inline}
+}
+
+/* copy-email button: icon swaps to a tick once copied */
+.v3-copy{display:inline-flex;align-items:center;justify-content:center;cursor:pointer}
+.v3-copy svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.v3-copy .v3-ic-done{display:none}
+.v3-copy.is-done{color:var(--accent);border-color:var(--accent)}
+.v3-copy.is-done .v3-ic-copy{display:none}
+.v3-copy.is-done .v3-ic-done{display:block}
+.hero[data-hero="portrait"] .hero-actions .v3-copy{padding:0;width:44px;align-self:stretch}
+@media(max-width:640px){
+  .hero[data-hero="portrait"] .hero-actions{grid-template-columns:1.2fr 1fr 44px}
+  .hero[data-hero="portrait"] .hero-actions .v3-copy{padding:0;width:44px}
+}
+:root[data-theme="light"] .v3-copy.is-done{color:#4C7A00;border-color:#6FA30A}
+
+/* freelance work cards: client named in type (no logo yet) and an "In progress" status in place of the link */
+.v3-brand-name{font:600 17px/1.2 'Space Grotesk',sans-serif;letter-spacing:-.01em;color:var(--fg)}
+.v3-status{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:1px dashed var(--line-strong);
+  border-radius:var(--button-radius);color:var(--fg-muted);font:500 12px/1 'Inter',sans-serif;white-space:nowrap}
+.v3-status::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent)}
+:root[data-theme="light"] .v3-status::before{background:#6FA30A}
+
+/* ---- creative direction: calmer page, the work is the hero ---- */
+/* hero: the portrait and headline carry it; floating client tags and the stamp go */
+.hero .cursor-tag,.hero .ct-pin,.hero .portrait-stamp{display:none!important}
+/* product cards: the screen gets the larger share of the row */
+@media(min-width:861px){
+  .wcard-in{grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr)}
+}
+/* minor loops stop; the globe, dial, aeroplane and landscape keep moving */
+.wcard::after{animation:none}
+.hud{animation:none}
+.rec-seal .ring{animation:none}
+
+/* ---- Websites: compact grid under the product cards ---- */
+.v3-sites-head{margin-top:clamp(56px,7vw,96px);max-width:640px}
+.v3-sites-h{font-size:clamp(22px,2.2vw,30px);letter-spacing:-.02em;margin-top:12px}
+.v3-sites-head p{color:var(--fg-muted);margin-top:10px;font-size:15px;line-height:1.6}
+.v3-sites{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:28px}
+.v3-site{display:flex;flex-direction:column;min-width:0;border:1px solid var(--line-strong);border-radius:16px;overflow:hidden;
+  background:linear-gradient(160deg,rgba(255,255,255,.045),rgba(255,255,255,.012))}
+.v3-site-open{position:relative;display:block;width:100%;aspect-ratio:16/10;padding:0;border:0;border-bottom:1px solid var(--line);
+  background:var(--bg-2);cursor:zoom-in;overflow:hidden}
+.v3-site-open img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform .5s var(--ease)}
+.v3-site-open:hover img{transform:scale(1.03)}
+.v3-site-open:focus-visible{outline:2px solid var(--accent);outline-offset:-3px}
+.v3-site-hint{position:absolute;right:12px;bottom:12px;padding:9px 13px;border-radius:999px;background:rgba(5,8,13,.8);
+  color:#F4F7FB;font:500 12px/1 'Inter',sans-serif;opacity:0;transition:opacity .2s}
+.v3-site-open:is(:hover,:focus-visible) .v3-site-hint{opacity:1}
+@media(hover:none){.v3-site-hint{opacity:1}}
+.v3-site-copy{display:flex;flex-direction:column;gap:8px;flex:1;padding:18px 20px 20px}
+.v3-site .domain{font:500 11px/1.4 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.v3-site h4{font-family:var(--font-display);font-weight:600;font-size:19px;letter-spacing:-.015em;line-height:1.15;color:var(--fg)}
+.v3-site .wcard-sub{display:block;margin-top:4px;font:500 13.5px/1.3 'Inter',sans-serif;letter-spacing:-.01em;color:var(--fg-muted)}
+.v3-site .wcard-summary{font-size:13.5px;line-height:1.55;color:var(--fg-muted);display:-webkit-box;-webkit-box-orient:vertical;
+  -webkit-line-clamp:3;line-clamp:3;overflow:hidden}
+.v3-site-foot{margin-top:auto;padding-top:10px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.v3-site-role{font:500 12.5px/1.3 'Inter',sans-serif;color:var(--fg-muted)}
+.v3-site-role>span{margin-right:7px;font:500 11px/1 'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--fg-dim)}
+.v3-site .wcard-link{padding:10px 13px}
+:root[data-theme="light"] .v3-site{background:#fff}
+:root[data-theme="light"] .v3-site .domain{color:#4C7A00}
+@media(max-width:1100px){.v3-sites{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* phones: one swipeable row instead of five stacked cards */
+@media(max-width:640px){
+  .v3-sites{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:84%;gap:14px;overflow-x:auto;
+    scroll-snap-type:x mandatory;padding-bottom:8px;overscroll-behavior-x:contain}
+  .v3-site{scroll-snap-align:start}
+}
+
+/* "Read case study" on a work card: the primary action, beside "Visit website" */
+.v3-case-link{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:44px;padding:10px 16px;
+  border-radius:var(--button-radius);background:var(--accent);color:var(--accent-ink);font:600 12.5px/1 'Inter',sans-serif;
+  white-space:nowrap;transition:transform .2s var(--ease),box-shadow .2s var(--ease)}
+.v3-case-link svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.v3-case-link:hover{transform:translateY(-2px);box-shadow:0 10px 30px -8px var(--accent-glow)}
+.wcard-footer:has(.v3-case-link) .wcard-brand{flex-basis:100%}
+
+/* links inside FAQ answers */
+.faq-a a{color:var(--fg);text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:3px}
+.faq-a a:hover{color:var(--accent)}
+:root[data-theme="light"] .faq-a a{text-decoration-color:#6FA30A}
+:root[data-theme="light"] .faq-a a:hover{color:#4C7A00}
+
+/* case-study screens: neutral while loading, honest if the image fails */
+.v3-ph-fail{display:none;font-size:12px;color:var(--fg-muted);position:relative;z-index:1}
+.is-failed .shot-ph-chip{display:none}
+.is-failed .v3-ph-fail{display:block}
+
+/* Pause motion control — under the client globe and in the footer */
+.v3-motion{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:var(--button-radius);
+  border:1px solid var(--line-strong);background:transparent;color:var(--fg-muted);cursor:pointer;
+  font:500 13px/1 'Inter',sans-serif;transition:color .2s,border-color .2s}
+.v3-motion:hover{color:var(--fg);border-color:var(--fg-muted)}
+.v3-motion svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.v3-motion .v3-ic-play{display:none;fill:currentColor;stroke:none}
+.v3-motion[aria-pressed="true"] .v3-ic-pause{display:none}
+.v3-motion[aria-pressed="true"] .v3-ic-play{display:block}
+.v3-motion-row{display:flex;justify-content:center;padding:14px 0 6px;position:relative;z-index:2}
+
+/* Experience: cards between two stops fade, but never blur, so text stays readable mid-scroll */
+.pane{filter:none}
+
+/* Smallest labels: nothing under 11px, at any width */
+html .hero[data-hero="portrait"] .hero-pill,
+html .hero-for i,
+html .hs dt,
+html .clients-band .hud-cols .hud .hud-l,
+html .hud-l,
+html .logo small,
+html .wcard-head .domain,
+html .wcard-role-k,
+html .wcard-brand-k,
+html .wcard-outcome-t > span,
+html .wcard-ledger dt,
+html .mob-copy .domain,
+html .mob-plat,
+html .mob-status,
+html .mob-copy dt,
+html .mob-role > span,
+html .mob-former,
+html .mob-sec li .n,
+html .pane-era,
+html .pane-idx i,
+html .kit-lbl .kl-short,
+html .af-pass-k,
+html .af-li,
+html .nv-manifesto-label,
+html .pf-cv-tag,
+html .v3-tag,
+html .guide-toggle-copy > span{font-size:11px}
+html .captile span,
+html .hud-row span,
+html .hud-f,
+html .ha-p,
+html .pane-more{font-size:11.5px}
+
+html .pf--refined .pf-cv-tag{font-size:11px}
+@media(max-width:640px){
+  html .cap-tools .captile span:not(.captile-ic),
+  html .cap-tools .captile span[data-short]::after,
+  html .cap-skills .captile span:not(.captile-ic),
+  html .clients-band .hud-row span{font-size:11px}
+  html .cap-tools .captile span[data-short]{font-size:0}
+}
+
+/* Phones: 44px tap targets */
+@media(max-width:640px){
+  .v3-skip{padding:14px 18px}
+  .nav .brand,.foot .brand{min-height:44px}
+  .nav-cta .theme-toggle,.nav-cta .nav-toggle{width:44px;height:44px}
+  .nav-cta .btn{min-height:44px}
+  .work-nav-list a{min-height:44px}
+  .mob-switch button{min-height:44px}
+  .mob-xref{min-height:44px}
+  .pane-more{min-height:44px;margin-top:2px}
+  .af-autoplay,.af-li,.af-pass-go{min-height:44px}
+  .v3-foot-mail a{display:inline-flex;align-items:center;min-height:44px}
+  /* the first achievement of every role reads in full; the rest still fold */
+  .pane:not(.is-open) .pane-list li:first-child{display:block;-webkit-line-clamp:unset;line-clamp:none;overflow:visible}
+}
+@media(max-width:360px){
+  .nav-cta .theme-toggle,.nav-cta .nav-toggle{width:40px;height:40px}
+}
+
+/* footer contact strip */
+.v3-foot-links{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;font:500 13.5px/1.4 'Inter',sans-serif}
+.v3-foot-links a{color:var(--fg-muted);text-decoration:underline;text-decoration-color:transparent;text-underline-offset:4px;
+  transition:color .2s,text-decoration-color .2s}
+.v3-foot-links a:is(:hover,:focus-visible){color:var(--fg);text-decoration-color:currentColor}
+.v3-foot-mail{display:inline-flex;align-items:center;gap:6px}
+.v3-foot-mail a{color:var(--fg)}
+.v3-foot-links .v3-copy{width:36px;height:36px;border-radius:10px;border:1px solid var(--line-strong);background:transparent;color:var(--fg-muted)}
+.v3-foot-links .v3-copy:hover{color:var(--fg);border-color:var(--fg-muted)}
+.v3-foot-links .v3-copy svg{width:16px;height:16px}
+.v3-tag{font:500 10px/1 'JetBrains Mono',monospace;letter-spacing:.08em;color:var(--fg-dim)}
+@media(max-width:640px){
+  .foot{flex-direction:column;align-items:flex-start}
+  .v3-foot-links{flex-direction:column;align-items:flex-start;gap:0}
+  .v3-foot-links > a{display:flex;align-items:center;gap:8px;min-height:44px}
+  .v3-foot-links .v3-copy{width:44px;height:44px}
+}
