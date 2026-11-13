@@ -1,12 +1,41 @@
 /* v3.js — for index-v3.html: copy-email buttons (hero, footer) and the "Pause motion" control.
    The tick shows for four seconds; #v3Status announces results to screen readers. */
 
+/* All projects: filter chips + "show all". Collapsed, a filter shows its first nine matches. */
+(function(){
+  const grid=document.getElementById('workAll'); if(!grid) return;
+  const tiles=[...grid.querySelectorAll('.v3-proj')], chips=[...document.querySelectorAll('.v3-chip')];
+  const more=document.getElementById('projMore'), status=document.getElementById('projStatus');
+  let filter='all', open=false;
+  const LIMIT=9;
+  function apply(announce){
+    const match=tiles.filter(t=>filter==='all'||t.dataset.cats.split(' ').includes(filter));
+    tiles.forEach(t=>{ t.hidden=true; });
+    match.forEach((t,i)=>{ t.hidden=!open && i>=LIMIT; });
+    const hiddenCount=match.length-Math.min(match.length,open?match.length:LIMIT);
+    more.hidden=match.length<=LIMIT;
+    more.setAttribute('aria-expanded',String(open));
+    more.textContent=open?'Show fewer':'Show all '+match.length+(filter==='all'?' projects':'');
+    if(announce&&status) status.textContent=match.length+' projects'+(hiddenCount?', '+(match.length-hiddenCount)+' shown':'')+'.';
+  }
+  chips.forEach(c=>c.addEventListener('click',()=>{
+    filter=c.dataset.filter; open=false;
+    chips.forEach(x=>x.setAttribute('aria-pressed',String(x===c)));
+    apply(true);
+  }));
+  more.addEventListener('click',()=>{
+    open=!open; apply(true);
+    if(!open) document.getElementById('all-projects').scrollIntoView({block:'start'});
+  });
+  apply(false);
+})();
+
 /* Pause motion: html.v3-still is read by main-v3.js (v3Still) to hold its JS loops, and
    here every looping CSS animation is paused. One-off entrances are left alone so nothing
    is frozen half-revealed. The choice is remembered per browser. */
 (function(){
   const root=document.documentElement;
-  const btns=[...document.querySelectorAll('.v3-motion')];
+  const btns=[...document.querySelectorAll('.v3-motion[aria-pressed]')];  // not #projMore, which shares the button style
   const status=document.getElementById('v3Status');
   const loops=()=>document.getAnimations().filter(a=>a.effect&&a.effect.getComputedTiming().iterations===Infinity);
   let sweep=null;
@@ -43,4 +72,99 @@
       } else { failed(); }
     });
   });
+})();
+
+/* Hero ridge: the pen tool draws the path left to right, once, as the sun comes up.
+   The nib rides the line's tip and leans with the curve; each anchor drops in as the pen
+   passes it; at the summit the pen pauses while the bezier handles pull out, then it
+   finishes the slope and fades. Reduced motion or "Pause motion": the finished path,
+   no pen (the CSS fallback draw in v3.css also covers a page without this script). */
+(function(){
+  const scene=document.querySelector('.hs-scene'); if(!scene) return;
+  const line=scene.querySelector('.hs-chart'), pen=scene.querySelector('.hs-pen');
+  const tilt=pen&&pen.querySelector('.hs-pen-r'), peak=scene.querySelector('.hs-peak');
+  if(!line||!pen||!tilt||!peak||typeof line.getPointAtLength!=='function') return;
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches) return;
+  if(document.documentElement.classList.contains('v3-still')) return;
+  let saved=null; try{ saved=localStorage.getItem('motion'); }catch(e){}
+  if(saved==='still') return;
+
+  const L=line.getTotalLength();
+  // arc length at a given x (x only grows along this path)
+  const lenAtX=x=>{ let lo=0,hi=L; for(let i=0;i<30;i++){ const m=(lo+hi)/2; if(line.getPointAtLength(m).x<x) lo=m; else hi=m; } return (lo+hi)/2; };
+  const anchors=[...scene.querySelectorAll('.hs-pt')].map(r=>({el:r,at:lenAtX(+r.getAttribute('x')+(+r.getAttribute('width'))/2)}));
+  const summit=lenAtX(+peak.querySelector('.hs-anchor').getAttribute('x')+5);
+
+  const easeIO=t=>-(Math.cos(Math.PI*t)-1)/2;          // gentle start and stop
+  const easeOut=t=>1-Math.pow(1-t,3);
+  const T0=650, CLIMB=2300, HOLD=520, DESCEND=950;     // ms
+
+  scene.classList.add('hs-penning');
+  let start=0, angle=0, peakOn=false;
+
+  function place(len){
+    const p=line.getPointAtLength(len);
+    const q=line.getPointAtLength(Math.min(L,len+6)), o=line.getPointAtLength(Math.max(0,len-6));
+    const slope=Math.atan2(q.y-o.y,q.x-o.x)*180/Math.PI;  // follow the curve, half as much
+    angle+=((38+slope*.5)-angle)*.18;
+    pen.setAttribute('transform','translate('+p.x.toFixed(1)+','+p.y.toFixed(1)+')');
+    tilt.setAttribute('transform','rotate('+angle.toFixed(2)+') scale(1.15)');
+    line.style.strokeDashoffset=(1-len/L).toFixed(4);
+    anchors.forEach(a=>{ if(len>=a.at) a.el.classList.add('is-on'); });
+    if(!peakOn&&len>=summit-.5){ peakOn=true; peak.classList.add('is-on'); }
+  }
+  function frame(now){
+    if(!start) start=now;
+    const t=now-start-T0;
+    let len;
+    if(t<0) len=0;
+    else if(t<CLIMB) len=summit*easeIO(t/CLIMB);
+    else if(t<CLIMB+HOLD) len=summit;
+    else if(t<CLIMB+HOLD+DESCEND) len=summit+(L-summit)*easeOut((t-CLIMB-HOLD)/DESCEND);
+    else { place(L); pen.classList.remove('is-on'); return; }
+    if(t>=0) pen.classList.add('is-on');
+    place(len);
+    requestAnimationFrame(frame);
+  }
+  angle=38;
+  place(0);
+  requestAnimationFrame(frame);
+})();
+
+/* Hero scene depth: every layer of the scenery sits at its own depth (data-z, sun far, near hills 1).
+   The pointer tilts the layers against each other with an eased follow, and scrolling lets the far
+   layers drift down slower than the near hills, so the sun sets behind the ridges as you leave.
+   Off for touch, reduced motion and "Pause motion". */
+(function(){
+  const hero=document.querySelector('.hero.has-scene'); if(!hero) return;
+  const layers=[...hero.querySelectorAll('.hs-layer')].map(g=>({g,z:parseFloat(g.getAttribute('data-z'))||0}));
+  if(!layers.length) return;
+  const reduced=matchMedia('(prefers-reduced-motion:reduce)'), fine=matchMedia('(hover:hover) and (pointer:fine)');
+  const root=document.documentElement;
+  const off=()=>reduced.matches||root.classList.contains('v3-still');
+  let tx=0,ty=0,cx=0,cy=0,raf=0;
+  function frame(){
+    raf=0;
+    if(off()) return;
+    cx+=(tx-cx)*.07; cy+=(ty-cy)*.07;
+    const s=Math.max(0,Math.min(window.scrollY,window.innerHeight*1.2));
+    layers.forEach(({g,z})=>{
+      const x=-cx*z*30, y=-cy*z*12+s*(1-z)*.22;
+      g.setAttribute('transform','translate('+x.toFixed(2)+' '+y.toFixed(2)+')');
+    });
+    if(Math.abs(tx-cx)>.0005||Math.abs(ty-cy)>.0005) raf=requestAnimationFrame(frame);
+  }
+  const kick=()=>{ if(!raf&&!off()) raf=requestAnimationFrame(frame); };
+  if(fine.matches){
+    hero.addEventListener('pointermove',e=>{
+      const r=hero.getBoundingClientRect();
+      tx=(e.clientX-r.left)/r.width-.5; ty=(e.clientY-r.top)/r.height-.5; kick();
+    },{passive:true});
+    hero.addEventListener('pointerleave',()=>{ tx=0; ty=0; kick(); });
+  }
+  window.addEventListener('scroll',()=>{ if(window.scrollY<window.innerHeight*1.3) kick(); },{passive:true});
+  document.addEventListener('v3:motion',()=>{
+    if(off()){ tx=ty=cx=cy=0; layers.forEach(l=>l.g.removeAttribute('transform')); } else kick();
+  });
+  kick();
 })();

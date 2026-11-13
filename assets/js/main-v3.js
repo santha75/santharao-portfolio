@@ -640,7 +640,7 @@ const v3Still=()=>document.documentElement.classList.contains('v3-still');
   (function(){
     const dialog=document.getElementById('workLightbox');
     if(!dialog || typeof dialog.showModal!=='function') return;
-    const cards=[...document.querySelectorAll('#workstack .wcard, #workSites .v3-site')];
+    const cards=[...document.querySelectorAll('#workstack .wcard, #workSites .v3-site, #workAll .v3-proj')];
     const image=dialog.querySelector('#workLightboxImage');
     const visual=dialog.querySelector('.work-lightbox-visual');
     const error=dialog.querySelector('.work-lightbox-error');
@@ -812,10 +812,11 @@ const v3Still=()=>document.documentElement.classList.contains('v3-still');
 
       { era:3, mark:'2026', when:'2026 – Present',
         role:'Freelance UI/UX Designer', co:'Independent · US and India',
-        thesis:'From brief to browser, for clinics and brands.',
+        thesis:'From brief to browser, for products and brands.',
         pts:[
-          'Smile Gallery, a physiologic-dentistry practice in Melbourne, Florida: designing and building an editorial site that leads with the doctor, the technology and patient video stories, with booking one tap away.',
-          'Anything Concrete, an architectural finishes brand in Hyderabad: an interactive finish picker across wall and floor systems, project stories, technical specs and an enquiry form that takes drawings.',
+          'Cine Netra, a film-finance console: reviewed 28 concept screens, fixed 16 pain points, and built the decision-first version in code over seven rounds.',
+          'Health Xperts, a clinic platform: patient and doctor apps for six roles in three languages, from an audit of 155 staff screens.',
+          'Websites designed and built for The Smile Gallery (Florida), Anything Concrete, DiscoveredBy.ai, OnlineCompiler.io and The Skill Site.',
           'R-Clinic (MedOnGo): refined the consultation, pre- and post-consultation flows of a telehealth platform for patients and clinicians.'
         ],
         tools:[['Fg','Figma'],['Cl','Claude']],
