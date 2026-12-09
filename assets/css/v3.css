@@ -118,7 +118,7 @@
 .v3-rules li span{display:block;margin-top:3px;font-size:13px;line-height:1.4;color:var(--fg-muted)}
 :root[data-theme="light"] .v3-rules-k{color:#4C7A00}
 @media(max-width:1100px){.v3-rules ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:640px){.v3-rules{padding:16px}.v3-rules ul{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.v3-rules{padding:16px;flex-direction:column;align-items:stretch;gap:14px}.v3-rules ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 14px}}
 
 /* ---- all projects: filter chips + compact tiles, first nine until expanded ---- */
 .v3-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
@@ -382,6 +382,8 @@ html .pf--refined .pf-cv-tag{font-size:11px}
 .v3-foot-links a{color:var(--fg-muted);text-decoration:underline;text-decoration-color:transparent;text-underline-offset:4px;
   transition:color .2s,text-decoration-color .2s}
 .v3-foot-links a:is(:hover,:focus-visible){color:var(--fg);text-decoration-color:currentColor}
+/* tablet and up: footer links get a 32px tap height (phones already have 44px) */
+@media(min-width:641px){.v3-foot-links > a,.v3-foot-mail > a{display:inline-flex;align-items:center;min-height:32px}}
 .v3-foot-mail{display:inline-flex;align-items:center;gap:6px}
 .v3-foot-mail a{color:var(--fg)}
 .v3-foot-links .v3-copy{width:36px;height:36px;border-radius:10px;border:1px solid var(--line-strong);background:transparent;color:var(--fg-muted)}

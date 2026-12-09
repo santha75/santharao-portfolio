@@ -511,7 +511,8 @@
 @media(max-width:700px){
   .bc-orbit,.fiq-table{aspect-ratio:auto;width:100%}
   .bc-orbit-ring,.bc-orbit-core,.fiq-table-top{display:none}
-  .bc-node,.fiq-seat{position:static;transform:none;width:auto;margin-top:10px}
+  /* .bc-orbit raises specificity over .bc-node.n1/.n3, whose translateX(-50%) pushed two cards off-screen */
+  .bc-orbit .bc-node,.fiq-seat{position:static;transform:none;width:auto;margin-top:10px}
 }
 @media(max-width:640px){
   .cs-back-l,.cs-cta-l{display:none}

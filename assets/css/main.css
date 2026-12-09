@@ -1327,11 +1327,8 @@
   .cap-tiles.cap-tools{grid-template-columns:repeat(10,minmax(0,1fr));padding-bottom:4px}
   .cap-tiles.cap-skills{grid-template-columns:repeat(7,minmax(0,1fr))}
   @media (max-width:860px){
-    /* ten tiles cannot share a row here — the row scrolls sideways instead of wrapping */
-    .cap-tiles.cap-tools{display:flex;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;
-      overscroll-behavior-x:contain;scroll-padding-left:16px}
-    .cap-tiles.cap-tools::-webkit-scrollbar{display:none}
-    .cap-tools .captile{flex:0 0 94px;scroll-snap-align:start}
+    /* ten tiles cannot share a row here: two rows of five, so no logo hides past the edge */
+    .cap-tiles.cap-tools{grid-template-columns:repeat(5,minmax(0,1fr))}
   }
   .captile{position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;gap:9px;padding:15px 6px;
     border:1px solid var(--line);border-radius:13px;background:var(--bg-2);opacity:0;min-width:0;
@@ -1410,7 +1407,10 @@
     .cap-skills .captile{gap:5px;padding:5px 9px 5px 6px;border-radius:9px}
     .cap-skills .captile-ic{width:17px;height:17px;border:0;border-radius:5px}
     .cap-skills .captile-ic svg{width:12.5px;height:12.5px}
-    .cap-skills .captile span:not(.captile-ic){font-size:10.5px;letter-spacing:-.01em}
+    /* the resume skill names fit two to a row here, so an even 2-column grid replaces the ragged wall */
+    .cap-tiles.cap-skills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+    .cap-tiles.cap-skills::after{display:none}
+    .cap-skills .captile span:not(.captile-ic){font-size:11.5px;letter-spacing:-.01em;white-space:normal}
   }
   @media (prefers-reduced-motion:reduce){ .orbit-spin,.orbit-sweep,.ob-in{animation:none} }
 
@@ -3327,6 +3327,8 @@
     .pstep{border-left:0;border-top:1px solid var(--line)}
     .pstep:first-child{border-top:0}
   }
+  /* up to 420px the CTA's glyph pushed it into the brand name; the label alone stays */
+  @media (max-width:420px){ .nav-cta .btn .bi{display:none} }
   /* 320-360px: brand, CTA, theme toggle and menu no longer fit at full size,
      so the CTA drops its glyph and everything tightens a step */
   @media (max-width:360px){

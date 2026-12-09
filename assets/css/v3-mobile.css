@@ -134,6 +134,14 @@ html .mob-sec{overflow:clip}
 .hx-stop.is-act em{opacity:1;transform:none}
 .hx-stop:first-of-type em{left:-8px}
 .hx-stop:last-of-type em{right:-8px}
+/* .hx-dot (also a span) follows the last stop, so :last-of-type never matched it and its labels ran off-screen */
+.hx-stop:nth-last-child(2) em{right:-8px}
+/* end labels hang inward from their dot (a zero-width grid ignores justify-self) */
+.hx-stop:first-of-type b,.hx-stop:nth-last-child(2) b{position:absolute;top:13.5px}
+.hx-stop:first-of-type b{left:-8px}
+.hx-stop:nth-last-child(2) b{right:-8px}
+/* small phones: the second and second-to-last bubbles open inward too */
+@media (max-width:480px){.hx-stop:nth-child(3) em{left:-8px}.hx-stop:nth-last-child(3) em{right:-8px}}
 .hx-dot{position:absolute;left:0;top:0;width:7px;height:7px;margin:-3.5px 0 0 -3.5px;border-radius:50%;background:#fff;box-shadow:0 0 12px #fff,0 0 2px var(--lime);opacity:0}
 
 /* ---------------------------------------------------------------- InnPro */

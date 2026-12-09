@@ -296,7 +296,7 @@ RULES = NL.join([
     '      </div>', ''])
 html = html[:pa] + '<div class="process v3-proc reveal">' + NL + NL.join(steps) + NL + '      </div>' + NL + NL + RULES + NL + '      ' + html[pb:]
 html = sub1(html, r'<h2>How I work\.</h2>\s*<p>[^<]*</p>',
-           '<h2>How I work, on one real project.</h2>' + NL + '        <p>Cine Netra, a film-finance console: from 28 concept screens to the version I built in code.</p>')
+           '<h2>How I work, on one real project.</h2>' + NL + '        <p>Cine Netra, a money dashboard for film producers: from the client’s 28 concept screens to a clear version in seven rounds.</p>')
 
 # ---------------------------------------------------------------- about card + experience intro
 html = sub1(html, r'<p class="nv-lead">.*?</p>',
