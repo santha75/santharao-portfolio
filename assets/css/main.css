@@ -1354,10 +1354,12 @@
   .captile-ic .cap-logo--light{display:none}
   :root[data-theme="light"] .captile-ic .cap-logo--light{display:block}
   :root[data-theme="light"] .captile-ic .cap-logo--dark{display:none}
-  .cap-panel.in .captile .captile-ic{animation:iconglow 9.6s ease-in-out calc(1.6s + var(--i,0)*0.3s) infinite}
+  /* fill switches in one step (iconfill): fading colour and background together made the icon vanish mid-glow */
+  .cap-panel.in .captile .captile-ic{animation:iconglow 9.6s ease-in-out calc(1.6s + var(--i,0)*0.3s) infinite,iconfill 9.6s steps(1,end) calc(1.6s + var(--i,0)*0.3s) infinite}
   .cap-panel.in .captile .captile-ic--brand{animation-name:brandglow}
-  @keyframes iconglow{0%,4%,16%,100%{background:var(--surface);border-color:var(--line-strong);color:var(--accent);transform:none}
-    8%,12%{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);transform:rotate(-6deg) scale(1.1)}}
+  @keyframes iconglow{0%,4%,16%,100%{transform:none}8%,12%{transform:rotate(-6deg) scale(1.1)}}
+  @keyframes iconfill{0%,4%,16%,100%{background:var(--surface);border-color:var(--line-strong);color:var(--accent)}
+    8%,12%{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}}
   @keyframes brandglow{0%,4%,16%,100%{border-color:var(--line-strong);box-shadow:0 0 0 0 transparent;transform:none}
     8%,12%{border-color:var(--brand-ring);box-shadow:0 0 0 3px var(--brand-halo);transform:rotate(-6deg) scale(1.1)}}
   .captile span{font-size:11px;color:var(--fg-muted);text-align:center;line-height:1.28;font-weight:500;transition:color .3s var(--ease);overflow-wrap:anywhere;hyphens:auto}

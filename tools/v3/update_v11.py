@@ -277,10 +277,10 @@ def step(n, label, icon, title, text, img, cap):
         f'          <figure class="v3-pfig"><img src="assets/img/v4/cine-netra/{img}" alt="{cap}" width="1280" height="800" loading="lazy" decoding="async"><figcaption>{cap}</figcaption></figure>',
         '        </div>'])
 steps = [
-    step('01', 'Understand', 'talk', 'Review before redesign', 'I rated all 28 concept screens Keep, Improve or Rethink and named 16 pain points, each with a fix. The worst: the producer had to hunt for the decision.', 'notes.webp', 'Design notes on the concept screens'),
-    step('02', 'Plan', 'plan', 'Structure in grey first', 'A low-fidelity wireframe set the order before any colour: decisions on top, then five health numbers, then the slate of films.', 'lofi.webp', 'Low-fidelity wireframe, numbered against the notes'),
-    step('03', 'Test', 'test', 'Seven versions, each shorter', 'Every round cut what the producer didn’t read. One number, one definition; three signals per film instead of one badge.', 'v4.webp', 'Version 4: one definition per number'),
-    step('04', 'Build', 'code', 'Coded, leading with the answer', 'I built the final console myself. V7, the “Premiere Briefing”, opens on “Cash lasts 10 months” and is about a third shorter than V1.', 'v7.webp', 'V7 Premiere Briefing, built in code'),
+    step('01', 'Understand', 'talk', 'Review before redesign', 'First I reviewed all 28 screens the client had. I listed 16 problems, each with a fix. The biggest: the producer had to search for what needed a decision.', 'notes.webp', 'Design notes on the concept screens'),
+    step('02', 'Plan', 'plan', 'Structure in grey first', 'Before any colour, I planned the page in grey: today’s decisions on top, then five key numbers, then the list of films.', 'lofi.webp', 'Low-fidelity wireframe, numbered against the notes'),
+    step('03', 'Test', 'test', 'Seven versions, each shorter', 'Each version removed what the producer didn’t need. Every number got one clear meaning, and each film got three simple signals.', 'v4.webp', 'Version 4: one definition per number'),
+    step('04', 'Build', 'code', 'Leading with the answer', 'I built the final version in code with Claude Code. It opens with the answer, “Cash lasts 10 months”, and is about a third shorter than the first.', 'v7.webp', 'V7 Premiere Briefing, built in code'),
 ]
 pa = html.index('<div class="process reveal">')
 pb = html.index('<div class="cap-panel skills-panel reveal">', pa)

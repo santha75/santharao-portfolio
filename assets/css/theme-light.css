@@ -499,10 +499,10 @@
 :root[data-theme="light"] .pstep::after{background:linear-gradient(90deg,#6FA30A,rgba(111,163,10,0))}
 :root[data-theme="light"] .captile-ic--brand{--brand-ring:#8FCB1E;--brand-halo:rgba(111,163,10,.16)}
 :root[data-theme="light"] .captile:hover{box-shadow:0 22px 40px -30px rgba(20,40,70,.6),0 0 0 1px rgba(74,115,0,.35)}
-:root[data-theme="light"] .cap-panel.in .captile .captile-ic{animation-name:iconglowLight}
+:root[data-theme="light"] .cap-panel.in .captile .captile-ic{animation-name:iconglow,iconfillLight}
 :root[data-theme="light"] .cap-panel.in .captile .captile-ic--brand{animation-name:brandglow}
-@keyframes iconglowLight{0%,4%,16%,100%{background:var(--surface);border-color:var(--line-strong);color:var(--accent-text);transform:none}
-  8%,12%{background:var(--accent);border-color:#8FCB1E;color:var(--accent-ink);transform:rotate(-6deg) scale(1.1)}}
+@keyframes iconfillLight{0%,4%,16%,100%{background:var(--surface);border-color:var(--line-strong);color:var(--accent-text)}
+  8%,12%{background:var(--accent);border-color:#8FCB1E;color:var(--accent-ink)}}
 
 /* ---------- recognition / faq / legacy cards ---------- */
 :root[data-theme="light"] .card .domain,
