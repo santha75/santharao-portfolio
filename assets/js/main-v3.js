@@ -263,7 +263,7 @@ const v3Still=()=>document.documentElement.classList.contains('v3-still');
         li:'https://www.linkedin.com/in/ashwin1231/',
         photo:'assets/img/v3/people/aswani-kumar.webp',
         logo:'<svg class="lg" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 1.5l4.5 9h-9zM3.7 7h4.6"/></svg>' },
-      { quote:'Our agent workflows were hard to explain, even to ourselves. Santharao turned them into dashboards our enterprise customers could follow and trust. The design system he built meant we could launch three verticals without redesigning each time, and it <b>cut our design-to-dev handoff by about a quarter</b>.',
+      { quote:'Our agent workflows were hard to explain, even to ourselves. Santharao turned them into dashboards our enterprise customers could <b>follow and trust</b>.',
         name:'Naresh Vemparala', role:'Co-Founder & COO', company:'Brightcone.ai', li:'https://www.linkedin.com/in/naresh-vemparala/',
         photo:'assets/img/v3/people/naresh.webp',
         logo:'<svg class="lg" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 1.5l4.5 9h-9z"/></svg>' },
