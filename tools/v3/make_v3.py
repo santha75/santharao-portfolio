@@ -169,7 +169,7 @@ html = rep(html, '<span class="rec-issuer">Recognised by<br>Telangana IT Ministe
            '<span class="rec-issuer">Recognised by<br>Telangana IT Minister · K. T. Rama Rao</span>')
 html = rep(html, '<span class="rec-badge">National</span>', '<span class="rec-badge">Telangana</span>')
 html = rep(html, '<p class="rec-desc">Helped design the user-centred experiences that contributed to the award.</p>',
-           '<p class="rec-desc">Named HackerNoon’s Startup of the Year 2023, with 100,000+ developers on the platform. I led the UI.</p>')
+           '<p class="rec-desc">Named HackerNoon’s Startup of the Year 2023, with 170,000+ developers on the platform. I led the UI.</p>')
 # FAQ 06: point at the published case study
 html = rep(html, '<p>Yes — a deeper Brightcone.ai case study is in the works, and there’s more on my Behance. Happy to walk through project specifics and NDA-safe details on a call.</p>',
            '<p>Yes. There are three full case studies: <a href="case-brightcone.html">Brightcone.ai</a>, <a href="case-formulary.html">Formulary IQ</a> and <a href="case-veridx.html">Veridx.ai</a>, each with the problem, six key decisions and their trade-offs. There’s more on my Behance, and I’m happy to walk through any project on a call, including NDA work.</p>')

@@ -98,7 +98,7 @@ CARDS = [
          logo=('assets/img/logos/micropyramid.svg', 'MicroPyramid'),
          name='RunCode.io',
          line='Code in the browser in one click: no installs, no setup screens, and workspaces a team can share.',
-         fig='100K+', fig_text='developers on the platform. HackerNoon Startup of the Year 2023.',
+         fig='170K+', fig_text='developers on the platform. HackerNoon Startup of the Year 2023.',
          facts=[('−20%', 'design-to-dev time'), ('1', 'click from signup to code')],
          role='UI Lead', year='2020–24', case=None, site=('https://runcode.io/', 'RunCode.io'),
          shot=('assets/img/v3/screens/runcode/runcode_screen_2.webp', 'runcode.io', 'RunCode.io: online developer workspace landing page'),

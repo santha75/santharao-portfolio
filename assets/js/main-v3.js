@@ -258,7 +258,7 @@ const v3Still=()=>document.documentElement.classList.contains('v3-still');
        head-and-shoulders crop; set it when a photo is framed differently).
        =================================================================== */
     const TESTIMONIALS=[
-      { quote:'Santharao worked with us for eleven years, and I rarely had to explain a business problem to him twice. He turned PieTrack from a set of separate modules into one product that our engineers could build on and our customers could pick up quickly. He did the same for RunCode, which now serves <b>100,000+ developers</b>. He also trained most of the designers we hired after him.',
+      { quote:'Santharao worked with us for eleven years, and I rarely had to explain a business problem to him twice. He turned PieTrack from a set of separate modules into one product that our engineers could build on and our customers could pick up quickly. He did the same for RunCode, which now serves <b>170,000+ developers</b>. He also trained most of the designers we hired after him.',
         name:'Aswani Kumar', role:'Founder & CEO', company:'MicroPyramid \u00b7 RunCode.io',
         li:'https://www.linkedin.com/in/ashwin1231/',
         photo:'assets/img/v3/people/aswani-kumar.webp',
@@ -787,11 +787,11 @@ const v3Still=()=>document.documentElement.classList.contains('v3-still');
       { era:0, mark:'2020', when:'2020 – 2024',
         role:'UI Lead', co:'MicroPyramid Informatics',
         thesis:'Owning the system, multiplying the team.',
-        figs:[['20%','faster design-to-dev'],['100k+','RunCode.io users'],['6','designers mentored']],
+        figs:[['20%','faster design-to-dev'],['170k+','RunCode.io users'],['6','designers mentored']],
         pts:[
           'Built a scalable design system and component library — design-to-development turnaround down 20%, rework down with it.',
           'Mentored 6 designers to pixel-accurate delivery across desktop and responsive breakpoints.',
-          'Led UI for RunCode.io: 100,000+ users, HackerNoon Startup of the Year 2023.'
+          'Led UI for RunCode.io: 170,000+ users, HackerNoon Startup of the Year 2023.'
         ],
         tools:[['Fg','Figma'],['FJ','FigJam'],['Zp','Zeplin'],['Pp','Penpot']],
         stack:[['H5','HTML5'],['C3','CSS3'],['Tw','Tailwind'],['Bs','Bootstrap'],['Sa','Sass']] },
@@ -1184,7 +1184,7 @@ const v3Still=()=>document.documentElement.classList.contains('v3-still');
         tools:['Figma','Claude','HTML5'] },
       { city:'Hyderabad', cc:'India',                proj:'RunCode.io',        lat:17.45, lon:78.34,
         logo:'', logoW:114,
-        stats:[['Users served','100K+','Users'],['Award','2023']],
+        stats:[['Users served','170K+','Users'],['Award','2023']],
         tools:['Figma','Sass','Bootstrap','jQuery'] },
       { city:'Dubai',     cc:'United Arab Emirates', proj:'InnPro',            lat:25.20, lon:55.27,
         logo:'assets/img/v3/logos/innpro.webp', logoW:38, logoIcon:true,
