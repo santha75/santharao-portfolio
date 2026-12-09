@@ -12,13 +12,13 @@
   const light = () => document.documentElement.getAttribute('data-theme') === 'light';
 
   const TINT = { 'w-smile': '#4FA3C7', 'w-brightcone': '#2F7BF6', 'w-formulary': '#E08A2E', 'w-theskillsite': '#5B8CFF',
-    'w-onlinecompiler': '#F05A3C', 'w-veridx': '#14B8A6', 'w-cinenetra': '#F2B33D', 'w-ketaki': '#B0303F', 'w-runcode': '#8B5CF6' };
+    'w-onlinecompiler': '#F05A3C', 'w-veridx': '#14B8A6', 'w-cinenetra': '#F2B33D', 'w-ketaki': '#B0303F', 'w-runcode': '#8B5CF6', 'w-concrete': '#B07A4E' };
   // what each project was made with (site_v11 projects.js tools + stack): design tool first, then the build
   const TOOLS = { 'w-smile': ['Claude Code', 'HTML5', 'Three.js'], 'w-brightcone': ['Figma', 'Figma Make', 'Penpot'],
     'w-formulary': ['Figma', 'Claude Code', 'Tailwind'], 'w-theskillsite': ['Claude Code', 'HTML5', 'Three.js'],
     'w-onlinecompiler': ['Claude Code', 'HTML5', 'CSS3'], 'w-veridx': ['Figma', 'Penpot', 'Tailwind'],
     'w-cinenetra': ['Claude Code', 'HTML5', 'SVG charts'], 'w-ketaki': ['Claude Code', 'Three.js', 'Web Audio'],
-    'w-runcode': ['Figma', 'Adobe XD', 'Zeplin'] };
+    'w-runcode': ['Figma', 'Adobe XD', 'Zeplin'], 'w-concrete': ['Claude Code', 'HTML5', 'CSS3'] };
   const LOGO = { 'Claude Code': 'claude', 'Figma': 'figma', 'Figma Make': 'figma-make', 'Penpot': 'penpot', 'Adobe XD': 'adobe-xd', 'Zeplin': 'zeplin',
     'HTML5': 'html5', 'CSS3': 'css3', 'Tailwind': 'tailwind' };
 
