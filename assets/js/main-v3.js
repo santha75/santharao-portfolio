@@ -809,10 +809,10 @@ const v3Still=()=>document.documentElement.classList.contains('v3-still');
       { era:2, mark:'2025', when:'Jan 2025 – Jul 2026',
         role:'UI/UX Designer / UI Lead', co:'Yanthraa Information Systems · part-time',
         thesis:'Making AI legible enough to act on.',
-        figs:[['~25%','faster design-to-dev handoff']],
+        figs:[['~25%','faster handoff to developers (estimate)']],
         pts:[
           'Led end-to-end design for Brightcone.ai — automated actions, human-in-the-loop review and recommendations turned into dashboards that surface the decision in seconds.',
-          'Built reusable tokens and patterns across product, marketing and sales: ~25% faster design-to-dev handoff.',
+          'Created the Brightcone style guide in Figma (colour, type, buttons) and designed every screen on it: an estimated ~25% faster handoff to developers.',
           'Partnered with leadership on investor and enterprise-sales storytelling.'
         ],
         tools:[['Fg','Figma'],['FM','Figma Make'],['Pp','Penpot'],['Cl','Claude'],['AI','Google AI Studio']],
@@ -1168,11 +1168,11 @@ const v3Still=()=>document.documentElement.classList.contains('v3-still');
     const SITES=[
       { city:'Hyderabad', cc:'India',                proj:'Brightcone.ai',     lat:17.39, lon:78.49,
         logo:'assets/img/v3/logos/brightcone.webp', logoW:164,
-        stats:[['Design handoff','−25%','Handoff'],['Verticals shipped','3','Verticals']],
+        stats:[['Faster handoff (est.)','~25%','Handoff est.'],['Verticals shipped','3','Verticals']],
         tools:['Figma','Figma Make','Claude','Tailwind'] },
       { city:'Hyderabad', cc:'India',                proj:'Yanthraa',          lat:17.42, lon:78.45,
         logo:'assets/img/v3/logos/yanthraa.webp', logoW:141,
-        stats:[['Handoff','−25%'],['Surfaces','Product · Web · Sales','Surfaces','3'],['Role','UI Lead']],
+        stats:[['Faster handoff (est.)','~25%'],['Surfaces','Product · Web · Sales','Surfaces','3'],['Role','UI Lead']],
         tools:['Figma','Figma Make','Penpot','Claude'] },
       { city:'Atlanta',   cc:'United States',        proj:'Formulary IQ',      lat:33.75, lon:-84.39,
         logo:'assets/img/v3/logos/inpharmd.webp', logoW:101,

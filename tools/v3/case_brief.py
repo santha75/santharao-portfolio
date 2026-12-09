@@ -21,7 +21,7 @@ PAGES = {
              '<div class="r is-after"><span>After</span><i style="--to:75%"></i><em>−25%</em></div>'
              '<small>Design-to-dev handoff time</small></div>'),
         fig='<b data-count="25" data-pre="~" data-suf="%">~25%</b>',
-        fig_text='faster design-to-dev handoff, from one design system shared by product, marketing and sales.',
+        fig_text='faster design-to-dev handoff (my estimate), with every screen designed on one Figma style guide.',
         stats=[('3', 'verticals launched without a redesign'), ('11', 'feature areas, plus an operator console')],
         drop_band='aria-label="Results in numbers"'),
     'case-formulary.html': dict(

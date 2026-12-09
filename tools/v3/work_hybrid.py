@@ -34,7 +34,7 @@ CARDS = [
          logo=('assets/img/v3/logos/brightcone.webp', 'Brightcone.ai'),
          name='Brightcone.ai',
          line='Agents that show what they did and why, and leave the final call to a person.',
-         fig='−25%', fig_text='design-to-dev handoff time, from one design system shared by product, marketing and sales.',
+         fig='~25%', fig_text='faster handoff to developers (my estimate), with every screen designed on one Figma style guide.',
          facts=[('11', 'feature areas'), ('3', 'verticals, no redesign'), ('4', 'actors designed, the agent included')],
          role='Lead UI/UX, end to end', year='2025–26', case='case-brightcone.html', site=('https://www.brightcone.ai/', 'Brightcone.ai'),
          shot=('assets/img/v3/screens/brightcone/brightcone_screen.webp', 'brightcone.ai/workspace', 'Brightcone.ai work queue: AI insights, agent actions and workspace metrics'),
