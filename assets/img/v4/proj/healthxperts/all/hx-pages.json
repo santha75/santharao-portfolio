@@ -1,0 +1,751 @@
+{
+ "clinic-manager__activity-summary": {
+  "group": "clinic-manager",
+  "page": "activity-summary.html",
+  "title": "Activity summary · Clinic manager",
+  "w": 1100,
+  "h": 713
+ },
+ "clinic-manager__appointments": {
+  "group": "clinic-manager",
+  "page": "appointments.html",
+  "title": "Appointments · Clinic manager",
+  "w": 1100,
+  "h": 1514
+ },
+ "clinic-manager__audit-log": {
+  "group": "clinic-manager",
+  "page": "audit-log.html",
+  "title": "Audit log · Clinic manager",
+  "w": 1100,
+  "h": 1128
+ },
+ "clinic-manager__clinics": {
+  "group": "clinic-manager",
+  "page": "clinics.html",
+  "title": "Clinic settings · Clinic manager",
+  "w": 1100,
+  "h": 866
+ },
+ "clinic-manager__doctors": {
+  "group": "clinic-manager",
+  "page": "doctors.html",
+  "title": "Doctors & availability · Clinic manager",
+  "w": 1100,
+  "h": 1250
+ },
+ "clinic-manager__documents": {
+  "group": "clinic-manager",
+  "page": "documents.html",
+  "title": "Documents · Clinic manager",
+  "w": 1100,
+  "h": 994
+ },
+ "clinic-manager__front-desk": {
+  "group": "clinic-manager",
+  "page": "front-desk.html",
+  "title": "Front desk · Clinic manager",
+  "w": 1100,
+  "h": 768
+ },
+ "clinic-manager__notifications": {
+  "group": "clinic-manager",
+  "page": "notifications.html",
+  "title": "Patient messages · Clinic manager",
+  "w": 1100,
+  "h": 1484
+ },
+ "clinic-manager__overview": {
+  "group": "clinic-manager",
+  "page": "overview.html",
+  "title": "Overview · Clinic manager",
+  "w": 1100,
+  "h": 1601
+ },
+ "clinic-manager__patients": {
+  "group": "clinic-manager",
+  "page": "patients.html",
+  "title": "Patients · Clinic manager",
+  "w": 1100,
+  "h": 1432
+ },
+ "clinic-manager__payments": {
+  "group": "clinic-manager",
+  "page": "payments.html",
+  "title": "Payments · Clinic manager",
+  "w": 1100,
+  "h": 1118
+ },
+ "clinic-manager__sessions": {
+  "group": "clinic-manager",
+  "page": "sessions.html",
+  "title": "My sessions · Clinic manager",
+  "w": 1100,
+  "h": 713
+ },
+ "clinic-manager__sign-in": {
+  "group": "clinic-manager",
+  "page": "sign-in.html",
+  "title": "Sign in · Clinic manager",
+  "w": 1100,
+  "h": 688
+ },
+ "clinic-manager__trends": {
+  "group": "clinic-manager",
+  "page": "trends.html",
+  "title": "Trends · Clinic manager",
+  "w": 1100,
+  "h": 713
+ },
+ "front-desk__appointments": {
+  "group": "front-desk",
+  "page": "appointments.html",
+  "title": "Appointments · Front desk",
+  "w": 1100,
+  "h": 1342
+ },
+ "front-desk__book": {
+  "group": "front-desk",
+  "page": "book.html",
+  "title": "Book a visit · Front desk",
+  "w": 1100,
+  "h": 1027
+ },
+ "front-desk__desk": {
+  "group": "front-desk",
+  "page": "desk.html",
+  "title": "Front desk",
+  "w": 1100,
+  "h": 1208
+ },
+ "front-desk__display": {
+  "group": "front-desk",
+  "page": "display.html",
+  "title": "Waiting-room screen · Front desk",
+  "w": 1100,
+  "h": 688
+ },
+ "front-desk__register": {
+  "group": "front-desk",
+  "page": "register.html",
+  "title": "Register a patient · Front desk",
+  "w": 1100,
+  "h": 953
+ },
+ "front-desk__sessions": {
+  "group": "front-desk",
+  "page": "sessions.html",
+  "title": "My sessions · Front desk",
+  "w": 1100,
+  "h": 688
+ },
+ "front-desk__sign-in": {
+  "group": "front-desk",
+  "page": "sign-in.html",
+  "title": "Sign in · Front desk",
+  "w": 1100,
+  "h": 688
+ },
+ "doctor__availability": {
+  "group": "doctor",
+  "page": "availability.html",
+  "title": "My availability",
+  "w": 1100,
+  "h": 946
+ },
+ "doctor__chat": {
+  "group": "doctor",
+  "page": "chat.html",
+  "title": "Care chat",
+  "w": 1100,
+  "h": 705
+ },
+ "doctor__clinic": {
+  "group": "doctor",
+  "page": "clinic.html",
+  "title": "Choose a clinic",
+  "w": 1100,
+  "h": 688
+ },
+ "doctor__consult": {
+  "group": "doctor",
+  "page": "consult.html",
+  "title": "Consultation",
+  "w": 1100,
+  "h": 1121
+ },
+ "doctor__documents": {
+  "group": "doctor",
+  "page": "documents.html",
+  "title": "Patient documents",
+  "w": 1100,
+  "h": 688
+ },
+ "doctor__recommendations": {
+  "group": "doctor",
+  "page": "recommendations.html",
+  "title": "Doctor recommendations",
+  "w": 1100,
+  "h": 1345
+ },
+ "doctor__schedule": {
+  "group": "doctor",
+  "page": "schedule.html",
+  "title": "My schedule",
+  "w": 1100,
+  "h": 1247
+ },
+ "doctor__sessions": {
+  "group": "doctor",
+  "page": "sessions.html",
+  "title": "My sessions",
+  "w": 1100,
+  "h": 688
+ },
+ "doctor__sign-in": {
+  "group": "doctor",
+  "page": "sign-in.html",
+  "title": "Sign in",
+  "w": 1100,
+  "h": 847
+ },
+ "doctor__substitutions": {
+  "group": "doctor",
+  "page": "substitutions.html",
+  "title": "Medication substitutions",
+  "w": 1100,
+  "h": 907
+ },
+ "pharmacist__queue": {
+  "group": "pharmacist",
+  "page": "queue.html",
+  "title": "Prescription queue · Pharmacist",
+  "w": 1100,
+  "h": 955
+ },
+ "pharmacist__sessions": {
+  "group": "pharmacist",
+  "page": "sessions.html",
+  "title": "My sessions · Pharmacist",
+  "w": 1100,
+  "h": 688
+ },
+ "pharmacist__sign-in": {
+  "group": "pharmacist",
+  "page": "sign-in.html",
+  "title": "Sign in · Pharmacist",
+  "w": 1100,
+  "h": 688
+ },
+ "pharmacist__stock": {
+  "group": "pharmacist",
+  "page": "stock.html",
+  "title": "Stock · Pharmacist",
+  "w": 1100,
+  "h": 1366
+ },
+ "platform-owners__appointments": {
+  "group": "platform-owners",
+  "page": "appointments.html",
+  "title": "Appointments · Platform owners",
+  "w": 1100,
+  "h": 1846
+ },
+ "platform-owners__audit-log": {
+  "group": "platform-owners",
+  "page": "audit-log.html",
+  "title": "Audit log · Platform owners",
+  "w": 1100,
+  "h": 1425
+ },
+ "platform-owners__clinic-admin": {
+  "group": "platform-owners",
+  "page": "clinic-admin.html",
+  "title": "Clinic administration · Platform owners",
+  "w": 1100,
+  "h": 688
+ },
+ "platform-owners__clinics": {
+  "group": "platform-owners",
+  "page": "clinics.html",
+  "title": "Clinics · Platform owners",
+  "w": 1100,
+  "h": 1075
+ },
+ "platform-owners__data-requests": {
+  "group": "platform-owners",
+  "page": "data-requests.html",
+  "title": "Data requests · Platform owners",
+  "w": 1100,
+  "h": 1156
+ },
+ "platform-owners__doctors": {
+  "group": "platform-owners",
+  "page": "doctors.html",
+  "title": "Doctors & availability · Platform owners",
+  "w": 1100,
+  "h": 1616
+ },
+ "platform-owners__documents": {
+  "group": "platform-owners",
+  "page": "documents.html",
+  "title": "Documents · Platform owners",
+  "w": 1100,
+  "h": 1209
+ },
+ "platform-owners__front-desk": {
+  "group": "platform-owners",
+  "page": "front-desk.html",
+  "title": "Front desk · Platform owners",
+  "w": 1100,
+  "h": 1086
+ },
+ "platform-owners__notifications": {
+  "group": "platform-owners",
+  "page": "notifications.html",
+  "title": "Patient messages · Platform owners",
+  "w": 1100,
+  "h": 1304
+ },
+ "platform-owners__overview": {
+  "group": "platform-owners",
+  "page": "overview.html",
+  "title": "Clinics overview · Platform owners",
+  "w": 1100,
+  "h": 1222
+ },
+ "platform-owners__patients": {
+  "group": "platform-owners",
+  "page": "patients.html",
+  "title": "Patients · Platform owners",
+  "w": 1100,
+  "h": 1797
+ },
+ "platform-owners__payments": {
+  "group": "platform-owners",
+  "page": "payments.html",
+  "title": "Payments · Platform owners",
+  "w": 1100,
+  "h": 1443
+ },
+ "platform-owners__sessions": {
+  "group": "platform-owners",
+  "page": "sessions.html",
+  "title": "My sessions · Platform owners",
+  "w": 1100,
+  "h": 688
+ },
+ "platform-owners__sign-in": {
+  "group": "platform-owners",
+  "page": "sign-in.html",
+  "title": "Sign in · Platform owners",
+  "w": 1100,
+  "h": 688
+ },
+ "platform-owners__trends": {
+  "group": "platform-owners",
+  "page": "trends.html",
+  "title": "Trends · Platform owners",
+  "w": 1100,
+  "h": 688
+ },
+ "patient__appointments": {
+  "group": "patient",
+  "page": "appointments.html",
+  "title": "Appointments · Patient",
+  "w": 1100,
+  "h": 751
+ },
+ "patient__bills": {
+  "group": "patient",
+  "page": "bills.html",
+  "title": "Bills · Patient",
+  "w": 1100,
+  "h": 751
+ },
+ "patient__care-history": {
+  "group": "patient",
+  "page": "care-history.html",
+  "title": "Care history · Patient",
+  "w": 1100,
+  "h": 1359
+ },
+ "patient__chat": {
+  "group": "patient",
+  "page": "chat.html",
+  "title": "Care chat · Patient",
+  "w": 1100,
+  "h": 775
+ },
+ "patient__create-account": {
+  "group": "patient",
+  "page": "create-account.html",
+  "title": "Create an account · Patient",
+  "w": 1100,
+  "h": 765
+ },
+ "patient__documents": {
+  "group": "patient",
+  "page": "documents.html",
+  "title": "My documents · Patient",
+  "w": 1100,
+  "h": 751
+ },
+ "patient__family": {
+  "group": "patient",
+  "page": "family.html",
+  "title": "Family · Patient",
+  "w": 1100,
+  "h": 770
+ },
+ "patient__home": {
+  "group": "patient",
+  "page": "home.html",
+  "title": "Home · Patient",
+  "w": 1100,
+  "h": 1068
+ },
+ "patient__lab-tests": {
+  "group": "patient",
+  "page": "lab-tests.html",
+  "title": "Lab tests · Patient",
+  "w": 1100,
+  "h": 751
+ },
+ "patient__medicines": {
+  "group": "patient",
+  "page": "medicines.html",
+  "title": "Medicines · Patient",
+  "w": 1100,
+  "h": 751
+ },
+ "patient__recommendations": {
+  "group": "patient",
+  "page": "recommendations.html",
+  "title": "Doctor recommendations · Patient",
+  "w": 1100,
+  "h": 751
+ },
+ "patient__sessions": {
+  "group": "patient",
+  "page": "sessions.html",
+  "title": "My sessions · Patient",
+  "w": 1100,
+  "h": 751
+ },
+ "patient__sign-in": {
+  "group": "patient",
+  "page": "sign-in.html",
+  "title": "Sign in · Patient",
+  "w": 1100,
+  "h": 688
+ },
+ "patient__vaccinations": {
+  "group": "patient",
+  "page": "vaccinations.html",
+  "title": "Vaccinations · Patient",
+  "w": 1100,
+  "h": 751
+ },
+ "patient__your-data": {
+  "group": "patient",
+  "page": "your-data.html",
+  "title": "Your data · Patient",
+  "w": 1100,
+  "h": 751
+ },
+ "app__add-member": {
+  "group": "app",
+  "page": "add-member.html",
+  "title": "Add member",
+  "w": 780,
+  "h": 1688
+ },
+ "app__bills": {
+  "group": "app",
+  "page": "bills.html",
+  "title": "Bills & payments",
+  "w": 780,
+  "h": 1688
+ },
+ "app__booking": {
+  "group": "app",
+  "page": "booking.html",
+  "title": "Doctor · Book an appointment",
+  "w": 780,
+  "h": 6696
+ },
+ "app__care-plans": {
+  "group": "app",
+  "page": "care-plans.html",
+  "title": "Care plans",
+  "w": 780,
+  "h": 2548
+ },
+ "app__chat": {
+  "group": "app",
+  "page": "chat.html",
+  "title": "Messages",
+  "w": 780,
+  "h": 1688
+ },
+ "app__consent": {
+  "group": "app",
+  "page": "consent.html",
+  "title": "Consent",
+  "w": 1002,
+  "h": 2166
+ },
+ "app__consult-finish": {
+  "group": "app",
+  "page": "consult-finish.html",
+  "title": "Consult · Finish",
+  "w": 780,
+  "h": 3388
+ },
+ "app__consult-patient": {
+  "group": "app",
+  "page": "consult-patient.html",
+  "title": "Consult · Vitals",
+  "w": 780,
+  "h": 3682
+ },
+ "app__consult-record": {
+  "group": "app",
+  "page": "consult-record.html",
+  "title": "Consult · Record",
+  "w": 780,
+  "h": 2028
+ },
+ "app__consult-review": {
+  "group": "app",
+  "page": "consult-review.html",
+  "title": "Consult · Notes",
+  "w": 780,
+  "h": 7086
+ },
+ "app__doctor-appointments": {
+  "group": "app",
+  "page": "doctor-appointments.html",
+  "title": "Schedule",
+  "w": 788,
+  "h": 4278
+ },
+ "app__doctor-availability": {
+  "group": "app",
+  "page": "doctor-availability.html",
+  "title": "Availability",
+  "w": 780,
+  "h": 2656
+ },
+ "app__doctor-help": {
+  "group": "app",
+  "page": "doctor-help.html",
+  "title": "Help",
+  "w": 780,
+  "h": 1866
+ },
+ "app__doctor-home": {
+  "group": "app",
+  "page": "doctor-home.html",
+  "title": "Doctor home",
+  "w": 780,
+  "h": 4400
+ },
+ "app__doctor-messages": {
+  "group": "app",
+  "page": "doctor-messages.html",
+  "title": "Messages",
+  "w": 780,
+  "h": 1688
+ },
+ "app__doctor-notifications": {
+  "group": "app",
+  "page": "doctor-notifications.html",
+  "title": "Notifications",
+  "w": 780,
+  "h": 3384
+ },
+ "app__doctor-profile": {
+  "group": "app",
+  "page": "doctor-profile.html",
+  "title": "Doctor profile",
+  "w": 780,
+  "h": 2630
+ },
+ "app__doctor-records": {
+  "group": "app",
+  "page": "doctor-records.html",
+  "title": "Patient records",
+  "w": 780,
+  "h": 3394
+ },
+ "app__doctor-reminders": {
+  "group": "app",
+  "page": "doctor-reminders.html",
+  "title": "Dose reminders",
+  "w": 780,
+  "h": 2620
+ },
+ "app__doctor-thread": {
+  "group": "app",
+  "page": "doctor-thread.html",
+  "title": "Conversation",
+  "w": 780,
+  "h": 1688
+ },
+ "app__doctor-visit": {
+  "group": "app",
+  "page": "doctor-visit.html",
+  "title": "Visit record",
+  "w": 780,
+  "h": 2088
+ },
+ "app__documents": {
+  "group": "app",
+  "page": "documents.html",
+  "title": "My documents",
+  "w": 780,
+  "h": 1816
+ },
+ "app__family-profiles": {
+  "group": "app",
+  "page": "family-profiles.html",
+  "title": "Family profiles",
+  "w": 780,
+  "h": 2004
+ },
+ "app__family": {
+  "group": "app",
+  "page": "family.html",
+  "title": "Family",
+  "w": 780,
+  "h": 1688
+ },
+ "app__for-you": {
+  "group": "app",
+  "page": "for-you.html",
+  "title": "For You",
+  "w": 780,
+  "h": 3092
+ },
+ "app__front-desk": {
+  "group": "app",
+  "page": "front-desk.html",
+  "title": "Front desk",
+  "w": 780,
+  "h": 6598
+ },
+ "app__help": {
+  "group": "app",
+  "page": "help.html",
+  "title": "Help & support",
+  "w": 780,
+  "h": 2818
+ },
+ "app__labs": {
+  "group": "app",
+  "page": "labs.html",
+  "title": "Tests & lab reports",
+  "w": 780,
+  "h": 1688
+ },
+ "app__medicines": {
+  "group": "app",
+  "page": "medicines.html",
+  "title": "Medication reminders",
+  "w": 780,
+  "h": 1818
+ },
+ "app__notifications": {
+  "group": "app",
+  "page": "notifications.html",
+  "title": "Notifications",
+  "w": 780,
+  "h": 2570
+ },
+ "app__pharmacy": {
+  "group": "app",
+  "page": "pharmacy.html",
+  "title": "Pharmacy",
+  "w": 780,
+  "h": 1892
+ },
+ "app__prescription": {
+  "group": "app",
+  "page": "prescription.html",
+  "title": "Prescription",
+  "w": 780,
+  "h": 1972
+ },
+ "app__profile": {
+  "group": "app",
+  "page": "profile.html",
+  "title": "Profile",
+  "w": 780,
+  "h": 4980
+ },
+ "app__records": {
+  "group": "app",
+  "page": "records.html",
+  "title": "Records",
+  "w": 780,
+  "h": 1688
+ },
+ "app__register": {
+  "group": "app",
+  "page": "register.html",
+  "title": "Create account",
+  "w": 780,
+  "h": 1688
+ },
+ "app__reminders": {
+  "group": "app",
+  "page": "reminders.html",
+  "title": "Reminders",
+  "w": 780,
+  "h": 1688
+ },
+ "app__sign-in": {
+  "group": "app",
+  "page": "sign-in.html",
+  "title": "Sign in",
+  "w": 780,
+  "h": 1688
+ },
+ "app__specialties": {
+  "group": "app",
+  "page": "specialties.html",
+  "title": "All specialties",
+  "w": 780,
+  "h": 10722
+ },
+ "app__today": {
+  "group": "app",
+  "page": "today.html",
+  "title": "Today",
+  "w": 780,
+  "h": 5874
+ },
+ "app__vaccinations": {
+  "group": "app",
+  "page": "vaccinations.html",
+  "title": "Vaccinations",
+  "w": 780,
+  "h": 1688
+ },
+ "app__visit": {
+  "group": "app",
+  "page": "visit.html",
+  "title": "Visit details",
+  "w": 780,
+  "h": 2378
+ },
+ "app__visits": {
+  "group": "app",
+  "page": "visits.html",
+  "title": "Appointments",
+  "w": 780,
+  "h": 1826
+ }
+}

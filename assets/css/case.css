@@ -52,7 +52,7 @@
 .cs-nav .btn{min-height:44px}
 
 /* ---------- type ---------- */
-.cs-sec{padding:clamp(72px,10vw,140px) 0}
+.cs-sec{padding:clamp(64px,8vw,116px) 0}
 .cs-h2{font-size:clamp(30px,4.2vw,58px);letter-spacing:-.035em;line-height:1.02;margin-top:16px;max-width:18ch}
 .cs-h2 em{font-style:normal;color:var(--acc-txt)}
 .cs-lede{max-width:52ch;margin-top:18px;font-size:clamp(16px,1.3vw,18.5px);line-height:1.6;color:var(--fg-muted)}
@@ -152,7 +152,7 @@
 @media(prefers-reduced-motion:reduce){.cs-js .cx-panel:not([hidden]){animation:none}}
 
 /* ---------- decisions: each one a full-width scene ---------- */
-.dz{padding:clamp(72px,9vw,128px) 0}
+.dz{padding:clamp(56px,6.5vw,96px) 0}
 .dz-grid{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1.38fr);gap:clamp(28px,4.5vw,72px);align-items:center}
 .dz.is-flip .dz-grid{grid-template-columns:minmax(0,1.38fr) minmax(0,.62fr)}
 .dz.is-flip .dz-text{order:2}
@@ -541,4 +541,135 @@
   .cx-tag-x{display:none}
   .fiq-doc{width:46%}
   .vx-mock{aspect-ratio:auto}
+}
+
+/* =====================================================================
+   2026-12 pass: the case in 60 seconds, chapter rail, decision motion
+   ===================================================================== */
+
+/* ---------- brief: problem -> six decisions -> result ---------- */
+.cs-brief{padding:clamp(40px,5vw,72px) 0 clamp(56px,6.5vw,96px);border-top:1px solid var(--line)}
+.cs-brief-head{display:flex;align-items:center;gap:14px;margin-bottom:22px}
+.cs-brief-head::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line-strong),transparent)}
+.cs-bf-flow{list-style:none;display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.1fr) minmax(0,1fr);gap:clamp(14px,1.6vw,22px);counter-reset:none}
+.cs-bf{position:relative;display:flex;flex-direction:column;gap:16px;padding:clamp(20px,2vw,28px);border-radius:20px;background:var(--card);
+  border:1px solid var(--line);box-shadow:0 30px 60px -48px rgba(13,21,36,.45)}
+/* the arrow that hands each card to the next: draws in once the cards arrive */
+.cs-bf+.cs-bf::before{content:"";position:absolute;top:44px;right:100%;width:clamp(14px,1.6vw,22px);height:2px;
+  background:linear-gradient(90deg,transparent,var(--acc));transform-origin:0 50%;transform:scaleX(0);transition:transform .6s var(--ease) .5s}
+.cs-bf.is-in+.cs-bf.is-in::before,.cs-bf+.cs-bf.is-in::before{transform:scaleX(1)}
+.cs-js .cs-bf.cs-rv:nth-child(2){transition-delay:.12s}
+.cs-js .cs-bf.cs-rv:nth-child(3){transition-delay:.24s}
+.cs-bf-k{display:flex;align-items:center;gap:10px;font:600 11px/1 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--fg-dim)}
+.cs-bf-k i{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;font-style:normal;letter-spacing:0;
+  background:var(--acc);color:var(--acc-ink)}
+.cs-bf-q{font:600 clamp(19px,1.65vw,23px)/1.3 var(--font-display);letter-spacing:-.02em;color:var(--fg)}
+.cs-bf-part{margin-top:auto;padding:12px 14px;border-radius:12px;border-left:3px solid var(--acc);background:color-mix(in srgb,var(--acc) 8%,transparent);font-size:14px;line-height:1.5;color:var(--fg-muted)}
+.cs-bf-part b{display:block;margin-bottom:4px;font:600 11px/1.2 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--acc-txt)}
+.cs-bf-more{margin-top:-4px;display:inline-flex;align-items:center;gap:8px;min-height:44px;width:max-content;font:600 14px/1 'Inter',sans-serif;color:var(--acc-txt);
+  text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.cs-bf-steps{list-style:none;display:grid;gap:2px;margin:-6px -10px}
+.cs-bf-steps a{display:grid;grid-template-columns:30px minmax(0,1fr) 18px;align-items:center;gap:8px;min-height:44px;padding:6px 10px;border-radius:10px;
+  font:500 15px/1.3 'Inter',sans-serif;color:var(--fg);transition:background .25s,color .25s}
+.cs-bf-steps a i{font:600 12px/1 'JetBrains Mono',monospace;font-style:normal;color:var(--acc-txt)}
+.cs-bf-steps a svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;opacity:0;transform:translateX(-6px);transition:opacity .25s,transform .25s}
+.cs-bf-steps a:hover,.cs-bf-steps a:focus-visible{background:color-mix(in srgb,var(--acc) 12%,transparent)}
+.cs-bf-steps a:hover svg,.cs-bf-steps a:focus-visible svg{opacity:1;transform:none}
+.cs-js .cs-bf-steps li{opacity:0;transform:translateX(-10px);transition:opacity .5s var(--ease),transform .5s var(--ease);transition-delay:calc(.35s + var(--si,0) * .07s)}
+.cs-js .cs-bf.is-in .cs-bf-steps li{opacity:1;transform:none}
+.cs-bf-fig{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:14px}
+.cs-bf-fig b{font:600 clamp(40px,4.2vw,58px)/.9 var(--font-display);letter-spacing:-.05em;color:var(--acc-txt);white-space:nowrap}
+.cs-bf-fig p{font-size:14.5px;line-height:1.45;color:var(--fg-muted)}
+.cs-bf-stats{list-style:none;display:grid;gap:0;margin-top:auto;border-top:1px solid var(--line)}
+.cs-bf-stats li{display:flex;align-items:baseline;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px;line-height:1.4;color:var(--fg-muted)}
+.cs-bf-stats b{min-width:24px;font:600 18px/1 var(--font-display);color:var(--fg)}
+
+/* result pictures: each study draws its own headline figure */
+.cs-viz{position:relative;border-radius:14px;background:color-mix(in srgb,var(--acc) 7%,var(--bg));border:1px solid var(--line);overflow:hidden}
+/* Brightcone: handoff time, before and after */
+.bc-hand{display:grid;gap:10px;padding:16px 16px 12px}
+.bc-hand .r{display:grid;grid-template-columns:52px minmax(0,1fr);align-items:center;gap:10px;position:relative}
+.bc-hand .r span{font:600 11px/1 'JetBrains Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--fg-dim)}
+.bc-hand .r i{height:14px;border-radius:999px;background:var(--line-strong);width:var(--to);transform-origin:0 50%;transform:scaleX(0);transition:transform 1.1s var(--ease) .45s}
+.bc-hand .is-after i{background:linear-gradient(90deg,var(--acc),var(--acc-2));transition-delay:.75s}
+.bc-hand .is-after em{position:absolute;left:calc(62px + (100% - 62px) * .75 + 8px);font:700 12px/1 'JetBrains Mono',monospace;font-style:normal;color:var(--acc-txt);
+  opacity:0;transition:opacity .4s 1.7s}
+.bc-hand small{font:500 11px/1.3 'JetBrains Mono',monospace;letter-spacing:.06em;color:var(--fg-dim)}
+.cs-bf.is-in .bc-hand i{transform:scaleX(1)}
+.cs-bf.is-in .bc-hand em{opacity:1}
+/* Formulary: five files fold into one screen */
+.fiq-merge{height:132px}
+.fiq-merge .f{position:absolute;padding:6px 9px;border-radius:7px;background:var(--bg-2);border:1px solid var(--line-strong);box-shadow:0 8px 18px -12px rgba(0,0,0,.4);
+  font:500 11px/1 'JetBrains Mono',monospace;color:var(--fg-muted);white-space:nowrap;transition:transform .9s var(--ease),opacity .6s;transition-delay:calc(.6s + var(--d,0s))}
+.fiq-merge .f1{left:6%;top:14%;rotate:-6deg}.fiq-merge .f2{right:7%;top:10%;rotate:5deg;--d:.08s}.fiq-merge .f3{left:10%;bottom:14%;rotate:4deg;--d:.16s}
+.fiq-merge .f4{right:10%;bottom:12%;rotate:-4deg;--d:.24s}.fiq-merge .f5{left:36%;top:40%;rotate:-2deg;--d:.32s}
+.fiq-merge .one{position:absolute;left:50%;top:50%;display:grid;gap:5px;width:132px;padding:12px 12px 10px;border-radius:10px;background:var(--acc);color:var(--acc-ink);
+  font:700 12px/1 'Inter',sans-serif;transform:translate(-50%,-50%) scale(.6);opacity:0;transition:transform .7s cubic-bezier(.34,1.56,.64,1) 1.35s,opacity .4s 1.35s}
+.fiq-merge .one i{display:block;height:5px;border-radius:3px;background:color-mix(in srgb,var(--acc-ink) 26%,transparent)}
+.fiq-merge .one i:nth-child(2){width:70%}.fiq-merge .one i:nth-child(3){width:85%}
+.cs-bf.is-in .fiq-merge .f{transform:translate(var(--tx,0),var(--ty,0)) scale(.4);opacity:0}
+.fiq-merge .f1{--tx:120%;--ty:110%}.fiq-merge .f2{--tx:-110%;--ty:120%}.fiq-merge .f3{--tx:110%;--ty:-110%}.fiq-merge .f4{--tx:-120%;--ty:-100%}.fiq-merge .f5{--tx:20%;--ty:0}
+.cs-bf.is-in .fiq-merge .one{transform:translate(-50%,-50%);opacity:1}
+/* Veridx: every finding reaches its page */
+.vx-ring{display:flex;align-items:center;gap:16px;padding:14px 16px}
+.vx-ring svg{width:84px;height:84px;flex:none;rotate:-90deg}
+.vx-ring circle{fill:none;stroke-width:7}
+.vx-ring .t{stroke:var(--line-strong)}
+.vx-ring .p{stroke:var(--acc);stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:100;transition:stroke-dashoffset 1.6s var(--ease) .5s}
+.vx-ring .c{position:absolute;left:16px;width:84px;text-align:center;font:600 13px/1 'JetBrains Mono',monospace;color:var(--fg)}
+.vx-ring .tag{padding:8px 12px;border-radius:999px;border:1px dashed var(--acc-txt);font:500 12px/1 'JetBrains Mono',monospace;color:var(--acc-txt);
+  opacity:0;transform:translateX(-8px);transition:opacity .4s 1.8s,transform .4s 1.8s}
+.cs-bf.is-in .vx-ring .p{stroke-dashoffset:0}
+.cs-bf.is-in .vx-ring .tag{opacity:1;transform:none}
+
+/* ---------- chapter rail (built by case.js, wide screens only) ---------- */
+.cs-rail{position:fixed;left:clamp(12px,1.4vw,24px);top:50%;z-index:40;display:none;translate:0 -50%;padding:10px 6px;border-radius:999px;
+  background:rgba(7,11,18,.74);border:1px solid rgba(150,180,220,.18);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+  opacity:0;transform:translateX(-12px);transition:opacity .4s var(--ease),transform .4s var(--ease)}
+.cs-rail.is-shown{opacity:1;transform:none}
+.cs-rail ol{list-style:none;position:relative;display:grid;gap:2px}
+.cs-rail ol::before{content:"";position:absolute;left:50%;top:16px;bottom:16px;width:2px;margin-left:-1px;background:rgba(150,180,220,.18)}
+.cs-rail ol::after{content:"";position:absolute;left:50%;top:16px;width:2px;margin-left:-1px;height:calc((100% - 32px) * var(--rp,0));
+  background:linear-gradient(var(--acc),var(--acc-2));transition:height .45s var(--ease)}
+.cs-rail a{position:relative;z-index:1;display:grid;place-items:center;width:32px;height:32px;border-radius:50%}
+.cs-rail a i{display:block;width:8px;height:8px;border-radius:50%;background:#56647A;box-shadow:0 0 0 3px rgba(7,11,18,.9);transition:transform .3s var(--ease),background .3s}
+.cs-rail a.is-past i{background:var(--acc)}
+.cs-rail a.is-on i{transform:scale(1.6);background:var(--acc);box-shadow:0 0 0 3px rgba(7,11,18,.9),0 0 0 7px var(--glow)}
+.cs-rail a span{position:absolute;left:calc(100% + 10px);top:50%;translate:0 -50%;padding:7px 11px;border-radius:999px;white-space:nowrap;pointer-events:none;
+  background:#0D1422;border:1px solid rgba(150,180,220,.22);color:#F4F7FB;font:500 12.5px/1 'Inter',sans-serif;
+  opacity:0;transform:translateX(-6px);transition:opacity .2s,transform .2s}
+.cs-rail a span b{margin-right:6px;font:600 11px/1 'JetBrains Mono',monospace;color:var(--acc-dk)}
+.cs-rail a:hover span,.cs-rail a:focus-visible span{opacity:1;transform:none}
+.cs-rail a:focus-visible{outline:2px solid var(--acc-dk);outline-offset:1px}
+@media(min-width:1280px){.cs-rail{display:block}}
+
+/* ---------- decision scenes: ink fill, screen wipe, pins in turn, depth ---------- */
+.dz [id^="d"]{scroll-margin-top:clamp(150px,24vh,240px)}
+#cs-problem{scroll-margin-top:110px}
+.dz-n{background:linear-gradient(0deg,color-mix(in srgb,var(--acc) 34%,transparent),color-mix(in srgb,var(--acc) 34%,transparent)) no-repeat 0 100%/100% 0%;
+  -webkit-background-clip:text;background-clip:text;transition:background-size 1.5s var(--ease) .35s}
+.cs-js .dz-text.is-in .dz-n{background-size:100% 46%}
+.cs-js .dz-vis.cs-rv{clip-path:inset(10% 6% 10% 6% round 24px);transition:opacity .8s var(--ease),transform .9s var(--ease),clip-path 1.1s var(--ease)}
+.cs-js .dz-vis.cs-rv.is-in{clip-path:inset(-120px -120px -120px -120px round 0)}
+.cs-js .dz-vis .cx-pin{animation:none;scale:0;transition:transform .2s var(--ease),scale .5s cubic-bezier(.34,1.56,.64,1);transition-delay:0s,calc(.75s + var(--pi,0) * .16s)}
+.cs-js .dz-vis.is-in .cx-pin{scale:1;animation:pinPulse 2.4s ease-out calc(1.3s + var(--pi,0) * .16s) 2}
+.dz-vis{translate:0 calc(var(--par,0) * 1px)}
+@media(prefers-reduced-motion:reduce){
+  .cs-bf+.cs-bf::before{transform:none;transition:none}
+  .cs-js .cs-bf-steps li{opacity:1;transform:none;transition:none}
+  .bc-hand .r i,.bc-hand em,.fiq-merge .f,.fiq-merge .one,.vx-ring .p,.vx-ring .tag,.dz-n{transition:none}
+  .cs-js .dz-vis.cs-rv{clip-path:none;transition:none}
+  .cs-js .dz-vis .cx-pin{scale:1;transition:none;animation:none}
+  .dz-vis{translate:none}
+}
+
+@media(max-width:980px){
+  .cs-bf-flow{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .cs-bf--res{grid-column:1/-1}
+  .cs-bf+.cs-bf::before{display:none}
+}
+@media(max-width:640px){
+  .cs-bf-flow{grid-template-columns:minmax(0,1fr)}
+  .cs-bf-q{font-size:19px}
+  .cs-bf-fig b{font-size:44px}
 }

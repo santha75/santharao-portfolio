@@ -1,6 +1,6 @@
 # v3 build scripts
 
-`index-v3.html` and `assets/js/main-v3.js` are **generated** from `index.html` and `assets/js/main.js`. Edit the originals, then rebuild:
+`index.html` and `assets/js/main-v3.js` are **generated** from `index.html` and `assets/js/main.js`. Edit the originals, then rebuild:
 
 ```bash
 python tools/v3/make_v3.py tools/v3/imgmap.json

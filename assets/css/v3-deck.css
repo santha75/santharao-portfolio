@@ -1,0 +1,137 @@
+/* v3 Selected work, staged like new_site's "Ten projects, each told the same way" deck
+   (D:\santha_website\new_site, assets/css/site.css .stack*). Motion: assets/js/v3-deck.js.
+   Every project is a full-screen sticky page under the jump tabs; its card sits centred on a
+   glow in the project's colour, with two screens floating outside the card and tool chips
+   around it. As the next project slides up, the card underneath lifts, shrinks and tips back
+   (--cover 0..1). Only the project on stage shows its decor (.is-live). The card content stays
+   v3's (outcome panel, proof columns, screen as tall as the copy). Below 961px: plain cards. */
+
+#workstack.wx{--stage-top:128px;--stage-gap:28px;padding-bottom:0}
+
+@media (min-width:961px){
+  /* the page */
+  #workstack.wx .wcard{
+    position:sticky;top:var(--stage-top);height:calc(100svh - var(--stage-top) - 8px);min-height:560px;
+    display:grid;place-items:start center;padding-top:var(--stage-gap);margin:0;border-radius:0;overflow:visible;isolation:auto;
+    background:none;box-shadow:none;transform:none;opacity:1;visibility:visible;pointer-events:auto}
+  #workstack.wx .wcard::before,#workstack.wx .wcard::after{display:none}
+  /* the card: lifts, shrinks and tips back as the next one covers it */
+  #workstack.wx .wcard-in,
+  #workstack.wx .wcard-in:is(:hover,:focus-within){
+    width:100%;max-width:1080px;padding:16px;border-radius:18px;
+    transform-origin:50% 0;
+    transform:translateY(calc(var(--cover,0) * -18px)) scale(calc(1 - var(--cover,0) * .05)) rotate(calc(var(--cover,0) * -1.6deg));
+    transition:none;box-shadow:0 40px 80px -40px rgba(0,0,0,.85),0 0 0 1px rgba(255,255,255,.04)}
+  :root[data-theme="light"] #workstack.wx .wcard-in{box-shadow:0 40px 80px -40px rgba(30,39,49,.45)}
+  #workstack.wx .wx-text{padding:8px 14px 8px 0}
+}
+
+/* ---------------------------------------------------------------- the stage behind the card */
+#workstack.wx .wcard{--tint:#B8EF43}
+#workstack.wx .wx-back{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:visible;
+  opacity:0;transition:opacity .8s cubic-bezier(.2,.75,0,1)}
+#workstack.wx .wcard.is-live .wx-back{opacity:1}
+/* the card sits just under the jump tabs (centring it left a tall empty band on big screens),
+   so the glow and side screens are anchored to the card, not to the full-height page */
+@media (min-width:961px){
+  #workstack.wx .wx-back{inset:auto;top:var(--stage-gap);left:0;right:0;height:var(--ch,480px)}
+}
+#workstack.wx .wx-glow{position:absolute;left:50%;top:50%;right:auto;bottom:auto;inset:auto;width:min(1280px,96vw);height:calc(100% + 160px);
+  translate:-50% -50%;border-radius:40px;
+  background:radial-gradient(70% 90% at 50% 50%,color-mix(in srgb,var(--tint) 26%,transparent),transparent 75%);opacity:.85}
+:root[data-theme="light"] #workstack.wx .wx-glow{background:radial-gradient(70% 90% at 50% 50%,color-mix(in srgb,var(--tint) 30%,transparent),transparent 75%)}
+
+/* two process screens beside the card: Blueprint / Flow on the left, System on the right.
+   v3-deck.js measures the card (--cw, --ch) and the side room left beside it (--fw = screen width,
+   sized so 60% of it fits beside the card). At rest half of each screen shows beside the card, slightly
+   dimmed, no label; hovering the project (or focusing inside it) draws both out so 60% of each shows,
+   turned toward the viewer, with its label. Touch screens show the drawn-out state. */
+#workstack.wx .wx-float{display:none}
+@media (min-width:1380px){
+  #workstack.wx .wcard .wx-float{
+    display:block;position:absolute;top:50%;left:auto;right:auto;width:var(--fw,300px);aspect-ratio:16/10;margin:0;
+    border-radius:12px;overflow:visible;opacity:1;filter:none;pointer-events:auto;
+    transition:transform .9s cubic-bezier(.2,.8,.2,1),opacity .6s ease,filter .6s ease}
+  #workstack.wx .wx-float img{width:100%;height:100%;object-fit:cover;display:block;border-radius:12px;
+    border:1px solid rgba(255,255,255,.14);background:var(--bg-2);box-shadow:0 30px 60px -28px rgba(0,0,0,.85)}
+  :root[data-theme="light"] #workstack.wx .wx-float img{border-color:rgba(28,52,88,.14);box-shadow:0 30px 60px -32px rgba(20,40,70,.45)}
+  /* the drawn-out place: 40% of the screen behind the card edge, 60% beside it */
+  #workstack.wx .wcard .wx-float--l{right:calc(50% + var(--cw,1080px) / 2 - var(--fw,300px) * .4)}
+  #workstack.wx .wcard .wx-float--r{left:calc(50% + var(--cw,1080px) / 2 - var(--fw,300px) * .4)}
+  #workstack.wx .wcard .wx-float--l{
+    transform:translateY(calc(-62% + var(--cover,0) * -60px)) perspective(1000px) rotateY(14deg) rotateZ(-2deg);
+    animation:deckBob 9s ease-in-out infinite}
+  #workstack.wx .wcard .wx-float--r{
+    transform:translateY(calc(-38% + var(--cover,0) * -90px)) perspective(1000px) rotateY(-14deg) rotateZ(2deg);
+    animation:deckBob 10s ease-in-out infinite reverse}
+
+  /* the label under each screen, on its outer side: stage + what it shows */
+  #workstack.wx .wx-float figcaption{display:flex;flex-direction:column;align-items:flex-start;gap:5px;position:absolute;
+    top:calc(100% + 12px);left:6px;right:auto;bottom:auto;max-width:calc(60% - 12px);height:auto;
+    padding:8px 12px 9px;border-radius:10px;white-space:normal;
+    background:#0F1724;border:1px solid rgba(255,255,255,.12);box-shadow:0 12px 26px -16px rgba(0,0,0,.8);
+    font:600 13px/1.25 'Inter',sans-serif;letter-spacing:0;text-transform:none;color:var(--fg);
+    opacity:1;transform:none;transition:opacity .35s ease,transform .45s cubic-bezier(.2,.8,.2,1)}
+  #workstack.wx .wx-float figcaption b{font:600 11px/1 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+  :root[data-theme="light"] #workstack.wx .wx-float figcaption b{color:var(--accent-text)}
+  #workstack.wx .wx-float--r figcaption{left:auto;right:6px;align-items:flex-end;text-align:right}
+  :root[data-theme="light"] #workstack.wx .wx-float figcaption{background:#fff;border-color:rgba(28,52,88,.14);box-shadow:0 12px 26px -16px rgba(20,40,70,.4)}
+
+  /* pointer devices: tucked until the project is hovered */
+  @media (hover:hover){
+    /* at rest half of each screen shows beside the card (10% further in than the drawn-out 60%) */
+    #workstack.wx .wcard .wx-float{opacity:.85;filter:saturate(.85) brightness(.9)}
+    #workstack.wx .wcard .wx-float--l{transform:translate(10%, calc(-61% + var(--cover,0) * -60px)) perspective(1000px) rotateY(12deg) rotateZ(-1deg)}
+    #workstack.wx .wcard .wx-float--r{transform:translate(-10%, calc(-39% + var(--cover,0) * -90px)) perspective(1000px) rotateY(-12deg) rotateZ(1deg)}
+    #workstack.wx .wcard .wx-float figcaption{opacity:0;transform:translateY(-6px)}
+    #workstack.wx .wcard:is(.is-open,:focus-within) .wx-float{opacity:1;filter:none}
+    #workstack.wx .wcard:is(.is-open,:focus-within) .wx-float--l{
+      transform:translateY(calc(-62% + var(--cover,0) * -60px)) perspective(1000px) rotateY(14deg) rotateZ(-2deg)}
+    #workstack.wx .wcard:is(.is-open,:focus-within) .wx-float--r{
+      transform:translateY(calc(-38% + var(--cover,0) * -90px)) perspective(1000px) rotateY(-14deg) rotateZ(2deg);transition-delay:.06s}
+    #workstack.wx .wcard:is(.is-open,:focus-within) .wx-float figcaption{opacity:1;transform:none;transition-delay:.35s}
+  }
+}
+
+/* the tools the project was made with, set around the card's edges (above it and below it),
+   never over the card or the side screens */
+@media (min-width:1181px){
+  .wx-orbit{position:absolute;inset:0;margin:0;padding:0;list-style:none}
+  .wx-orbit li{position:absolute;display:inline-flex;align-items:center;gap:8px;height:38px;padding:0 14px 0 8px;border-radius:999px;
+    background:#121A27;border:1px solid rgba(255,255,255,.12);box-shadow:0 14px 30px -18px rgba(0,0,0,.8);
+    font:600 12.5px/1 'Inter',sans-serif;color:var(--fg);white-space:nowrap;
+    animation:deckBob 7s ease-in-out infinite;animation-delay:calc(var(--k) * -2s)}
+  :root[data-theme="light"] .wx-orbit li{background:#fff;border-color:rgba(50,64,79,.14);box-shadow:0 14px 30px -18px rgba(30,39,49,.45)}
+  .wx-orbit li img{width:22px;height:22px;object-fit:contain}
+  .wx-orbit li i{width:8px;height:8px;margin:0 4px 0 6px;border-radius:50%;background:var(--tint)}
+  .wx-orbit li:nth-child(1){left:calc(50% - var(--cw,1080px) / 2 + 28px);top:calc(50% - var(--ch,480px) / 2 - 58px)}
+  .wx-orbit li:nth-child(2){right:calc(50% - var(--cw,1080px) / 2 + 56px);top:calc(50% - var(--ch,480px) / 2 - 50px)}
+  .wx-orbit li:nth-child(3){left:calc(50% - var(--cw,1080px) * .12);top:calc(50% + var(--ch,480px) / 2 + 16px)}
+}
+@keyframes deckBob{50%{translate:0 -12px}}
+
+/* ---------------------------------------------------------------- card details from new_site */
+/* the screen's browser bar says when a full page sits behind it */
+.shot-hint{margin-left:auto;padding-left:12px;font:400 10.5px/1 'JetBrains Mono',monospace;letter-spacing:.04em;text-transform:uppercase;
+  color:var(--fg-dim);white-space:nowrap}
+#workstack.wx .shot-chrome .shot-url{flex:0 1 auto}
+/* the main action: words and a round arrow that turns on hover */
+#workstack.wx .wx-cta{min-height:46px;padding:0;gap:14px;background:none;color:var(--fg);font:600 14px/1 'Inter',sans-serif;box-shadow:none}
+#workstack.wx .wx-cta:hover{box-shadow:none}
+#workstack.wx .wx-arrow{width:46px;height:46px;background:none;color:var(--fg);border:1px solid var(--line-strong);
+  transition:background .3s,color .3s,border-color .3s,transform .6s cubic-bezier(.2,.75,0,1)}
+#workstack.wx .wx-cta:is(:hover,:focus-visible) .wx-arrow{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);transform:rotate(45deg)}
+#workstack.wx .wx-cta:not(.wx-live):is(:hover,:focus-visible) .wx-arrow{transform:translateX(4px)}
+#workstack.wx .wx-foot{justify-content:space-between}
+
+/* ---------------------------------------------------------------- tablets and phones */
+@media (max-width:960px){
+  #workstack.wx .wcard{position:relative;top:auto;height:auto;min-height:0;margin:0 0 28px;transform:none;opacity:1;visibility:visible}
+  #workstack.wx .wcard-in{transform:none}
+  #workstack.wx .wx-back{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  #workstack.wx .wx-float,.wx-orbit li{animation:none}
+  #workstack.wx .wcard-in{transform:none}
+}
+html.v3-still #workstack.wx .wx-float,html.v3-still .wx-orbit li{animation-play-state:paused}

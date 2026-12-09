@@ -1,4 +1,4 @@
-/* main-v3.js — generated from main.js for index-v3.html: optimised image paths, a focusable toolkit row,
+/* main-v3.js — generated from main.js for index.html: optimised image paths, a focusable toolkit row,
    screen-reader fixes for the client strip, and the "Pause motion" checks (v3Still). */
 const v3Still=()=>document.documentElement.classList.contains('v3-still');
   // About card tabs: preserve the profile as the initial view.
@@ -116,8 +116,7 @@ const v3Still=()=>document.documentElement.classList.contains('v3-still');
      pointers only: cursor spotlight on the card, 3D tilt + self-scrolling
      capture on the screen frame, a cursor-riding "Explore screen" pill and a
      magnetic visit link. CSS gates everything on .workstack.is-live. */
-  (()=>{
-    const stack=document.getElementById('workstack'); if(!stack) return;
+  document.querySelectorAll('.workstack').forEach(stack=>{
     const cards=[...stack.querySelectorAll('.wcard')]; if(!cards.length) return;
     const reduced=matchMedia('(prefers-reduced-motion:reduce)');
     stack.classList.add('is-live');
@@ -229,7 +228,7 @@ const v3Still=()=>document.documentElement.classList.contains('v3-still');
       },{passive:true});
       a.addEventListener('pointerleave',()=>{ a.classList.remove('is-magnet'); a.style.transform=''; });
     });
-  })();
+  });
 
   /* ---------- FEEDBACK — night flight scene ---------- */
   (function(){
@@ -436,9 +435,8 @@ const v3Still=()=>document.documentElement.classList.contains('v3-still');
   })();
 
   /* ---------- WORK: scroll-scrubbed perspective deck ---------- */
-  (function(){
-    const stack=document.getElementById('workstack'); if(!stack) return;
-    const cards=[...stack.querySelectorAll('.wcard')]; if(!cards.length) return;
+  document.querySelectorAll('.workstack').forEach(stack=>{
+    const cards=[...stack.querySelectorAll('.wcard')]; if(!cards.length || stack.id==='workstack') return; // Selected work is staged by v3-deck.js
     const reduced=window.matchMedia('(prefers-reduced-motion:reduce), (max-width:860px), (hover:none)');
     const clamp=v=>Math.max(0,Math.min(1,v));
     const ease=v=>{ const p=clamp(v); return p*p*(3-2*p); };
@@ -451,27 +449,37 @@ const v3Still=()=>document.documentElement.classList.contains('v3-still');
       // Measure normal flow, never transformed rectangles: motion must not feed
       // back into its own progress or jump when reversing scroll direction.
       const stackTop=stack.getBoundingClientRect().top;
-      for(let i=0;i<cards.length;i++){
-        const card=cards[i], m=metrics[i];
-        const flowTop=stackTop+m.top;
+      // How far each card has been covered by the one after it (0..1)…
+      const prog=cards.map((card,i)=>{
+        const m=metrics[i];
         const nextTop=i+1<cards.length ? stackTop+metrics[i+1].top : Infinity;
         const bottom=Math.min(vh-16,m.pin+m.height);
         // Browsers round scroll destinations to pixels; finish within that
         // tolerance so a fully landed card never leaves a ghost edge behind.
-        const progress=nextTop<=wtop+1 ? 1 : clamp((bottom-nextTop)/Math.max(1,bottom-wtop));
-        const depth=ease(progress);
+        return nextTop<=wtop+1 ? 1 : clamp((bottom-nextTop)/Math.max(1,bottom-wtop));
+      });
+      // …and its level in the deck: how many cards now lie on top of it (fractional).
+      // A real stack: the two cards under the front one stay visible as edges above it,
+      // tipped back and receding; deeper cards fade out.
+      let level=0;
+      for(let i=cards.length-1;i>=0;i--){
+        const card=cards[i], m=metrics[i];
+        level = i===cards.length-1 ? 0 : level + ease(prog[i]);
+        const L=i===cards.length-1 ? 0 : level;
+        const flowTop=stackTop+m.top;
         // Tall cards remain flat on arrival so the entire copy and screenshot
         // can be read before the next project begins its takeover.
         const arrival=i && !m.tall ? 1-ease((vh-flowTop)/Math.max(1,vh-wtop)) : 0;
-        const covered=progress>=1;
+        const covered=L>=2.98;
+        const near=Math.min(L,1), far=Math.max(0,Math.min(L,3)-1);
         card.classList.toggle('is-covered',covered);
-        card.classList.toggle('is-moving',!covered && flowTop<vh && (depth>0 || arrival>0));
-        card.style.setProperty('--deck-y',(depth*18+arrival*28).toFixed(2)+'px');
-        card.style.setProperty('--deck-z',(-depth*100-arrival*36).toFixed(2)+'px');
-        card.style.setProperty('--deck-tilt',(depth*7-arrival*4).toFixed(3)+'deg');
-        card.style.setProperty('--deck-scale',(1-depth*.035).toFixed(4));
-        card.style.setProperty('--deck-opacity',(1-ease((progress-.58)/.42)).toFixed(4));
-        card.style.setProperty('--deck-shade',(depth*.8).toFixed(4));
+        card.classList.toggle('is-moving',!covered && flowTop<vh && (L>0 || arrival>0));
+        card.style.setProperty('--deck-y',(-Math.min(L,3)*18+arrival*44).toFixed(2)+'px');
+        card.style.setProperty('--deck-z',(-L*110-arrival*90).toFixed(2)+'px');
+        card.style.setProperty('--deck-tilt',(near*9+far*3-arrival*10).toFixed(3)+'deg');
+        card.style.setProperty('--deck-scale',(1-Math.min(L,3)*.045).toFixed(4));
+        card.style.setProperty('--deck-opacity',(1-ease((L-2.1)/.85)).toFixed(4));
+        card.style.setProperty('--deck-shade',Math.min(.85,L*.45).toFixed(4));
       }
     }
     function measure(){
@@ -506,7 +514,7 @@ const v3Still=()=>document.documentElement.classList.contains('v3-still');
     if('ResizeObserver' in window){ const ro=new ResizeObserver(measure); cards.forEach(c=>ro.observe(c)); }
     if(document.fonts) document.fonts.ready.then(measure);
     measure();
-  })();
+  });
 
   /* ---------- WORK: sticky title bar — scroll-spy + click-to-scroll ---------- */
   (function(){
@@ -640,7 +648,7 @@ const v3Still=()=>document.documentElement.classList.contains('v3-still');
   (function(){
     const dialog=document.getElementById('workLightbox');
     if(!dialog || typeof dialog.showModal!=='function') return;
-    const cards=[...document.querySelectorAll('#workstack .wcard, #workSites .v3-site, #workAll .v3-proj')];
+    const cards=[...document.querySelectorAll('#workstack .wcard, #siteIndex .sx-row, #workSites .v3-site, #workAll .v3-proj')];
     const image=dialog.querySelector('#workLightboxImage');
     const visual=dialog.querySelector('.work-lightbox-visual');
     const error=dialog.querySelector('.work-lightbox-error');
@@ -687,7 +695,7 @@ const v3Still=()=>document.documentElement.classList.contains('v3-still');
       description.hidden=!description.textContent.trim();
       dialog.querySelector('#workLightboxDomain').textContent=card.querySelector('.domain').textContent;
       dialog.querySelector('#workLightboxCount').textContent=String(index+1).padStart(2,'0')+' / '+String(cards.length).padStart(2,'0');
-      const sourceLink=card.querySelector('.wcard-link');
+      const sourceLink=card.querySelector('.wcard-link, .wx-live');
       const website=dialog.querySelector('#workLightboxLink');
       website.style.display=sourceLink?'':'none';
       if(sourceLink){ website.href=sourceLink.href; website.setAttribute('aria-label',sourceLink.getAttribute('aria-label')); }
@@ -816,7 +824,7 @@ const v3Still=()=>document.documentElement.classList.contains('v3-still');
         pts:[
           'Cine Netra, a film-finance console: reviewed 28 concept screens, fixed 16 pain points, and built the decision-first version in code over seven rounds.',
           'Health Xperts, a clinic platform: patient and doctor apps for six roles in three languages, from an audit of 155 staff screens.',
-          'Websites designed and built for The Smile Gallery (Florida), Anything Concrete, DiscoveredBy.ai, OnlineCompiler.io and The Skill Site.',
+          'Websites designed and built for The Smile Galleries (Florida), Anything Concrete, DiscoveredBy.ai, OnlineCompiler.io and The Skill Site.',
           'R-Clinic (MedOnGo): refined the consultation, pre- and post-consultation flows of a telehealth platform for patients and clinicians.'
         ],
         tools:[['Fg','Figma'],['Cl','Claude']],
@@ -1820,7 +1828,7 @@ const v3Still=()=>document.documentElement.classList.contains('v3-still');
     }
     function startAuto(){
       if(autoTimer||REDUCE) return;
-      autoTimer=setInterval(()=>{ if(!paused && !document.hidden && !v3Still()){ if(actEl) actEl.setAttribute('aria-live','off'); selectClient(activeIdx+1); } }, 2800);
+      autoTimer=setInterval(()=>{ if(!paused && !document.hidden && !v3Still()){ if(actEl) actEl.setAttribute('aria-live','off'); selectClient(activeIdx+1); } }, 5200);
     }
     (function buildLogos(){
       if(BARE) return;

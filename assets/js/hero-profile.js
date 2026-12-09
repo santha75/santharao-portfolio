@@ -51,8 +51,12 @@
       setTimeout(()=>hero.classList.add('is-set'),3200);
     }));
   }
-  if(document.fonts && document.fonts.ready) document.fonts.ready.then(start);
-  setTimeout(start,700);
+  // index-v3 plays its scene first (html.v3-intro); the headline then waits for 'v3:intro-done'.
+  // Pages without that class (index.html) start exactly as before.
+  const heldByIntro=()=>document.documentElement.classList.contains('v3-intro') && !document.documentElement.classList.contains('v3-intro-done');
+  function go(){ if(heldByIntro()) document.addEventListener('v3:intro-done',start,{once:true}); else start(); }
+  if(document.fonts && document.fonts.ready) document.fonts.ready.then(go);
+  setTimeout(go,700);
 
   const copy=hero.querySelector('.hero-copy');
   function fillOutline(){
@@ -101,7 +105,8 @@
       io.observe(read);
     }
     const loaderUp=document.getElementById('pageLoader');
-    if(!loaderUp || loaderUp.classList.contains('done')) arm();
+    if(heldByIntro()) document.addEventListener('v3:intro-done',arm,{once:true});
+    else if(!loaderUp || loaderUp.classList.contains('done')) arm();
     else{
       let armed=false;
       const once=()=>{ if(armed) return; armed=true; arm(); };

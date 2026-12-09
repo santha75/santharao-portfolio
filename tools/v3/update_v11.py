@@ -1,10 +1,10 @@
-# Bring index-v3.html and main-v3.js up to date with site_v11 (D:\santha_website\site_v11), 2026-11-12.
+# Bring index.html and main-v3.js up to date with site_v11 (D:\santha_website\site_v11), 2026-11-12.
 # Edits the v3 files in place; every replacement must match exactly once, so drift fails loudly.
-# From here on index-v3.html / main-v3.js are edited directly (make_v3.py is frozen at commit 4eebdcb).
+# From here on index.html / main-v3.js are edited directly (make_v3.py is frozen at commit 4eebdcb).
 import re, sys
 
 ROOT = 'D:/santharao-portfolio/'
-html = open(ROOT + 'index-v3.html', encoding='utf-8', newline='').read()
+html = open(ROOT + 'index.html', encoding='utf-8', newline='').read()
 js = open(ROOT + 'assets/js/main-v3.js', encoding='utf-8', newline='').read()
 NL = '\n'
 
@@ -321,7 +321,7 @@ FQ7 = NL.join([
 fa6 = html.index('id="fa6"'); end6 = html.index('</div>', html.index('</div></div>', fa6) + 12) + len('</div>')
 html = html[:end6] + NL + FQ7 + html[end6:]
 
-open(ROOT + 'index-v3.html', 'w', encoding='utf-8', newline='').write(html)
+open(ROOT + 'index.html', 'w', encoding='utf-8', newline='').write(html)
 
 # ================================================================ main-v3.js
 # experience: the current chapter names the latest freelance work

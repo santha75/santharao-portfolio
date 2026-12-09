@@ -1,0 +1,241 @@
+{
+ "redriver": {
+  "pages": [
+   "https://in.redriver.one/",
+   "https://in.redriver.one/about",
+   "https://in.redriver.one/projects",
+   "https://in.redriver.one/projects/mira-road-bhayandar-jd",
+   "https://in.redriver.one/projects/joshi-baug-kalyan",
+   "https://in.redriver.one/projects/padubidri-coastal-resort",
+   "https://in.redriver.one/projects/saraswati-bhavan-south-mumbai",
+   "D:/santha_website/redriver/styleguide.html"
+  ]
+ },
+ "smile": {
+  "pages": [
+   "https://thesmilegalleries.com/",
+   "https://thesmilegalleries.com/about",
+   "https://thesmilegalleries.com/services",
+   "https://thesmilegalleries.com/services/diagnosis",
+   "https://thesmilegalleries.com/services/same-day-restorations",
+   "https://thesmilegalleries.com/services/dental-implants",
+   "https://thesmilegalleries.com/services/laser-dentistry",
+   "https://thesmilegalleries.com/services/tmj-tmd-treatment",
+   "https://thesmilegalleries.com/services/full-mouth-rehabilitation",
+   "https://thesmilegalleries.com/services/cosmetic-dentistry",
+   "https://thesmilegalleries.com/services/pain-management",
+   "https://thesmilegalleries.com/technology/biolase",
+   "https://thesmilegalleries.com/technology",
+   "https://thesmilegalleries.com/blog",
+   "https://thesmilegalleries.com/contact"
+  ]
+ },
+ "theskillsite": {
+  "pages": [
+   "https://theskillsite.com/",
+   "https://theskillsite.com/features",
+   "https://theskillsite.com/pricing",
+   "https://theskillsite.com/demo",
+   "https://theskillsite.com/for/music-teachers",
+   "https://theskillsite.com/for/schools",
+   "https://theskillsite.com/for/coding-bootcamps",
+   "https://theskillsite.com/features/gradebook-and-grading",
+   "https://theskillsite.com/features/coding-assessment",
+   "https://theskillsite.com/features/recorded-work",
+   "https://theskillsite.com/compare",
+   "https://theskillsite.com/about"
+  ]
+ },
+ "online-compiler": {
+  "pages": [
+   "https://onlinecompiler.io/",
+   "https://onlinecompiler.io/docs/run-code",
+   "https://onlinecompiler.io/languages",
+   "https://onlinecompiler.io/pricing",
+   "https://onlinecompiler.io/code-interpreter-api",
+   "https://onlinecompiler.io/embeddable-code-editor",
+   "https://onlinecompiler.io/security",
+   "https://onlinecompiler.io/about",
+   "https://onlinecompiler.io/python-online-compiler"
+  ]
+ },
+ "discoveredby": {
+  "pages": [
+   "https://discoveredby.ai/",
+   "https://discoveredby.ai/features",
+   "https://discoveredby.ai/features/ai-visibility",
+   "https://discoveredby.ai/agents",
+   "https://discoveredby.ai/engines",
+   "https://discoveredby.ai/how-it-works",
+   "https://discoveredby.ai/pricing",
+   "https://discoveredby.ai/solutions/agencies",
+   "https://discoveredby.ai/compare",
+   "https://discoveredby.ai/about"
+  ]
+ },
+ "runcode": {
+  "pages": [
+   "https://runcode.io/",
+   "https://runcode.io/cloud-development-platform",
+   "https://runcode.io/hands-on-coding-interview-platform",
+   "https://runcode.io/it-training-on-runcode",
+   "https://runcode.io/pricing",
+   "https://runcode.io/student-program",
+   "https://runcode.io/contact"
+  ]
+ },
+ "concrete": {
+  "pages": [
+   "D:/anything_concrete/25-10/index-b.html",
+   "D:/anything_concrete/25-10/about.html",
+   "D:/anything_concrete/25-10/finishes.html",
+   "D:/anything_concrete/25-10/floors.html",
+   "D:/anything_concrete/25-10/walls.html",
+   "D:/anything_concrete/25-10/floors-terrazzo.html",
+   "D:/anything_concrete/25-10/floors-microtopping.html",
+   "D:/anything_concrete/25-10/services.html",
+   "D:/anything_concrete/25-10/portfolio.html",
+   "D:/anything_concrete/25-10/blog.html",
+   "D:/anything_concrete/25-10/contact.html",
+   "D:/anything_concrete/25-10/styleguide.html"
+  ]
+ },
+ "design-systems": {
+  "pages": [
+   "D:/santha_website/redriver/styleguide.html",
+   "D:/anything_concrete/25-10/styleguide.html",
+   "D:/rk_group/site/design-system.html",
+   "D:/santha_website/orangecarrot/design-system.html"
+  ]
+ },
+ "rk-group": {
+  "pages": [
+   "D:/rk_group/site/index.html",
+   "D:/rk_group/site/about.html",
+   "D:/rk_group/site/civil-engineering.html",
+   "D:/rk_group/site/civil/structural-elevation-design.html",
+   "D:/rk_group/site/civil/interior-design-modular-kitchen.html",
+   "D:/rk_group/site/digital-marketing.html",
+   "D:/rk_group/site/digital/seo.html",
+   "D:/rk_group/site/digital/website-design-development.html",
+   "D:/rk_group/site/contact.html",
+   "D:/rk_group/site/te/index.html",
+   "D:/rk_group/site/design-system.html"
+  ]
+ },
+ "orangecarrot": {
+  "pages": [
+   "D:/santha_website/orangecarrot/index.html",
+   "D:/santha_website/orangecarrot/design-system.html"
+  ]
+ },
+ "design-atlas": {
+  "pages": [
+   "D:/design-atlas/design-atlas/index.html",
+   "D:/design-atlas/design-atlas/library.html",
+   "D:/design-atlas/design-atlas/builder.html",
+   "D:/design-atlas/design-atlas/work.html",
+   "D:/design-atlas/design-atlas/landing-v2.html"
+  ]
+ },
+ "bottlecrm": {
+  "pages": [
+   "D:/bottlecrm/landing/index.html",
+   "D:/bottlecrm/landing/features.html",
+   "D:/bottlecrm/landing/industries.html"
+  ]
+ },
+ "rpa": {
+  "pages": [
+   "D:/santha_website/rpa/index.html"
+  ]
+ },
+ "santech": {
+  "pages": [
+   "D:/santha_website/santech/index.html",
+   "D:/santha_website/santech/thermal/index.html"
+  ]
+ },
+ "jansankalp": {
+  "pages": [
+   "D:/santha_website/jansankalp/index.html"
+  ]
+ },
+ "microp": {
+  "pages": [
+   "D:/MicroP/build/index.html"
+  ]
+ },
+ "intentport": {
+  "pages": [
+   "D:/santha_website/intentport/homepage/index.html"
+  ]
+ },
+ "hu2": {
+  "pages": [
+   "D:/lab/hu2-treats/index.html",
+   "D:/lab/hu2-treats/motion.html",
+   "D:/lab/hu2-treats/real.html"
+  ],
+  "frames": true
+ },
+ "warehouse-os": {
+  "pages": [
+   "D:/santha_website/Warehouse Management System Design (1)/01 Foundations.dc.html",
+   "D:/santha_website/Warehouse Management System Design (1)/02 Flows.dc.html",
+   "D:/santha_website/Warehouse Management System Design (1)/03 Screens.dc.html",
+   "D:/santha_website/Warehouse Management System Design (1)/04 Case Study.dc.html",
+   "D:/santha_website/Warehouse Management System Design (1)/05 Sitemap.dc.html"
+  ]
+ },
+ "formulary": {
+  "pages": [
+   "D:/FAT/formulary-dashboard (1).html",
+   "D:/FAT/margins-report (1).html"
+  ]
+ },
+ "inpharmd-share": {
+  "pages": [
+   "http://localhost:8793/inpharmd_share/inpharmd_share%20(5).html#/login",
+   "http://localhost:8793/inpharmd_share/inpharmd_share%20(5).html#/share/otp",
+   "http://localhost:8793/inpharmd_share/inpharmd_share%20(5).html#/app/dashboard",
+   "http://localhost:8793/inpharmd_share/inpharmd_share%20(5).html#/admin/workspaces",
+   "http://localhost:8793/inpharmd_share/inpharmd_share%20(5).html#/admin/workspace",
+   "http://localhost:8793/inpharmd_share/inpharmd_share%20(5).html#/app/files",
+   "http://localhost:8793/inpharmd_share/inpharmd_share%20(5).html#/app/folder",
+   "http://localhost:8793/inpharmd_share/inpharmd_share%20(5).html#/app/shared",
+   "http://localhost:8793/inpharmd_share/inpharmd_share%20(5).html#/admin/permissions",
+   "http://localhost:8793/inpharmd_share/inpharmd_share%20(5).html#/app/viewer",
+   "http://localhost:8793/inpharmd_share/inpharmd_share%20(5).html#/share/email",
+   "http://localhost:8793/inpharmd_share/inpharmd_share%20(5).html#/share/verified"
+  ]
+ },
+ "cine-netra": {
+  "pages": [
+   "D:/cine_netra/cine-netra-v7.2-home.html",
+   "D:/cine_netra/dashboard/dashboard.html",
+   "D:/cine_netra/dashboard/films.html",
+   "D:/cine_netra/dashboard/film.html",
+   "D:/cine_netra/dashboard/budgets.html",
+   "D:/cine_netra/dashboard/cashflow.html",
+   "D:/cine_netra/dashboard/collections.html",
+   "D:/cine_netra/dashboard/payables.html",
+   "D:/cine_netra/dashboard/recoupment.html",
+   "D:/cine_netra/dashboard/rights.html",
+   "D:/cine_netra/dashboard/legal.html",
+   "D:/cine_netra/dashboard/legal-calendar.html",
+   "D:/cine_netra/dashboard/field-audit.html",
+   "D:/cine_netra/dashboard/approvals.html",
+   "D:/cine_netra/dashboard/alerts.html",
+   "D:/cine_netra/dashboard/console.html",
+   "D:/cine_netra/cine-netra-review.html"
+  ]
+ },
+ "furrypari": {
+  "mobile": true,
+  "pages": [
+   "D:/furrypari/index.html",
+   "D:/furrypari/furry_us.html"
+  ]
+ }
+}

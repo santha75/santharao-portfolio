@@ -136,6 +136,50 @@
     addEventListener('scroll',()=>{ if(!ticking){ ticking=true; requestAnimationFrame(move); } },{passive:true}); move();
   }
 
+  /* ---------- stagger: pins pop in turn, brief steps slide in turn ---------- */
+  $$('.dz-vis').forEach(v=>$$('.cx-pin',v).forEach((p,i)=>p.style.setProperty('--pi',i)));
+  $$('.cs-bf-steps').forEach(o=>$$('li',o).forEach((li,i)=>li.style.setProperty('--si',i)));
+
+  /* ---------- chapter rail: one dot per section, built from what each section already says ---------- */
+  const main=document.getElementById('main');
+  const chapters=main?$$(':scope > section',main):[];
+  if(chapters.length>3 && 'IntersectionObserver' in window){
+    const clean=t=>(t||'').replace(/[◆↓]/g,'').split('·')[0].trim();
+    const items=chapters.map((sec,i)=>{
+      let num='', label='';
+      if(sec.classList.contains('cs-hero')) label='Intro';
+      else if(sec.classList.contains('dz')){ num=(sec.querySelector('.dz-n')||{}).textContent||''; label=(sec.querySelector('h3')||{}).textContent||''; }
+      else label=clean((sec.querySelector(':scope > .wrap .eyebrow, :scope > .wrap > .cs-center .eyebrow, .eyebrow')||{}).textContent)||sec.getAttribute('aria-label')||'';
+      if(!sec.id) sec.id='ch-'+(i+1);
+      return {sec,num:num.trim(),label:label.trim()};
+    }).filter(x=>x.label);
+    const nav=document.createElement('nav');
+    nav.className='cs-rail'; nav.setAttribute('aria-label','Chapters');
+    nav.innerHTML='<ol>'+items.map(x=>'<li><a href="#'+x.sec.id+'"><i aria-hidden="true"></i><span>'+(x.num?'<b>'+x.num+'</b>':'')+x.label+'</span></a></li>').join('')+'</ol>';
+    document.body.appendChild(nav);
+    const links=$$('a',nav), ol=nav.querySelector('ol');
+    const setOn=k=>{
+      links.forEach((a,i)=>{ a.classList.toggle('is-on',i===k); a.classList.toggle('is-past',i<k); if(i===k) a.setAttribute('aria-current','location'); else a.removeAttribute('aria-current'); });
+      ol.style.setProperty('--rp',items.length>1?k/(items.length-1):0);
+      nav.classList.toggle('is-shown',k>0);
+    };
+    const io=new IntersectionObserver(es=>es.forEach(en=>{ if(en.isIntersecting){ const k=items.findIndex(x=>x.sec===en.target); if(k>=0) setOn(k); } }),{rootMargin:'-45% 0px -54% 0px'});
+    items.forEach(x=>io.observe(x.sec));
+    setOn(0);
+  }
+
+  /* ---------- depth: each decision's screen drifts a little against the scroll ---------- */
+  const vis=$$('.dz-vis');
+  if(vis.length && !reduce && matchMedia('(min-width:981px)').matches){
+    let ticking=false;
+    const drift=()=>{ ticking=false;
+      vis.forEach(v=>{ const r=v.getBoundingClientRect(); if(r.bottom<-200||r.top>innerHeight+200) return;
+        const k=(r.top+r.height/2-innerHeight/2)/innerHeight;        // -1 above centre … 1 below
+        v.style.setProperty('--par',(Math.max(-1,Math.min(1,k))*-28).toFixed(1)); });
+    };
+    addEventListener('scroll',()=>{ if(!ticking){ ticking=true; requestAnimationFrame(drift); } },{passive:true}); drift();
+  }
+
   /* ---------- BRIGHTCONE: agent run simulator ---------- */
   $$('[data-runsim]').forEach(root=>{
     const btn=root.querySelector('[data-run]'), fail=root.querySelector('[data-fail]');

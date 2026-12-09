@@ -1,4 +1,4 @@
-# Builds index-v3.html and assets/js/main-v3.js from the current index.html and
+# Builds index.html (v3) and assets/js/main-v3.js from index-v2.html (the old home) and
 # main.js. The originals are only read, never written.
 import json, os, re, sys
 
@@ -6,7 +6,7 @@ ROOT = r'D:\santharao-portfolio'
 os.chdir(ROOT)
 imgmap = json.load(open(sys.argv[1]))
 NL = chr(13) + chr(10)
-SITE = 'https://santha75.github.io/santharao-portfolio/'
+SITE = 'https://santharao-portfolio.vercel.app/'
 EMAIL = 'san.nowpada@gmail.com'
 
 def rep(s, old, new, count=1):
@@ -24,7 +24,7 @@ COPY_SVG = ('<svg class="v3-ic-copy" viewBox="0 0 24 24" aria-hidden="true"><rec
             '<svg class="v3-ic-done" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>')
 
 # ---------------------------------------------------------------- page
-html = open('index.html', encoding='utf-8', newline='').read()
+html = open('index-v2.html', encoding='utf-8', newline='').read()
 
 # head: title, description, social preview, canonical, structured data
 html = rep(html, '<title>Santharao Nowpada — UI/UX Designer</title>',
@@ -294,7 +294,7 @@ html = rep(html, '    <div class="copy">© 2026 Santharao Nowpada · Senior UI/U
 
 html = swap_images(html)
 assert 'your-domain' not in html and 'Principal' not in html.replace('principal', '')
-open('index-v3.html', 'w', encoding='utf-8', newline='').write(html)
+open('index.html', 'w', encoding='utf-8', newline='').write(html)
 
 # ---------------------------------------------------------------- script
 js = open('assets/js/main.js', encoding='utf-8', newline='').read()
@@ -362,7 +362,7 @@ js = rep(js, "      website.href=sourceLink.href;" + chr(10) + "      website.se
 # testimonial LinkedIn link opens a new tab
 js = rep(js, "qli.innerHTML=LI+' LinkedIn';", "qli.innerHTML=LI+' LinkedIn<span class=\"v3-sr\"> (opens in a new tab)</span>';")
 
-js = ('/* main-v3.js — generated from main.js for index-v3.html: optimised image paths, a focusable toolkit row,' + chr(10) +
+js = ('/* main-v3.js — generated from main.js for index.html: optimised image paths, a focusable toolkit row,' + chr(10) +
       '   screen-reader fixes for the client strip, and the "Pause motion" checks (v3Still). */' + chr(10) +
       "const v3Still=()=>document.documentElement.classList.contains('v3-still');" + chr(10) + swap_images(js))
 open('assets/js/main-v3.js', 'w', encoding='utf-8', newline='').write(js)

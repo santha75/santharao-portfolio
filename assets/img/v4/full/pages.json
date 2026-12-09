@@ -1,0 +1,2066 @@
+{
+ "redriver": [
+  {
+   "src": "assets/img/v4/full/redriver/01-home.webp",
+   "w": 1100,
+   "h": 14727,
+   "title": "RedRiver One — From Opportunity to Execution",
+   "url": "https://in.redriver.one/",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/redriver/02-about.webp",
+   "w": 1100,
+   "h": 9886,
+   "title": "RedRiver One | Mumbai Redevelopment & Development Advisory",
+   "url": "https://in.redriver.one/about",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/redriver/03-projects.webp",
+   "w": 1100,
+   "h": 8424,
+   "title": "Projects | RedRiver One — Redevelopment & development opportunities in Mumbai MMR",
+   "url": "https://in.redriver.one/projects",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/redriver/04-projects-mira-road-bhayandar-jd.webp",
+   "w": 1100,
+   "h": 9621,
+   "title": "Mira Road–Bhayandar Mixed-Use JD | RedRiver One Projects",
+   "url": "https://in.redriver.one/projects/mira-road-bhayandar-jd",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/redriver/05-projects-joshi-baug-kalyan.webp",
+   "w": 1100,
+   "h": 10951,
+   "title": "Joshi Baug Redevelopment, Kalyan | RedRiver One Projects",
+   "url": "https://in.redriver.one/projects/joshi-baug-kalyan",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/redriver/06-projects-padubidri-coastal-resort.webp",
+   "w": 1100,
+   "h": 8546,
+   "title": "Padubidri Coastal Resort & Residences, Udupi | RedRiver One Projects",
+   "url": "https://in.redriver.one/projects/padubidri-coastal-resort",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/redriver/07-projects-saraswati-bhavan-south-mumbai.webp",
+   "w": 1100,
+   "h": 8976,
+   "title": "Saraswati Bhavan JV Redevelopment, South Mumbai | RedRiver One Projects",
+   "url": "https://in.redriver.one/projects/saraswati-bhavan-south-mumbai",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/redriver/08-santha-website-redriver-styleguide.webp",
+   "w": 1100,
+   "h": 9131,
+   "title": "Styleguide — Red River One",
+   "url": "http://localhost:8793/santha_website/redriver/styleguide.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  }
+ ],
+ "smile": [
+  {
+   "src": "assets/img/v4/full/smile/01-home.webp",
+   "w": 1100,
+   "h": 7927,
+   "title": "The Smile Galleries | Physiologic Dentist in Melbourne, FL | Dr. Sangiv I. Patel",
+   "url": "https://thesmilegalleries.com/",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/smile/02-about.webp",
+   "w": 1100,
+   "h": 7002,
+   "title": "About Us | The Smile Galleries, Melbourne, FL",
+   "url": "https://thesmilegalleries.com/about",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/smile/03-services.webp",
+   "w": 1100,
+   "h": 4754,
+   "title": "Services | The Smile Galleries, Melbourne, FL",
+   "url": "https://thesmilegalleries.com/services",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/smile/04-services-diagnosis.webp",
+   "w": 1100,
+   "h": 3892,
+   "title": "Dental Diagnosis: Exams, Imaging & Bite Analysis | The Smile Galleries, Melbourne, FL",
+   "url": "https://thesmilegalleries.com/services/diagnosis",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/smile/05-services-same-day-restorations.webp",
+   "w": 1100,
+   "h": 4986,
+   "title": "Same-Day CEREC Crowns, Onlays, Veneers & Bridges | The Smile Galleries",
+   "url": "https://thesmilegalleries.com/services/same-day-restorations",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/smile/06-services-dental-implants.webp",
+   "w": 1100,
+   "h": 4986,
+   "title": "Dental Implants in Melbourne, FL | The Smile Galleries",
+   "url": "https://thesmilegalleries.com/services/dental-implants",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/smile/07-services-laser-dentistry.webp",
+   "w": 1100,
+   "h": 3700,
+   "title": "Laser Dentistry: Waterlase & Diode Laser Care | The Smile Galleries, Melbourne, FL",
+   "url": "https://thesmilegalleries.com/services/laser-dentistry",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/smile/08-services-tmj-tmd-treatment.webp",
+   "w": 1100,
+   "h": 5086,
+   "title": "TMJ & Jaw Pain Treatment in Melbourne, FL | The Smile Galleries",
+   "url": "https://thesmilegalleries.com/services/tmj-tmd-treatment",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/smile/09-services-full-mouth-rehabilitation.webp",
+   "w": 1100,
+   "h": 4541,
+   "title": "Full-Mouth Rehabilitation | The Smile Galleries, Melbourne, FL",
+   "url": "https://thesmilegalleries.com/services/full-mouth-rehabilitation",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/smile/10-services-cosmetic-dentistry.webp",
+   "w": 1100,
+   "h": 6029,
+   "title": "Cosmetic Dentist in Melbourne, FL | The Smile Galleries",
+   "url": "https://thesmilegalleries.com/services/cosmetic-dentistry",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/smile/11-services-pain-management.webp",
+   "w": 1100,
+   "h": 4261,
+   "title": "Emergency Dentist & Pain Management in Melbourne, FL | The Smile Galleries",
+   "url": "https://thesmilegalleries.com/services/pain-management",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/smile/12-technology-biolase.webp",
+   "w": 1100,
+   "h": 3761,
+   "title": "Biolase Laser Dentistry | The Smile Galleries, Melbourne, FL",
+   "url": "https://thesmilegalleries.com/technology/biolase",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/smile/13-technology.webp",
+   "w": 1100,
+   "h": 7732,
+   "title": "Technology | The Smile Galleries, Melbourne, FL",
+   "url": "https://thesmilegalleries.com/technology",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/smile/14-blog.webp",
+   "w": 1100,
+   "h": 4433,
+   "title": "Blog | The Smile Galleries, Physiologic Dentistry, Melbourne, FL",
+   "url": "https://thesmilegalleries.com/blog",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/smile/15-contact.webp",
+   "w": 1100,
+   "h": 3960,
+   "title": "Contact & Book an Appointment | The Smile Galleries, Melbourne, FL",
+   "url": "https://thesmilegalleries.com/contact",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  }
+ ],
+ "theskillsite": [
+  {
+   "src": "assets/img/v4/full/theskillsite/01-home.webp",
+   "w": 1100,
+   "h": 13593,
+   "title": "Teach any subject | The Skill Site",
+   "url": "https://theskillsite.com/",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/theskillsite/02-features.webp",
+   "w": 1100,
+   "h": 7865,
+   "title": "Features: cohorts, graded code and evidence | The Skill Site",
+   "url": "https://theskillsite.com/features",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/theskillsite/03-pricing.webp",
+   "w": 1100,
+   "h": 4715,
+   "title": "Pricing | The Skill Site",
+   "url": "https://theskillsite.com/pricing",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/theskillsite/04-demo.webp",
+   "w": 1100,
+   "h": 9005,
+   "title": "Demo: see The Skill Site for your kind of class",
+   "url": "https://theskillsite.com/demo",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/theskillsite/05-for-music-teachers.webp",
+   "w": 1100,
+   "h": 10747,
+   "title": "Music teaching with recorded takes | The Skill Site",
+   "url": "https://theskillsite.com/for/music-teachers",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/theskillsite/06-for-schools.webp",
+   "w": 1100,
+   "h": 8029,
+   "title": "Classroom marking and gradebook | The Skill Site",
+   "url": "https://theskillsite.com/for/schools",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/theskillsite/07-for-coding-bootcamps.webp",
+   "w": 1100,
+   "h": 6112,
+   "title": "Coding bootcamp grading | The Skill Site",
+   "url": "https://theskillsite.com/for/coding-bootcamps",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/theskillsite/08-features-gradebook-and-grading.webp",
+   "w": 1100,
+   "h": 5592,
+   "title": "Gradebook, rubrics and regrade requests | The Skill Site",
+   "url": "https://theskillsite.com/features/gradebook-and-grading",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/theskillsite/09-features-coding-assessment.webp",
+   "w": 1100,
+   "h": 6217,
+   "title": "Coding assessment and autograding | The Skill Site",
+   "url": "https://theskillsite.com/features/coding-assessment",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/theskillsite/10-features-recorded-work.webp",
+   "w": 1100,
+   "h": 3722,
+   "title": "Recorded work with audio replies | The Skill Site",
+   "url": "https://theskillsite.com/features/recorded-work",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/theskillsite/11-compare.webp",
+   "w": 1100,
+   "h": 2639,
+   "title": "Compare The Skill Site with other tools",
+   "url": "https://theskillsite.com/compare",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/theskillsite/12-about.webp",
+   "w": 1100,
+   "h": 3043,
+   "title": "About us | The Skill Site",
+   "url": "https://theskillsite.com/about",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  }
+ ],
+ "online-compiler": [
+  {
+   "src": "assets/img/v4/full/online-compiler/01-home.webp",
+   "w": 1100,
+   "h": 12436,
+   "title": "Code Execution API: Run and Judge Code in 46 Languages - OnlineCompiler.io",
+   "url": "https://onlinecompiler.io/",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/online-compiler/02-docs-run-code.webp",
+   "w": 1100,
+   "h": 12962,
+   "title": "Run Code API: Execute Code in 46 Languages - OnlineCompiler.io",
+   "url": "https://onlinecompiler.io/docs/run-code",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/online-compiler/03-languages.webp",
+   "w": 1100,
+   "h": 3219,
+   "title": "46 Languages in One Code Execution API: Versions and Run Times - OnlineCompiler.io",
+   "url": "https://onlinecompiler.io/languages",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/online-compiler/04-pricing.webp",
+   "w": 1100,
+   "h": 7059,
+   "title": "Code Execution API Pricing: Free Up to 100,000 Runs a Month - OnlineCompiler.io",
+   "url": "https://onlinecompiler.io/pricing",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/online-compiler/05-code-interpreter-api.webp",
+   "w": 1100,
+   "h": 6486,
+   "title": "Code Interpreter API: Python Data Analysis, CSV In and PNG Out (2026)",
+   "url": "https://onlinecompiler.io/code-interpreter-api",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/online-compiler/06-embeddable-code-editor.webp",
+   "w": 1100,
+   "h": 6561,
+   "title": "Embeddable Code Editor: Add a Runnable Online Compiler to Any Web Page",
+   "url": "https://onlinecompiler.io/embeddable-code-editor",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/online-compiler/07-security.webp",
+   "w": 1100,
+   "h": 5299,
+   "title": "Running User-Submitted Code Safely: How OnlineCompiler.io Sandboxes Each Run",
+   "url": "https://onlinecompiler.io/security",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/online-compiler/08-about.webp",
+   "w": 1100,
+   "h": 2525,
+   "title": "About OnlineCompiler.io: The Team Behind the Code Execution API",
+   "url": "https://onlinecompiler.io/about",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/online-compiler/09-python-online-compiler.webp",
+   "w": 1100,
+   "h": 5822,
+   "title": "Online Python Compiler (3.14): Free, With Input, No Ads",
+   "url": "https://onlinecompiler.io/python-online-compiler",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  }
+ ],
+ "discoveredby": [
+  {
+   "src": "assets/img/v4/full/discoveredby/01-home.webp",
+   "w": 1100,
+   "h": 11877,
+   "title": "DiscoveredBy: Generative Engine Optimization Platform for AI Search Visibility",
+   "url": "https://discoveredby.ai/",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/discoveredby/02-features.webp",
+   "w": 1100,
+   "h": 4815,
+   "title": "Features | DiscoveredBy",
+   "url": "https://discoveredby.ai/features",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/discoveredby/03-features-ai-visibility-p1.webp",
+   "w": 1100,
+   "h": 15000,
+   "title": "AI visibility | DiscoveredBy",
+   "url": "https://discoveredby.ai/features/ai-visibility",
+   "part": 1,
+   "parts": 2,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/discoveredby/03-features-ai-visibility-p2.webp",
+   "w": 1100,
+   "h": 455,
+   "title": "AI visibility | DiscoveredBy",
+   "url": "https://discoveredby.ai/features/ai-visibility",
+   "part": 2,
+   "parts": 2,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/discoveredby/04-agents.webp",
+   "w": 1100,
+   "h": 8773,
+   "title": "AI Agents | DiscoveredBy",
+   "url": "https://discoveredby.ai/agents",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/discoveredby/05-engines.webp",
+   "w": 1100,
+   "h": 1964,
+   "title": "AI engines we track | DiscoveredBy",
+   "url": "https://discoveredby.ai/engines",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/discoveredby/06-how-it-works.webp",
+   "w": 1100,
+   "h": 3234,
+   "title": "How DiscoveredBy Works: From Domain to AI Visibility",
+   "url": "https://discoveredby.ai/how-it-works",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/discoveredby/07-pricing.webp",
+   "w": 1100,
+   "h": 5458,
+   "title": "Pricing | DiscoveredBy",
+   "url": "https://discoveredby.ai/pricing",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/discoveredby/08-solutions-agencies.webp",
+   "w": 1100,
+   "h": 2573,
+   "title": "For agencies | DiscoveredBy",
+   "url": "https://discoveredby.ai/solutions/agencies",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/discoveredby/09-compare.webp",
+   "w": 1100,
+   "h": 3586,
+   "title": "DiscoveredBy vs Score-Only AI Visibility Trackers",
+   "url": "https://discoveredby.ai/compare",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/discoveredby/10-about.webp",
+   "w": 1100,
+   "h": 3463,
+   "title": "About | DiscoveredBy",
+   "url": "https://discoveredby.ai/about",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  }
+ ],
+ "runcode": [
+  {
+   "src": "assets/img/v4/full/runcode/01-home.webp",
+   "w": 1100,
+   "h": 5532,
+   "title": "Cloud Development Environment | Online Code Editor | RunCode",
+   "url": "https://runcode.io/",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/runcode/02-cloud-development-platform.webp",
+   "w": 1100,
+   "h": 3742,
+   "title": "Online Cloud Development Environment | Cloud IDE | RunCode | RunCode",
+   "url": "https://runcode.io/cloud-development-platform",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/runcode/03-hands-on-coding-interview-platform.webp",
+   "w": 1100,
+   "h": 4039,
+   "title": "Hands On Coding - Online Coding Test & Assessment Platform - RunCode | RunCode",
+   "url": "https://runcode.io/hands-on-coding-interview-platform",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/runcode/04-it-training-on-runcode.webp",
+   "w": 1100,
+   "h": 3475,
+   "title": "IT Courses Training Online - Online Coding & Programming - RunCode | RunCode",
+   "url": "https://runcode.io/it-training-on-runcode",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/runcode/05-pricing.webp",
+   "w": 1100,
+   "h": 3487,
+   "title": "Online Code Compiler Pricing - RunCode | RunCode",
+   "url": "https://runcode.io/pricing",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/runcode/06-student-program.webp",
+   "w": 1100,
+   "h": 3226,
+   "title": "Online Coding Platform for Students - RunCode | RunCode",
+   "url": "https://runcode.io/student-program",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/runcode/07-contact.webp",
+   "w": 1100,
+   "h": 1448,
+   "title": "",
+   "url": "https://runcode.io/contact",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  }
+ ],
+ "concrete": [
+  {
+   "src": "assets/img/v4/full/concrete/01-anything-concrete-25-10-index-b.webp",
+   "w": 1100,
+   "h": 12532,
+   "title": "Anything Concrete home (B)",
+   "url": "http://localhost:8793/anything_concrete/25-10/index-b.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/concrete/02-anything-concrete-25-10-about.webp",
+   "w": 1100,
+   "h": 7232,
+   "title": "About Jayanth Kumar · Anything Concrete",
+   "url": "http://localhost:8793/anything_concrete/25-10/about.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/concrete/03-anything-concrete-25-10-finishes.webp",
+   "w": 1100,
+   "h": 8019,
+   "title": "Finishes | Wall & Floor Textures | Anything Concrete",
+   "url": "http://localhost:8793/anything_concrete/25-10/finishes.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/concrete/04-anything-concrete-25-10-floors.webp",
+   "w": 1100,
+   "h": 6510,
+   "title": "Floors | Polished Concrete, Microtopping, Terrazzo, Epoxy | Anything Concrete",
+   "url": "http://localhost:8793/anything_concrete/25-10/floors.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/concrete/05-anything-concrete-25-10-walls.webp",
+   "w": 1100,
+   "h": 5594,
+   "title": "Walls | Marmorino, Lime, Cementitious, Metallic Finishes | Anything Concrete",
+   "url": "http://localhost:8793/anything_concrete/25-10/walls.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/concrete/06-anything-concrete-25-10-floors-terrazzo.webp",
+   "w": 1100,
+   "h": 4998,
+   "title": "Terrazzo Flooring, Cement & Resin | Anything Concrete",
+   "url": "http://localhost:8793/anything_concrete/25-10/floors-terrazzo.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/concrete/07-anything-concrete-25-10-floors-microtopp.webp",
+   "w": 1100,
+   "h": 5846,
+   "title": "Microtopping & Microcement Floors and Walls | Anything Concrete",
+   "url": "http://localhost:8793/anything_concrete/25-10/floors-microtopping.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/concrete/08-anything-concrete-25-10-services.webp",
+   "w": 1100,
+   "h": 3904,
+   "title": "Services | Anything Concrete",
+   "url": "http://localhost:8793/anything_concrete/25-10/services.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/concrete/09-anything-concrete-25-10-portfolio.webp",
+   "w": 1100,
+   "h": 8221,
+   "title": "Portfolio | 88 Named Projects | Anything Concrete",
+   "url": "http://localhost:8793/anything_concrete/25-10/portfolio.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/concrete/10-anything-concrete-25-10-blog.webp",
+   "w": 1100,
+   "h": 4984,
+   "title": "Blog | Anything Concrete News & Notes",
+   "url": "http://localhost:8793/anything_concrete/25-10/blog.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/concrete/11-anything-concrete-25-10-contact.webp",
+   "w": 1100,
+   "h": 2509,
+   "title": "Contact | Anything Concrete, Hyderabad",
+   "url": "http://localhost:8793/anything_concrete/25-10/contact.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/concrete/12-anything-concrete-25-10-styleguide.webp",
+   "w": 1100,
+   "h": 11193,
+   "title": "Anything Concrete Style Guide",
+   "url": "http://localhost:8793/anything_concrete/25-10/styleguide.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  }
+ ],
+ "design-systems": [
+  {
+   "src": "assets/img/v4/full/design-systems/01-santha-website-redriver-styleguide.webp",
+   "w": 1100,
+   "h": 9131,
+   "title": "Styleguide — Red River One",
+   "url": "http://localhost:8793/santha_website/redriver/styleguide.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/design-systems/02-anything-concrete-25-10-styleguide.webp",
+   "w": 1100,
+   "h": 11193,
+   "title": "Anything Concrete Style Guide",
+   "url": "http://localhost:8793/anything_concrete/25-10/styleguide.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/design-systems/03-rk-group-site-design-system.webp",
+   "w": 1100,
+   "h": 12453,
+   "title": "Design System — RK Group of Services",
+   "url": "http://localhost:8793/rk_group/site/design-system.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/design-systems/04-santha-website-orangecarrot-design-syste.webp",
+   "w": 1100,
+   "h": 8546,
+   "title": "OCM Design System",
+   "url": "http://localhost:8793/santha_website/orangecarrot/design-system.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  }
+ ],
+ "rk-group": [
+  {
+   "src": "assets/img/v4/full/rk-group/01-rk-group-site-index.webp",
+   "w": 1100,
+   "h": 9272,
+   "title": "RK Group of Services — Civil Engineers, Digital Marketing, Tours & Travels | Srikakulam",
+   "url": "http://localhost:8793/rk_group/site/index.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/rk-group/02-rk-group-site-about.webp",
+   "w": 1100,
+   "h": 4014,
+   "title": "About Us — 40 Years of Panchayat Raj Engineering Experience | RK Group of Services",
+   "url": "http://localhost:8793/rk_group/site/about.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/rk-group/03-rk-group-site-civil-engineering.webp",
+   "w": 1100,
+   "h": 5399,
+   "title": "Consulting Civil Engineers in Srikakulam — Plans, Approvals, Estimates & Construction | RK Group of Services",
+   "url": "http://localhost:8793/rk_group/site/civil-engineering.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/rk-group/04-rk-group-site-civil-structural-elevation.webp",
+   "w": 1100,
+   "h": 3553,
+   "title": "Structural Design and Elevation Design · Srikakulam | Consulting Civil Engineers | RK Group of Services",
+   "url": "http://localhost:8793/rk_group/site/civil/structural-elevation-design.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/rk-group/05-rk-group-site-civil-interior-design-modu.webp",
+   "w": 1100,
+   "h": 3553,
+   "title": "Interior Design and Modular Kitchen · Srikakulam | Consulting Civil Engineers | RK Group of Services",
+   "url": "http://localhost:8793/rk_group/site/civil/interior-design-modular-kitchen.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/rk-group/06-rk-group-site-digital-marketing.webp",
+   "w": 1100,
+   "h": 5033,
+   "title": "RK Digital Marketing Services — SEO, Google Ads, Social Media & Websites | Srikakulam | RK Group of Services",
+   "url": "http://localhost:8793/rk_group/site/digital-marketing.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/rk-group/07-rk-group-site-digital-seo.webp",
+   "w": 1100,
+   "h": 3591,
+   "title": "Search Engine Optimization (SEO) · Srikakulam | RK Digital Marketing Services | RK Group of Services",
+   "url": "http://localhost:8793/rk_group/site/digital/seo.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/rk-group/08-rk-group-site-digital-website-design-dev.webp",
+   "w": 1100,
+   "h": 3571,
+   "title": "Website Design & Development · Srikakulam | RK Digital Marketing Services | RK Group of Services",
+   "url": "http://localhost:8793/rk_group/site/digital/website-design-development.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/rk-group/09-rk-group-site-contact.webp",
+   "w": 1100,
+   "h": 2332,
+   "title": "Contact RK Group of Services — Srikakulam",
+   "url": "http://localhost:8793/rk_group/site/contact.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/rk-group/10-rk-group-site-te-index.webp",
+   "w": 1100,
+   "h": 9317,
+   "title": "RK గ్రూప్ ఆఫ్ సర్వీసెస్ — సివిల్ ఇంజనీర్స్, డిజిటల్ మార్కెటింగ్, టూర్స్ & ట్రావెల్స్ | శ్రీకాకుళం | RK గ్రూప్ ఆఫ్ సర్వీసెస్",
+   "url": "http://localhost:8793/rk_group/site/te/index.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/rk-group/11-rk-group-site-design-system.webp",
+   "w": 1100,
+   "h": 12453,
+   "title": "Design System — RK Group of Services",
+   "url": "http://localhost:8793/rk_group/site/design-system.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  }
+ ],
+ "orangecarrot": [
+  {
+   "src": "assets/img/v4/full/orangecarrot/01-santha-website-orangecarrot-index.webp",
+   "w": 1100,
+   "h": 11210,
+   "title": "Growth Marketing Agency for Healthcare | Orange Carrot Media",
+   "url": "http://localhost:8793/santha_website/orangecarrot/index.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/orangecarrot/02-santha-website-orangecarrot-design-syste.webp",
+   "w": 1100,
+   "h": 8546,
+   "title": "OCM Design System",
+   "url": "http://localhost:8793/santha_website/orangecarrot/design-system.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  }
+ ],
+ "design-atlas": [
+  {
+   "src": "assets/img/v4/full/design-atlas/01-design-atlas-design-atlas-index.webp",
+   "w": 1100,
+   "h": 6221,
+   "title": "Design Atlas Research",
+   "url": "http://localhost:8793/design-atlas/design-atlas/index.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/design-atlas/02-design-atlas-design-atlas-library.webp",
+   "w": 1100,
+   "h": 1396,
+   "title": "Library Â· Design Atlas",
+   "url": "http://localhost:8793/design-atlas/design-atlas/library.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/design-atlas/03-design-atlas-design-atlas-builder.webp",
+   "w": 1100,
+   "h": 5215,
+   "title": "Components · Design system builder",
+   "url": "http://localhost:8793/design-atlas/design-atlas/builder.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/design-atlas/04-design-atlas-design-atlas-work.webp",
+   "w": 1100,
+   "h": 985,
+   "title": "Real work Â· Design Atlas",
+   "url": "http://localhost:8793/design-atlas/design-atlas/work.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/design-atlas/05-design-atlas-design-atlas-landing-v2.webp",
+   "w": 1100,
+   "h": 7959,
+   "title": "Design Atlas Â· The living encyclopedia of design",
+   "url": "http://localhost:8793/design-atlas/design-atlas/landing-v2.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  }
+ ],
+ "bottlecrm": [
+  {
+   "src": "assets/img/v4/full/bottlecrm/01-bottlecrm-landing-index.webp",
+   "w": 1100,
+   "h": 11600,
+   "title": "BottleCRM — CRM for AI and People. Bring the whole team.",
+   "url": "http://localhost:8793/bottlecrm/landing/index.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/bottlecrm/02-bottlecrm-landing-features.webp",
+   "w": 1100,
+   "h": 5712,
+   "title": "Features · BottleCRM",
+   "url": "http://localhost:8793/bottlecrm/landing/features.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/bottlecrm/03-bottlecrm-landing-industries.webp",
+   "w": 1100,
+   "h": 4146,
+   "title": "Industries · BottleCRM",
+   "url": "http://localhost:8793/bottlecrm/landing/industries.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  }
+ ],
+ "rpa": [
+  {
+   "src": "assets/img/v4/full/rpa/01-santha-website-rpa-index.webp",
+   "w": 1100,
+   "h": 10878,
+   "title": "RPA Infotech — Intelligent automation, AI & enterprise platforms",
+   "url": "http://localhost:8793/santha_website/rpa/index.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  }
+ ],
+ "santech": [
+  {
+   "src": "assets/img/v4/full/santech/01-santha-website-santech-index-p1.webp",
+   "w": 1100,
+   "h": 15000,
+   "title": "SAN TECH — Built to Spec",
+   "url": "http://localhost:8793/santha_website/santech/index.html",
+   "part": 1,
+   "parts": 2,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/santech/01-santha-website-santech-index-p2.webp",
+   "w": 1100,
+   "h": 1176,
+   "title": "SAN TECH — Built to Spec",
+   "url": "http://localhost:8793/santha_website/santech/index.html",
+   "part": 2,
+   "parts": 2,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/santech/02-santha-website-santech-thermal-index-p1.webp",
+   "w": 1100,
+   "h": 15000,
+   "title": "SAN TECH — Precision Workstations",
+   "url": "http://localhost:8793/santha_website/santech/thermal/index.html",
+   "part": 1,
+   "parts": 2,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/santech/02-santha-website-santech-thermal-index-p2.webp",
+   "w": 1100,
+   "h": 1435,
+   "title": "SAN TECH — Precision Workstations",
+   "url": "http://localhost:8793/santha_website/santech/thermal/index.html",
+   "part": 2,
+   "parts": 2,
+   "mobile": false
+  }
+ ],
+ "jansankalp": [
+  {
+   "src": "assets/img/v4/full/jansankalp/01-santha-website-jansankalp-index.webp",
+   "w": 1100,
+   "h": 6367,
+   "title": "Jansankalp Foundation — For Utkrisht Bharat",
+   "url": "http://localhost:8793/santha_website/jansankalp/index.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  }
+ ],
+ "microp": [
+  {
+   "src": "assets/img/v4/full/microp/01-microp-build-index.webp",
+   "w": 1100,
+   "h": 11891,
+   "title": "MicroPyramid — AI agents, modernization & production-ready MVPs",
+   "url": "http://localhost:8793/MicroP/build/index.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  }
+ ],
+ "intentport": [
+  {
+   "src": "assets/img/v4/full/intentport/01-santha-website-intentport-homepage-index.webp",
+   "w": 1100,
+   "h": 11131,
+   "title": "Intentport Concierge",
+   "url": "http://localhost:8793/santha_website/intentport/homepage/index.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  }
+ ],
+ "hu2": [
+  {
+   "src": "assets/img/v4/full/hu2/01-lab-hu2-treats-index-f01.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "HU² Treats — Cakes, Cookies & Chocolate",
+   "url": "http://localhost:8793/lab/hu2-treats/index.html",
+   "part": 1,
+   "parts": 16,
+   "mobile": false,
+   "frames": true
+  },
+  {
+   "src": "assets/img/v4/full/hu2/01-lab-hu2-treats-index-f02.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "HU² Treats — Cakes, Cookies & Chocolate",
+   "url": "http://localhost:8793/lab/hu2-treats/index.html",
+   "part": 2,
+   "parts": 16,
+   "mobile": false,
+   "frames": true
+  },
+  {
+   "src": "assets/img/v4/full/hu2/01-lab-hu2-treats-index-f03.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "HU² Treats — Cakes, Cookies & Chocolate",
+   "url": "http://localhost:8793/lab/hu2-treats/index.html",
+   "part": 3,
+   "parts": 16,
+   "mobile": false,
+   "frames": true
+  },
+  {
+   "src": "assets/img/v4/full/hu2/01-lab-hu2-treats-index-f04.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "HU² Treats — Cakes, Cookies & Chocolate",
+   "url": "http://localhost:8793/lab/hu2-treats/index.html",
+   "part": 4,
+   "parts": 16,
+   "mobile": false,
+   "frames": true
+  },
+  {
+   "src": "assets/img/v4/full/hu2/01-lab-hu2-treats-index-f05.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "HU² Treats — Cakes, Cookies & Chocolate",
+   "url": "http://localhost:8793/lab/hu2-treats/index.html",
+   "part": 5,
+   "parts": 16,
+   "mobile": false,
+   "frames": true
+  },
+  {
+   "src": "assets/img/v4/full/hu2/01-lab-hu2-treats-index-f06.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "HU² Treats — Cakes, Cookies & Chocolate",
+   "url": "http://localhost:8793/lab/hu2-treats/index.html",
+   "part": 6,
+   "parts": 16,
+   "mobile": false,
+   "frames": true
+  },
+  {
+   "src": "assets/img/v4/full/hu2/01-lab-hu2-treats-index-f07.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "HU² Treats — Cakes, Cookies & Chocolate",
+   "url": "http://localhost:8793/lab/hu2-treats/index.html",
+   "part": 7,
+   "parts": 16,
+   "mobile": false,
+   "frames": true
+  },
+  {
+   "src": "assets/img/v4/full/hu2/01-lab-hu2-treats-index-f08.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "HU² Treats — Cakes, Cookies & Chocolate",
+   "url": "http://localhost:8793/lab/hu2-treats/index.html",
+   "part": 8,
+   "parts": 16,
+   "mobile": false,
+   "frames": true
+  },
+  {
+   "src": "assets/img/v4/full/hu2/01-lab-hu2-treats-index-f09.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "HU² Treats — Cakes, Cookies & Chocolate",
+   "url": "http://localhost:8793/lab/hu2-treats/index.html",
+   "part": 9,
+   "parts": 16,
+   "mobile": false,
+   "frames": true
+  },
+  {
+   "src": "assets/img/v4/full/hu2/01-lab-hu2-treats-index-f10.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "HU² Treats — Cakes, Cookies & Chocolate",
+   "url": "http://localhost:8793/lab/hu2-treats/index.html",
+   "part": 10,
+   "parts": 16,
+   "mobile": false,
+   "frames": true
+  },
+  {
+   "src": "assets/img/v4/full/hu2/01-lab-hu2-treats-index-f11.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "HU² Treats — Cakes, Cookies & Chocolate",
+   "url": "http://localhost:8793/lab/hu2-treats/index.html",
+   "part": 11,
+   "parts": 16,
+   "mobile": false,
+   "frames": true
+  },
+  {
+   "src": "assets/img/v4/full/hu2/01-lab-hu2-treats-index-f12.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "HU² Treats — Cakes, Cookies & Chocolate",
+   "url": "http://localhost:8793/lab/hu2-treats/index.html",
+   "part": 12,
+   "parts": 16,
+   "mobile": false,
+   "frames": true
+  },
+  {
+   "src": "assets/img/v4/full/hu2/01-lab-hu2-treats-index-f13.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "HU² Treats — Cakes, Cookies & Chocolate",
+   "url": "http://localhost:8793/lab/hu2-treats/index.html",
+   "part": 13,
+   "parts": 16,
+   "mobile": false,
+   "frames": true
+  },
+  {
+   "src": "assets/img/v4/full/hu2/01-lab-hu2-treats-index-f14.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "HU² Treats — Cakes, Cookies & Chocolate",
+   "url": "http://localhost:8793/lab/hu2-treats/index.html",
+   "part": 14,
+   "parts": 16,
+   "mobile": false,
+   "frames": true
+  },
+  {
+   "src": "assets/img/v4/full/hu2/01-lab-hu2-treats-index-f15.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "HU² Treats — Cakes, Cookies & Chocolate",
+   "url": "http://localhost:8793/lab/hu2-treats/index.html",
+   "part": 15,
+   "parts": 16,
+   "mobile": false,
+   "frames": true
+  },
+  {
+   "src": "assets/img/v4/full/hu2/01-lab-hu2-treats-index-f16.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "HU² Treats — Cakes, Cookies & Chocolate",
+   "url": "http://localhost:8793/lab/hu2-treats/index.html",
+   "part": 16,
+   "parts": 16,
+   "mobile": false,
+   "frames": true
+  },
+  {
+   "src": "assets/img/v4/full/hu2/02-lab-hu2-treats-motion-f01.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "HU² Treats — Motion Cut",
+   "url": "http://localhost:8793/lab/hu2-treats/motion.html",
+   "part": 1,
+   "parts": 16,
+   "mobile": false,
+   "frames": true
+  },
+  {
+   "src": "assets/img/v4/full/hu2/02-lab-hu2-treats-motion-f02.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "HU² Treats — Motion Cut",
+   "url": "http://localhost:8793/lab/hu2-treats/motion.html",
+   "part": 2,
+   "parts": 16,
+   "mobile": false,
+   "frames": true
+  },
+  {
+   "src": "assets/img/v4/full/hu2/02-lab-hu2-treats-motion-f03.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "HU² Treats — Motion Cut",
+   "url": "http://localhost:8793/lab/hu2-treats/motion.html",
+   "part": 3,
+   "parts": 16,
+   "mobile": false,
+   "frames": true
+  },
+  {
+   "src": "assets/img/v4/full/hu2/02-lab-hu2-treats-motion-f04.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "HU² Treats — Motion Cut",
+   "url": "http://localhost:8793/lab/hu2-treats/motion.html",
+   "part": 4,
+   "parts": 16,
+   "mobile": false,
+   "frames": true
+  },
+  {
+   "src": "assets/img/v4/full/hu2/02-lab-hu2-treats-motion-f05.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "HU² Treats — Motion Cut",
+   "url": "http://localhost:8793/lab/hu2-treats/motion.html",
+   "part": 5,
+   "parts": 16,
+   "mobile": false,
+   "frames": true
+  },
+  {
+   "src": "assets/img/v4/full/hu2/02-lab-hu2-treats-motion-f06.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "HU² Treats — Motion Cut",
+   "url": "http://localhost:8793/lab/hu2-treats/motion.html",
+   "part": 6,
+   "parts": 16,
+   "mobile": false,
+   "frames": true
+  },
+  {
+   "src": "assets/img/v4/full/hu2/02-lab-hu2-treats-motion-f07.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "HU² Treats — Motion Cut",
+   "url": "http://localhost:8793/lab/hu2-treats/motion.html",
+   "part": 7,
+   "parts": 16,
+   "mobile": false,
+   "frames": true
+  },
+  {
+   "src": "assets/img/v4/full/hu2/02-lab-hu2-treats-motion-f08.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "HU² Treats — Motion Cut",
+   "url": "http://localhost:8793/lab/hu2-treats/motion.html",
+   "part": 8,
+   "parts": 16,
+   "mobile": false,
+   "frames": true
+  },
+  {
+   "src": "assets/img/v4/full/hu2/02-lab-hu2-treats-motion-f09.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "HU² Treats — Motion Cut",
+   "url": "http://localhost:8793/lab/hu2-treats/motion.html",
+   "part": 9,
+   "parts": 16,
+   "mobile": false,
+   "frames": true
+  },
+  {
+   "src": "assets/img/v4/full/hu2/02-lab-hu2-treats-motion-f10.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "HU² Treats — Motion Cut",
+   "url": "http://localhost:8793/lab/hu2-treats/motion.html",
+   "part": 10,
+   "parts": 16,
+   "mobile": false,
+   "frames": true
+  },
+  {
+   "src": "assets/img/v4/full/hu2/02-lab-hu2-treats-motion-f11.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "HU² Treats — Motion Cut",
+   "url": "http://localhost:8793/lab/hu2-treats/motion.html",
+   "part": 11,
+   "parts": 16,
+   "mobile": false,
+   "frames": true
+  },
+  {
+   "src": "assets/img/v4/full/hu2/02-lab-hu2-treats-motion-f12.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "HU² Treats — Motion Cut",
+   "url": "http://localhost:8793/lab/hu2-treats/motion.html",
+   "part": 12,
+   "parts": 16,
+   "mobile": false,
+   "frames": true
+  },
+  {
+   "src": "assets/img/v4/full/hu2/02-lab-hu2-treats-motion-f13.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "HU² Treats — Motion Cut",
+   "url": "http://localhost:8793/lab/hu2-treats/motion.html",
+   "part": 13,
+   "parts": 16,
+   "mobile": false,
+   "frames": true
+  },
+  {
+   "src": "assets/img/v4/full/hu2/02-lab-hu2-treats-motion-f14.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "HU² Treats — Motion Cut",
+   "url": "http://localhost:8793/lab/hu2-treats/motion.html",
+   "part": 14,
+   "parts": 16,
+   "mobile": false,
+   "frames": true
+  },
+  {
+   "src": "assets/img/v4/full/hu2/02-lab-hu2-treats-motion-f15.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "HU² Treats — Motion Cut",
+   "url": "http://localhost:8793/lab/hu2-treats/motion.html",
+   "part": 15,
+   "parts": 16,
+   "mobile": false,
+   "frames": true
+  },
+  {
+   "src": "assets/img/v4/full/hu2/02-lab-hu2-treats-motion-f16.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "HU² Treats — Motion Cut",
+   "url": "http://localhost:8793/lab/hu2-treats/motion.html",
+   "part": 16,
+   "parts": 16,
+   "mobile": false,
+   "frames": true
+  },
+  {
+   "src": "assets/img/v4/full/hu2/03-lab-hu2-treats-real-f01.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "HU² Treats — Film Cut",
+   "url": "http://localhost:8793/lab/hu2-treats/real.html",
+   "part": 1,
+   "parts": 16,
+   "mobile": false,
+   "frames": true
+  },
+  {
+   "src": "assets/img/v4/full/hu2/03-lab-hu2-treats-real-f02.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "HU² Treats — Film Cut",
+   "url": "http://localhost:8793/lab/hu2-treats/real.html",
+   "part": 2,
+   "parts": 16,
+   "mobile": false,
+   "frames": true
+  },
+  {
+   "src": "assets/img/v4/full/hu2/03-lab-hu2-treats-real-f03.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "HU² Treats — Film Cut",
+   "url": "http://localhost:8793/lab/hu2-treats/real.html",
+   "part": 3,
+   "parts": 16,
+   "mobile": false,
+   "frames": true
+  },
+  {
+   "src": "assets/img/v4/full/hu2/03-lab-hu2-treats-real-f04.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "HU² Treats — Film Cut",
+   "url": "http://localhost:8793/lab/hu2-treats/real.html",
+   "part": 4,
+   "parts": 16,
+   "mobile": false,
+   "frames": true
+  },
+  {
+   "src": "assets/img/v4/full/hu2/03-lab-hu2-treats-real-f05.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "HU² Treats — Film Cut",
+   "url": "http://localhost:8793/lab/hu2-treats/real.html",
+   "part": 5,
+   "parts": 16,
+   "mobile": false,
+   "frames": true
+  },
+  {
+   "src": "assets/img/v4/full/hu2/03-lab-hu2-treats-real-f06.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "HU² Treats — Film Cut",
+   "url": "http://localhost:8793/lab/hu2-treats/real.html",
+   "part": 6,
+   "parts": 16,
+   "mobile": false,
+   "frames": true
+  },
+  {
+   "src": "assets/img/v4/full/hu2/03-lab-hu2-treats-real-f07.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "HU² Treats — Film Cut",
+   "url": "http://localhost:8793/lab/hu2-treats/real.html",
+   "part": 7,
+   "parts": 16,
+   "mobile": false,
+   "frames": true
+  },
+  {
+   "src": "assets/img/v4/full/hu2/03-lab-hu2-treats-real-f08.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "HU² Treats — Film Cut",
+   "url": "http://localhost:8793/lab/hu2-treats/real.html",
+   "part": 8,
+   "parts": 16,
+   "mobile": false,
+   "frames": true
+  },
+  {
+   "src": "assets/img/v4/full/hu2/03-lab-hu2-treats-real-f09.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "HU² Treats — Film Cut",
+   "url": "http://localhost:8793/lab/hu2-treats/real.html",
+   "part": 9,
+   "parts": 16,
+   "mobile": false,
+   "frames": true
+  },
+  {
+   "src": "assets/img/v4/full/hu2/03-lab-hu2-treats-real-f10.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "HU² Treats — Film Cut",
+   "url": "http://localhost:8793/lab/hu2-treats/real.html",
+   "part": 10,
+   "parts": 16,
+   "mobile": false,
+   "frames": true
+  },
+  {
+   "src": "assets/img/v4/full/hu2/03-lab-hu2-treats-real-f11.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "HU² Treats — Film Cut",
+   "url": "http://localhost:8793/lab/hu2-treats/real.html",
+   "part": 11,
+   "parts": 16,
+   "mobile": false,
+   "frames": true
+  },
+  {
+   "src": "assets/img/v4/full/hu2/03-lab-hu2-treats-real-f12.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "HU² Treats — Film Cut",
+   "url": "http://localhost:8793/lab/hu2-treats/real.html",
+   "part": 12,
+   "parts": 16,
+   "mobile": false,
+   "frames": true
+  },
+  {
+   "src": "assets/img/v4/full/hu2/03-lab-hu2-treats-real-f13.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "HU² Treats — Film Cut",
+   "url": "http://localhost:8793/lab/hu2-treats/real.html",
+   "part": 13,
+   "parts": 16,
+   "mobile": false,
+   "frames": true
+  },
+  {
+   "src": "assets/img/v4/full/hu2/03-lab-hu2-treats-real-f14.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "HU² Treats — Film Cut",
+   "url": "http://localhost:8793/lab/hu2-treats/real.html",
+   "part": 14,
+   "parts": 16,
+   "mobile": false,
+   "frames": true
+  },
+  {
+   "src": "assets/img/v4/full/hu2/03-lab-hu2-treats-real-f15.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "HU² Treats — Film Cut",
+   "url": "http://localhost:8793/lab/hu2-treats/real.html",
+   "part": 15,
+   "parts": 16,
+   "mobile": false,
+   "frames": true
+  },
+  {
+   "src": "assets/img/v4/full/hu2/03-lab-hu2-treats-real-f16.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "HU² Treats — Film Cut",
+   "url": "http://localhost:8793/lab/hu2-treats/real.html",
+   "part": 16,
+   "parts": 16,
+   "mobile": false,
+   "frames": true
+  }
+ ],
+ "warehouse-os": [
+  {
+   "src": "assets/img/v4/full/warehouse-os/01-santha-website-warehouse-20management-20.webp",
+   "w": 1100,
+   "h": 8442,
+   "title": "",
+   "url": "http://localhost:8793/santha_website/Warehouse%20Management%20System%20Design%20(1)/01%20Foundations.dc.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/warehouse-os/02-santha-website-warehouse-20management-20.webp",
+   "w": 1100,
+   "h": 5263,
+   "title": "",
+   "url": "http://localhost:8793/santha_website/Warehouse%20Management%20System%20Design%20(1)/02%20Flows.dc.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/warehouse-os/03-santha-website-warehouse-20management-20.webp",
+   "w": 1100,
+   "h": 11234,
+   "title": "",
+   "url": "http://localhost:8793/santha_website/Warehouse%20Management%20System%20Design%20(1)/03%20Screens.dc.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/warehouse-os/04-santha-website-warehouse-20management-20-p1.webp",
+   "w": 1100,
+   "h": 15000,
+   "title": "",
+   "url": "http://localhost:8793/santha_website/Warehouse%20Management%20System%20Design%20(1)/04%20Case%20Study.dc.html",
+   "part": 1,
+   "parts": 2,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/warehouse-os/04-santha-website-warehouse-20management-20-p2.webp",
+   "w": 1100,
+   "h": 1117,
+   "title": "",
+   "url": "http://localhost:8793/santha_website/Warehouse%20Management%20System%20Design%20(1)/04%20Case%20Study.dc.html",
+   "part": 2,
+   "parts": 2,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/warehouse-os/05-santha-website-warehouse-20management-20.webp",
+   "w": 1100,
+   "h": 3740,
+   "title": "",
+   "url": "http://localhost:8793/santha_website/Warehouse%20Management%20System%20Design%20(1)/05%20Sitemap.dc.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  }
+ ],
+ "formulary": [
+  {
+   "src": "assets/img/v4/full/formulary/01-fat-formulary-dashboard-20-1.webp",
+   "w": 1100,
+   "h": 1457,
+   "title": "Financial Analysis — Formulary Analysis Tool",
+   "url": "http://localhost:8793/FAT/formulary-dashboard%20(1).html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/formulary/02-fat-margins-report-20-1.webp",
+   "w": 1100,
+   "h": 1209,
+   "title": "Margins Report — Formulary Analysis Tool",
+   "url": "http://localhost:8793/FAT/margins-report%20(1).html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  }
+ ],
+ "inpharmd-share": [
+  {
+   "src": "assets/img/v4/full/inpharmd-share/01-inpharmd-share-inpharmd-share-20-5-login.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "Sign in",
+   "url": "http://localhost:8793/inpharmd_share/inpharmd_share%20(5).html#/login",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/inpharmd-share/02-inpharmd-share-inpharmd-share-20-5-share.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "OTP verification",
+   "url": "http://localhost:8793/inpharmd_share/inpharmd_share%20(5).html#/share/otp",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/inpharmd-share/03-inpharmd-share-inpharmd-share-20-5-app-d.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "Home",
+   "url": "http://localhost:8793/inpharmd_share/inpharmd_share%20(5).html#/app/dashboard",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/inpharmd-share/04-inpharmd-share-inpharmd-share-20-5-admin.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "Workspaces",
+   "url": "http://localhost:8793/inpharmd_share/inpharmd_share%20(5).html#/admin/workspaces",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/inpharmd-share/05-inpharmd-share-inpharmd-share-20-5-admin.webp",
+   "w": 1100,
+   "h": 749,
+   "title": "Workspace · Riverside",
+   "url": "http://localhost:8793/inpharmd_share/inpharmd_share%20(5).html#/admin/workspace",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/inpharmd-share/06-inpharmd-share-inpharmd-share-20-5-app-f.webp",
+   "w": 1100,
+   "h": 805,
+   "title": "My files",
+   "url": "http://localhost:8793/inpharmd_share/inpharmd_share%20(5).html#/app/files",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/inpharmd-share/07-inpharmd-share-inpharmd-share-20-5-app-f.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "Folder",
+   "url": "http://localhost:8793/inpharmd_share/inpharmd_share%20(5).html#/app/folder",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/inpharmd-share/08-inpharmd-share-inpharmd-share-20-5-app-s.webp",
+   "w": 1100,
+   "h": 746,
+   "title": "Shared with me",
+   "url": "http://localhost:8793/inpharmd_share/inpharmd_share%20(5).html#/app/shared",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/inpharmd-share/09-inpharmd-share-inpharmd-share-20-5-admin.webp",
+   "w": 1100,
+   "h": 1513,
+   "title": "Permissions",
+   "url": "http://localhost:8793/inpharmd_share/inpharmd_share%20(5).html#/admin/permissions",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/inpharmd-share/10-inpharmd-share-inpharmd-share-20-5-app-v.webp",
+   "w": 1100,
+   "h": 1164,
+   "title": "File viewer",
+   "url": "http://localhost:8793/inpharmd_share/inpharmd_share%20(5).html#/app/viewer",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/inpharmd-share/11-inpharmd-share-inpharmd-share-20-5-share.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "Share email",
+   "url": "http://localhost:8793/inpharmd_share/inpharmd_share%20(5).html#/share/email",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/inpharmd-share/12-inpharmd-share-inpharmd-share-20-5-share.webp",
+   "w": 1100,
+   "h": 688,
+   "title": "File access",
+   "url": "http://localhost:8793/inpharmd_share/inpharmd_share%20(5).html#/share/verified",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  }
+ ],
+ "cine-netra": [
+  {
+   "src": "assets/img/v4/full/cine-netra/01-cine-netra-cine-netra-v7-2-home.webp",
+   "w": 1100,
+   "h": 2487,
+   "title": "Home · Nilaambari Films · Cine Netra · V7.2",
+   "url": "http://localhost:8793/cine_netra/cine-netra-v7.2-home.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/cine-netra/02-cine-netra-dashboard-dashboard.webp",
+   "w": 1100,
+   "h": 1703,
+   "title": "Group · Cine Netra",
+   "url": "http://localhost:8793/cine_netra/dashboard/dashboard.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/cine-netra/03-cine-netra-dashboard-films.webp",
+   "w": 1100,
+   "h": 858,
+   "title": "Films · Cine Netra",
+   "url": "http://localhost:8793/cine_netra/dashboard/films.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/cine-netra/04-cine-netra-dashboard-film.webp",
+   "w": 1100,
+   "h": 1240,
+   "title": "Rudhira Kavacham · Cine Netra",
+   "url": "http://localhost:8793/cine_netra/dashboard/film.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/cine-netra/05-cine-netra-dashboard-budgets.webp",
+   "w": 1100,
+   "h": 814,
+   "title": "Budgets · Cine Netra",
+   "url": "http://localhost:8793/cine_netra/dashboard/budgets.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/cine-netra/06-cine-netra-dashboard-cashflow.webp",
+   "w": 1100,
+   "h": 1829,
+   "title": "Cash flow · Cine Netra",
+   "url": "http://localhost:8793/cine_netra/dashboard/cashflow.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/cine-netra/07-cine-netra-dashboard-collections.webp",
+   "w": 1100,
+   "h": 814,
+   "title": "Collections · Cine Netra",
+   "url": "http://localhost:8793/cine_netra/dashboard/collections.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/cine-netra/08-cine-netra-dashboard-payables.webp",
+   "w": 1100,
+   "h": 814,
+   "title": "Payables · Cine Netra",
+   "url": "http://localhost:8793/cine_netra/dashboard/payables.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/cine-netra/09-cine-netra-dashboard-recoupment.webp",
+   "w": 1100,
+   "h": 814,
+   "title": "Recoupment · Cine Netra",
+   "url": "http://localhost:8793/cine_netra/dashboard/recoupment.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/cine-netra/10-cine-netra-dashboard-rights.webp",
+   "w": 1100,
+   "h": 814,
+   "title": "Rights · Cine Netra",
+   "url": "http://localhost:8793/cine_netra/dashboard/rights.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/cine-netra/11-cine-netra-dashboard-legal.webp",
+   "w": 1100,
+   "h": 1517,
+   "title": "Terms and privacy · Cine Netra",
+   "url": "http://localhost:8793/cine_netra/dashboard/legal.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/cine-netra/12-cine-netra-dashboard-legal-calendar.webp",
+   "w": 1100,
+   "h": 814,
+   "title": "Legal calendar · Cine Netra",
+   "url": "http://localhost:8793/cine_netra/dashboard/legal-calendar.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/cine-netra/13-cine-netra-dashboard-field-audit.webp",
+   "w": 1100,
+   "h": 814,
+   "title": "Field audit · Cine Netra",
+   "url": "http://localhost:8793/cine_netra/dashboard/field-audit.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/cine-netra/14-cine-netra-dashboard-approvals.webp",
+   "w": 1100,
+   "h": 1168,
+   "title": "Approvals · Cine Netra",
+   "url": "http://localhost:8793/cine_netra/dashboard/approvals.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/cine-netra/15-cine-netra-dashboard-alerts.webp",
+   "w": 1100,
+   "h": 814,
+   "title": "Alerts · Cine Netra",
+   "url": "http://localhost:8793/cine_netra/dashboard/alerts.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/cine-netra/16-cine-netra-dashboard-console.webp",
+   "w": 1100,
+   "h": 898,
+   "title": "Production houses · Cine Netra Console",
+   "url": "http://localhost:8793/cine_netra/dashboard/console.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  },
+  {
+   "src": "assets/img/v4/full/cine-netra/17-cine-netra-cine-netra-review.webp",
+   "w": 1100,
+   "h": 8310,
+   "title": "Cine Netra Concept Review",
+   "url": "http://localhost:8793/cine_netra/cine-netra-review.html",
+   "part": 1,
+   "parts": 1,
+   "mobile": false
+  }
+ ],
+ "furrypari": [
+  {
+   "src": "assets/img/v4/full/furrypari/01-furrypari-index-p1.webp",
+   "w": 780,
+   "h": 15000,
+   "title": "FurryPari — Genuine Pet Food, Treats & Care, Delivered Across India",
+   "url": "http://localhost:8793/furrypari/index.html",
+   "part": 1,
+   "parts": 3,
+   "mobile": true
+  },
+  {
+   "src": "assets/img/v4/full/furrypari/01-furrypari-index-p2.webp",
+   "w": 780,
+   "h": 15000,
+   "title": "FurryPari — Genuine Pet Food, Treats & Care, Delivered Across India",
+   "url": "http://localhost:8793/furrypari/index.html",
+   "part": 2,
+   "parts": 3,
+   "mobile": true
+  },
+  {
+   "src": "assets/img/v4/full/furrypari/01-furrypari-index-p3.webp",
+   "w": 780,
+   "h": 4054,
+   "title": "FurryPari — Genuine Pet Food, Treats & Care, Delivered Across India",
+   "url": "http://localhost:8793/furrypari/index.html",
+   "part": 3,
+   "parts": 3,
+   "mobile": true
+  },
+  {
+   "src": "assets/img/v4/full/furrypari/02-furrypari-furry-us-p1.webp",
+   "w": 780,
+   "h": 15000,
+   "title": "FurryPari US — Dog Boarding, Pet Grooming & Pet Pages Near You",
+   "url": "http://localhost:8793/furrypari/furry_us.html",
+   "part": 1,
+   "parts": 2,
+   "mobile": true
+  },
+  {
+   "src": "assets/img/v4/full/furrypari/02-furrypari-furry-us-p2.webp",
+   "w": 780,
+   "h": 6404,
+   "title": "FurryPari US — Dog Boarding, Pet Grooming & Pet Pages Near You",
+   "url": "http://localhost:8793/furrypari/furry_us.html",
+   "part": 2,
+   "parts": 2,
+   "mobile": true
+  }
+ ]
+}

@@ -3,15 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Formulary IQ case study — Santharao Nowpada, Senior UI/UX Designer</title>
+<title>Formulary IQ case study — Santharao Nowpada, Senior Product & UI/UX Designer</title>
 <meta name="description" content="How I designed Formulary IQ, InpharmD’s pharmacy analytics platform, so hospital pharmacy teams could find savings, model a drug switch before committing, and defend the decision in committee.">
 <meta name="author" content="Santharao Nowpada">
-<link rel="canonical" href="https://santha75.github.io/santharao-portfolio/case-formulary.html">
+<link rel="canonical" href="https://santharao-portfolio.vercel.app/case-formulary.html">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Formulary IQ case study — pharmacy spend data a committee can act on">
 <meta property="og:description" content="UI/UX and production front end for a clinical-financial analytics platform used by hospital pharmacy teams.">
-<meta property="og:url" content="https://santha75.github.io/santharao-portfolio/case-formulary.html">
-<meta property="og:image" content="https://santha75.github.io/santharao-portfolio/assets/img/v3/og-image.png">
+<meta property="og:url" content="https://santharao-portfolio.vercel.app/case-formulary.html">
+<meta property="og:image" content="https://santharao-portfolio.vercel.app/assets/img/v3/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/img/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
@@ -28,9 +28,9 @@
 
 <header class="cs-hdr tone-dark">
   <div class="wrap cs-nav">
-    <a class="cs-brand" href="index-v3.html"><img src="assets/img/v3/profile-avatar.webp" alt="" width="28" height="28">Santharao</a>
+    <a class="cs-brand" href="index.html"><img src="assets/img/v3/profile-avatar.webp" alt="" width="28" height="28">Santharao</a>
     <div class="cs-nav-r">
-      <a class="cs-back" href="index-v3.html#work"><svg class="cs-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg><span class="cs-back-l">All work</span><span class="cs-sr"> (back to all work)</span></a>
+      <a class="cs-back" href="index.html#work"><svg class="cs-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg><span class="cs-back-l">All work</span><span class="cs-sr"> (back to all work)</span></a>
       <a class="btn btn-primary cs-cta" href="mailto:san.nowpada@gmail.com" aria-label="Get in touch by email"><svg class="cs-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1Zm-.5 1.5L12 13l8.5-5.5"/></svg><span class="cs-cta-l">Get in touch</span></a>
     </div>
   </div>
@@ -64,6 +64,19 @@
       </div>
     </div>
   </section>
+
+  <!-- BRIEF: the case in 60 seconds (tools/v3/case_brief.py) -->
+  <section class="cs-brief tone-light" aria-labelledby="cs-brief-h">
+    <div class="wrap">
+      <div class="cs-brief-head"><span class="eyebrow"><span class="dot">◆</span> The case in 60 seconds</span><h2 id="cs-brief-h" class="cs-sr">The case in 60 seconds</h2></div>
+      <ol class="cs-bf-flow">
+        <li class="cs-bf cs-rv"><span class="cs-bf-k"><i>01</i>The problem</span><p class="cs-bf-q">Every drug choice is clinical and financial, and the evidence lived in five different files that a committee had to stitch together.</p><p class="cs-bf-part"><b>My part</b>I designed it and shipped the front end, in HTML/CSS across three breakpoints.</p><a class="cs-bf-more" href="#cs-problem">See the before and after</a></li>
+        <li class="cs-bf cs-rv"><span class="cs-bf-k"><i>02</i>Six decisions</span><ol class="cs-bf-steps"><li><a href="#d1"><i>01</i><span>Opportunity first, then dig</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li><li><a href="#d2"><i>02</i><span>Model the switch before committing</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li><li><a href="#d3"><i>03</i><span>Three lenses, not one score</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li><li><a href="#d4"><i>04</i><span>Same data, two rooms</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li><li><a href="#d5"><i>05</i><span>Close the loop</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li><li><a href="#d6"><i>06</i><span>Designed for the meeting</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li></ol></li>
+        <li class="cs-bf cs-bf--res cs-rv"><span class="cs-bf-k"><i>03</i>The result</span><div class="cs-viz fiq-merge" aria-hidden="true"><span class="f f1">340B_invoice.pdf</span><span class="f f2">GPO_prices.xlsx</span><span class="f f3">P&amp;T_notes.docx</span><span class="f f4">payer_mix.pdf</span><span class="f f5">utilisation.csv</span><span class="one"><i></i><i></i><i></i>One screen</span></div><div class="cs-bf-fig"><b>5 → 1</b><p>five working files became one screen a pharmacy committee can decide from.</p></div><ul class="cs-bf-stats"><li><b>8</b> feature areas</li><li><b>3</b> breakpoints, shipped in HTML/CSS</li><li><b>4</b> roles at one table</li></ul></li>
+      </ol>
+    </div>
+  </section>
+
 
   <!-- 2 · PROBLEM (dark): scattered evidence → one screen -->
   <section class="cs-sec tone-dark" aria-labelledby="cs-problem">
@@ -308,13 +321,13 @@
       </div>
       <div class="cs-end-actions">
         <a class="btn btn-primary" href="mailto:san.nowpada@gmail.com">Email me about this project</a>
-        <a class="btn btn-ghost" href="index-v3.html#work">Back to all work</a>
+        <a class="btn btn-ghost" href="index.html#work">Back to all work</a>
       </div>
     </div>
   </section>
 </main>
 
-<footer class="cs-foot tone-dark"><div class="wrap">© 2026 Santharao Nowpada · Senior UI/UX Designer · Hyderabad, India</div></footer>
+<footer class="cs-foot tone-dark"><div class="wrap">© 2026 Santharao Nowpada · Senior Product &amp; UI/UX Designer · Hyderabad, India</div></footer>
 <script src="assets/js/case.js"></script>
 </body>
 </html>

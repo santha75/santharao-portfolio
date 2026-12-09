@@ -2,7 +2,7 @@
 # drop the duplicate "Shipped for" text line, and mark The Smile Gallery as live (thesmilegalleries.com).
 import re
 ROOT = 'D:/santharao-portfolio/'
-html = open(ROOT + 'index-v3.html', encoding='utf-8', newline='').read()
+html = open(ROOT + 'index.html', encoding='utf-8', newline='').read()
 NL = '\r\n' if '\r\n' in html else '\n'
 
 def sub1(s, pattern, new):
@@ -30,5 +30,5 @@ tile = html[a:b]
 tile = sub1(tile, r'<span class="v3-status">[^<]*</span>',
             '<a class="wcard-link" href="https://thesmilegalleries.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit website: The Smile Gallery (opens in a new tab)">Visit website <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>')
 html = html[:a] + tile + html[b:]
-open(ROOT + 'index-v3.html', 'w', encoding='utf-8', newline='').write(html)
+open(ROOT + 'index.html', 'w', encoding='utf-8', newline='').write(html)
 print('ok')
